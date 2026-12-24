@@ -1,10 +1,4 @@
 "use strict";
-/* Briefing signup endpoint. Set this to the form provider URL at launch
-   (for example a Buttondown, Mailchimp or Cloudflare Worker endpoint that
-   accepts a JSON POST with an email field). While empty, the form validates
-   the address and tells the reader signup opens at launch. Nothing is
-   collected or sent anywhere while this is empty. */
-const BRIEFING_FORM_ENDPOINT = "";
 const state = { announcements: [], companies: [], type: "All", query: "" };
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) =>
@@ -25,6 +19,12 @@ function showView(name) {
 }
 function route() {
   const name = (location.hash || "#wire").slice(1);
+  if (name.startsWith("announcement/")) {
+    renderReader(decodeURIComponent(name.slice("announcement/".length)));
+    showView("reader");
+    window.scrollTo({ top: 0 });
+    return;
+  }
   showView(["wire", "companies", "submit", "about"].includes(name) ? name : "wire");
 }
 window.addEventListener("hashchange", route);
@@ -65,26 +65,56 @@ function setTickerQuery(ticker) {
   location.hash = "#wire"; showView("wire"); window.scrollTo({ top: 0 });
 }
 
+/* Story images: sector illustration by company keywords, Colombo fallback.
+   Generated illustrations, captioned honestly on the lead story. */
+const STORY_IMAGES = [
+  { match: /plantation|tea|rubber|agri|foods|farms|estates/i,
+    src: "assets/img/plantations-tea.jpg",
+    alt: "Tea plantation hills in Sri Lanka" },
+  { match: /bank|finance|financial|capital|leasing|insurance|credit|merchant|securities/i,
+    src: "assets/img/banking-finance.jpg",
+    alt: "Modern bank headquarters interior" },
+  { match: /port|shipping|logistics|hotel|tourism|leisure|resorts|airlines/i,
+    src: "assets/img/port-logistics.jpg",
+    alt: "Container terminal at Colombo port" },
+];
+const FALLBACK_IMAGE = {
+  src: "assets/img/colombo-financial-district.jpg",
+  alt: "Colombo financial district and twin towers by the ocean",
+};
+function storyImage(a) {
+  const text = `${a.company || ""} ${a.headline || ""}`;
+  return STORY_IMAGES.find((img) => img.match.test(text)) || FALLBACK_IMAGE;
+}
+
 /* Wire */
 function renderWire() {
   const list = state.announcements.filter(matches);
   $("#wireHeading").textContent = state.type === "All"
     ? "Latest CSE announcements" : state.type;
-  $("#wireList").innerHTML = list.map((a, i) => `
-    <article class="story${i === 0 ? " lead" : ""}">
+  $("#wireList").innerHTML = list.map((a, i) => {
+    const img = i === 0 ? FALLBACK_IMAGE : storyImage(a);
+    const figure = i === 0
+      ? `<figure class="lead-figure">
+           <img src="${img.src}" alt="${esc(img.alt)}" width="1200" height="675" fetchpriority="high">
+           <figcaption>Colombo's financial district. RupeeWire illustration.</figcaption>
+         </figure>`
+      : i < 8
+        ? `<img class="story-thumb" src="${img.src}" alt="${esc(img.alt)}" width="1200" height="675" loading="lazy">`
+        : "";
+    return `
+    <article class="story${i === 0 ? " lead" : ""}${i > 0 && i < 8 ? " has-thumb" : ""}">
+      ${i > 0 ? figure : ""}
       <div class="kicker">${esc(a.type)}${a.paid ? ' <span class="paid-label">Press Release</span>' : ""}</div>
-      <h3><a href="${esc(a.source_url)}" target="_blank" rel="noopener">${esc(a.headline)}</a></h3>
+      <h3><a href="#announcement/${encodeURIComponent(a.id)}">${esc(a.headline)}</a></h3>
+      ${i === 0 ? figure : ""}
       <p class="byline">${esc(a.source_name)} &middot; ${esc(a.published_colombo || a.date || "")}
         ${a.ticker ? `&middot; <a href="#wire" class="ticker-link" data-ticker="${esc(a.ticker)}">${esc(a.ticker)}</a>` : ""}
         ${a.company ? `&middot; ${esc(a.company)}` : ""}</p>
       <p class="summary">${esc(a.summary)}</p>
-      <details class="detail">
-        <summary>What this means and source filing</summary>
-        ${a.what_it_means ? `<div class="means"><strong>What this means:</strong> ${esc(a.what_it_means)}</div>` : ""}
-        <p class="source">Source: ${esc(a.source_name)}.
-          <a href="${esc(a.source_url)}" target="_blank" rel="noopener">Read the original filing</a></p>
-      </details>
-    </article>`).join("");
+      <p class="read-full"><a href="#announcement/${encodeURIComponent(a.id)}">Read the full announcement</a></p>
+    </article>`;
+  }).join("");
   $("#wireEmpty").hidden = list.length > 0;
   /* Left column: timestamped latest list, same filtered feed */
   $("#latestList").innerHTML = list.slice(0, 14).map((a) => {
@@ -94,13 +124,53 @@ function renderWire() {
     const day = parts.length > 1 ? parts[0] : "";
     return `<li>
       <span class="latest-time">${esc(day)} ${esc(time)}${a.ticker ? `<span class="lt-ticker">${esc(a.ticker)}</span>` : ""}</span>
-      <a href="${esc(a.source_url)}" target="_blank" rel="noopener">${esc(a.headline)}</a>
+      <a href="#announcement/${encodeURIComponent(a.id)}">${esc(a.headline)}</a>
     </li>`;
   }).join("");
-  $("#latestMeta").textContent = list.length
-    ? `${list.length} announcement${list.length === 1 ? "" : "s"}, newest first, Colombo time.`
-    : "No announcements match the current filter.";
   document.querySelectorAll(".ticker-link").forEach((b) =>
+    b.addEventListener("click", (e) => { e.preventDefault(); setTickerQuery(b.dataset.ticker); }));
+}
+
+/* Reader: the full announcement, on RupeeWire. Documents are the
+   company's own PDFs from the CSE filing, embedded in the page. */
+function fmtSize(bytes) {
+  if (!bytes) return "";
+  return bytes > 1048576
+    ? ` (${(bytes / 1048576).toFixed(1)} MB)`
+    : ` (${Math.max(1, Math.round(bytes / 1024))} KB)`;
+}
+function renderReader(id) {
+  const a = state.announcements.find((x) => x.id === id);
+  const body = $("#readerBody");
+  if (!a) {
+    body.innerHTML = `<h2>Announcement not found</h2>
+      <p class="lede">This announcement is no longer in the current feed.</p>`;
+    return;
+  }
+  document.title = `${a.headline} | RupeeWire`;
+  const docs = a.documents || (a.document_url
+    ? [{ name: "Announcement document", url: a.document_url }] : []);
+  const details = (a.details || []).filter((d) => d.label && d.value);
+  body.innerHTML = `
+    <div class="kicker">${esc(a.type)}${a.paid ? ' <span class="paid-label">Press Release</span>' : ""}</div>
+    <h2 class="reader-headline">${esc(a.headline)}</h2>
+    <p class="byline">${a.logo_url ? `<img class="reader-logo" src="${esc(a.logo_url)}" alt="" loading="lazy" onerror="this.remove()">` : ""}
+      ${esc(a.published_colombo || a.date || "")}
+      ${a.ticker ? `&middot; <a href="#wire" class="ticker-link" data-ticker="${esc(a.ticker)}">${esc(a.ticker)}</a>` : ""}
+      ${a.company ? `&middot; ${esc(a.company)}` : ""}</p>
+    <p class="lede">${esc(a.summary)}</p>
+    ${details.length ? `<h3>Announcement details</h3>
+    <table class="details-table"><tbody>
+      ${details.map((d) => `<tr><th scope="row">${esc(d.label)}</th><td>${esc(d.value)}</td></tr>`).join("")}
+    </tbody></table>` : ""}
+    ${docs.length ? `<h3>Full announcement</h3>
+    <div class="doc-frame"><iframe src="${esc(docs[0].url)}" title="Full announcement document from ${esc(a.company || "the company")}" loading="lazy"></iframe></div>
+    <ul class="doc-list">
+      ${docs.map((d) => `<li><a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.name)}</a>${esc(fmtSize(d.size))}</li>`).join("")}
+    </ul>` : ""}
+    <p class="source">Source: ${esc(a.source_name)} filing${a.date ? `, ${esc(a.date)}` : ""}.
+      <a href="${esc(a.source_url)}" target="_blank" rel="noopener">Original filing on cse.lk</a></p>`;
+  body.querySelectorAll(".ticker-link").forEach((b) =>
     b.addEventListener("click", (e) => { e.preventDefault(); setTickerQuery(b.dataset.ticker); }));
 }
 
@@ -184,36 +254,21 @@ async function loadMarket() {
   } catch (e) { /* keep the live at launch fallback labels */ }
 }
 
-/* Briefing signup */
-$("#briefingForm").addEventListener("submit", async (e) => {
-  e.preventDefault();
-  const input = $("#briefingEmail");
-  const msg = $("#briefingMsg");
-  const email = input.value.trim();
-  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
-    msg.textContent = "Please enter a valid email address.";
-    input.focus();
-    return;
-  }
-  if (!BRIEFING_FORM_ENDPOINT) {
-    msg.textContent = "Thank you. Signup opens at launch, and this address has not been stored. Please check back when RupeeWire goes live.";
-    return;
-  }
-  msg.textContent = "Signing you up...";
-  try {
-    const r = await fetch(BRIEFING_FORM_ENDPOINT, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ email }),
-    });
-    msg.textContent = r.ok
-      ? "You are on the list. First briefing arrives at 6:30am Colombo time on the next trading day."
-      : "Signup failed. Please try again, or email news@rupeewire.com.";
-    if (r.ok) input.value = "";
-  } catch (err) {
-    msg.textContent = "Signup failed. Please try again, or email news@rupeewire.com.";
-  }
-});
+/* Video: click to load the official CSE Sri Lanka uploads playlist.
+   No YouTube iframe or tracking loads until the reader presses play. */
+const videoPlay = $("#videoPlay");
+if (videoPlay) {
+  videoPlay.addEventListener("click", () => {
+    const frame = document.createElement("iframe");
+    frame.src = "https://www.youtube-nocookie.com/embed?listType=playlist" +
+      "&list=UU3BPD9JfNz_jsyHjMVM1LSQ&autoplay=1";
+    frame.title = "Colombo Stock Exchange videos on YouTube";
+    frame.allow = "accelerometer; autoplay; encrypted-media; picture-in-picture";
+    frame.allowFullscreen = true;
+    frame.loading = "lazy";
+    $("#videoFacade").replaceChildren(frame);
+  });
+}
 
 /* Load */
 async function load() {
@@ -226,14 +281,12 @@ async function load() {
     ]);
     state.announcements = ann.announcements;
     state.companies = comp.companies;
-    $("#feedMeta").textContent =
-      `${ann.count} announcements, newest first. Updated ${ann.generated_colombo}. Source: ${ann.source}.`;
     $("#stripCount").textContent = `${ann.count} in current feed`;
     $("#stripCompanies").textContent = `${comp.companies.length} security codes`;
     renderFilters(); renderWire(); renderRail(); renderCompanies();
   } catch (e) {
-    $("#feedMeta").textContent =
-      "Could not load data/announcements.json. Serve this folder over HTTP (see README), opening index.html as a file will not work.";
+    $("#wireList").innerHTML =
+      "<p class=\"empty\">Could not load the wire. Please try again shortly.</p>";
   }
   route();
 }
