@@ -246,3 +246,6 @@ footer a{color:var(--link)}
 .briefing-band{width:560px;max-width:100%;margin:60px auto 10px;text-align:left}
 .briefing-band h3{font-size:20px;margin:0 0 6px}
 .briefing-band p{color:var(--muted);margin:0 0 14px}
+
+.logo-img{height:72px;width:auto;max-width:92vw}
+@media(max-width:640px){.logo-img{height:52px}}
