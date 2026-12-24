@@ -1,0 +1,2022 @@
+{
+ "generated_colombo": "24 Dec 2026, 08:07 AM Colombo time",
+ "count": 336,
+ "companies": [
+  {
+   "ticker": "AAF",
+   "symbol": "AAF.N0000",
+   "name": "Asia Asset Finance PLC",
+   "name_raw": "ASIA ASSET FINANCE PLC"
+  },
+  {
+   "ticker": "AAF",
+   "symbol": "AAF.P0000",
+   "name": "Asia Asset Finance PLC",
+   "name_raw": "ASIA ASSET FINANCE PLC"
+  },
+  {
+   "ticker": "AAIC",
+   "symbol": "AAIC.N0000",
+   "name": "Softlogic Life Insurance PLC",
+   "name_raw": "SOFTLOGIC LIFE INSURANCE PLC"
+  },
+  {
+   "ticker": "ABAN",
+   "symbol": "ABAN.N0000",
+   "name": "Abans Electricals PLC",
+   "name_raw": "ABANS ELECTRICALS PLC"
+  },
+  {
+   "ticker": "ABL",
+   "symbol": "ABL.N0000",
+   "name": "Amana Bank PLC",
+   "name_raw": "AMANA BANK PLC"
+  },
+  {
+   "ticker": "ABNS",
+   "symbol": "ABNS.D0000",
+   "name": "Abans PLC",
+   "name_raw": "ABANS PLC"
+  },
+  {
+   "ticker": "ACAP",
+   "symbol": "ACAP.N0000",
+   "name": "Asia Capital PLC",
+   "name_raw": "ASIA CAPITAL PLC"
+  },
+  {
+   "ticker": "ACL",
+   "symbol": "ACL.N0000",
+   "name": "ACL Cables PLC",
+   "name_raw": "ACL CABLES PLC"
+  },
+  {
+   "ticker": "ACME",
+   "symbol": "ACME.N0000",
+   "name": "Acme Printing & Packaging PLC",
+   "name_raw": "ACME PRINTING & PACKAGING PLC"
+  },
+  {
+   "ticker": "AEL",
+   "symbol": "AEL.N0000",
+   "name": "Access Engineering PLC",
+   "name_raw": "ACCESS ENGINEERING PLC"
+  },
+  {
+   "ticker": "AFIN",
+   "symbol": "AFIN",
+   "name": "Assetline Finance PLC",
+   "name_raw": "Assetline Finance PLC"
+  },
+  {
+   "ticker": "AFS",
+   "symbol": "AFS.N0000",
+   "name": "Alpha Fire Services PLC",
+   "name_raw": "ALPHA FIRE SERVICES PLC"
+  },
+  {
+   "ticker": "AFSL",
+   "symbol": "AFSL.N0000",
+   "name": "Abans Finance PLC",
+   "name_raw": "ABANS FINANCE PLC"
+  },
+  {
+   "ticker": "AGAL",
+   "symbol": "AGAL.N0000",
+   "name": "Agalawatte Plantations PLC",
+   "name_raw": "AGALAWATTE PLANTATIONS PLC"
+  },
+  {
+   "ticker": "AGPL",
+   "symbol": "AGPL.N0000",
+   "name": "Agarapatana Plantations PLC",
+   "name_raw": "Agarapatana Plantations PLC"
+  },
+  {
+   "ticker": "AGST",
+   "symbol": "AGST.X0000",
+   "name": "Agstar PLC",
+   "name_raw": "AGSTAR PLC"
+  },
+  {
+   "ticker": "AGST",
+   "symbol": "AGST.N0000",
+   "name": "Agstar PLC",
+   "name_raw": "AGSTAR PLC"
+  },
+  {
+   "ticker": "AHPL",
+   "symbol": "AHPL.N0000",
+   "name": "Asian Hotels & Properties PLC",
+   "name_raw": "ASIAN HOTELS & PROPERTIES PLC"
+  },
+  {
+   "ticker": "AHUN",
+   "symbol": "AHUN.N0000",
+   "name": "Aitken Spence Hotel Holdings PLC",
+   "name_raw": "AITKEN SPENCE HOTEL HOLDINGS PLC"
+  },
+  {
+   "ticker": "AINS",
+   "symbol": "AINS.N0000",
+   "name": "Arpico Insurance PLC",
+   "name_raw": "ARPICO INSURANCE PLC"
+  },
+  {
+   "ticker": "ALHP",
+   "symbol": "ALHP.N0000",
+   "name": "Anilana Hotels and Properties PLC",
+   "name_raw": "ANILANA HOTELS AND PROPERTIES PLC"
+  },
+  {
+   "ticker": "ALLI",
+   "symbol": "ALLI.N0000",
+   "name": "Alliance Finance Company PLC",
+   "name_raw": "ALLIANCE FINANCE COMPANY PLC"
+  },
+  {
+   "ticker": "ALUM",
+   "symbol": "ALUM.N0000",
+   "name": "Alumex PLC",
+   "name_raw": "ALUMEX PLC"
+  },
+  {
+   "ticker": "AMCL",
+   "symbol": "AMCL.N0000",
+   "name": "Amw Capital Leasing and Finance PLC",
+   "name_raw": "AMW CAPITAL LEASING AND FINANCE PLC"
+  },
+  {
+   "ticker": "AMSL",
+   "symbol": "AMSL.N0000",
+   "name": "Asiri  Surgical Hospital PLC",
+   "name_raw": "ASIRI  SURGICAL HOSPITAL PLC"
+  },
+  {
+   "ticker": "APLA",
+   "symbol": "APLA.N0000",
+   "name": "ACL Plastics PLC",
+   "name_raw": "ACL PLASTICS PLC"
+  },
+  {
+   "ticker": "ASCO",
+   "symbol": "ASCO.N0000",
+   "name": "Lanka Realty Investments PLC",
+   "name_raw": "LANKA REALTY INVESTMENTS PLC"
+  },
+  {
+   "ticker": "ASHO",
+   "symbol": "ASHO.N0000",
+   "name": "Lanka Ashok Leyland PLC",
+   "name_raw": "LANKA ASHOK LEYLAND PLC"
+  },
+  {
+   "ticker": "ASIR",
+   "symbol": "ASIR.N0000",
+   "name": "Asiri Hospital Holdings PLC",
+   "name_raw": "ASIRI HOSPITAL HOLDINGS PLC"
+  },
+  {
+   "ticker": "ASIY",
+   "symbol": "ASIY.N0000",
+   "name": "Asia Siyaka Commodities PLC",
+   "name_raw": "ASIA SIYAKA COMMODITIES PLC"
+  },
+  {
+   "ticker": "ASPH",
+   "symbol": "ASPH.N0000",
+   "name": "Industrial Asphalts (ceylon) PLC",
+   "name_raw": "INDUSTRIAL ASPHALTS (CEYLON) PLC"
+  },
+  {
+   "ticker": "ATL",
+   "symbol": "ATL.R0000",
+   "name": "Amana Takaful  PLC",
+   "name_raw": "AMANA TAKAFUL  PLC"
+  },
+  {
+   "ticker": "ATL",
+   "symbol": "ATL.N0000",
+   "name": "Amana Takaful  PLC",
+   "name_raw": "AMANA TAKAFUL  PLC"
+  },
+  {
+   "ticker": "ATLL",
+   "symbol": "ATLL.N0000",
+   "name": "Amana Takaful Life PLC",
+   "name_raw": "AMANA TAKAFUL LIFE PLC"
+  },
+  {
+   "ticker": "AUTO",
+   "symbol": "AUTO.N0000",
+   "name": "The Autodrome PLC",
+   "name_raw": "THE AUTODROME PLC"
+  },
+  {
+   "ticker": "BALA",
+   "symbol": "BALA.N0000",
+   "name": "Balangoda Plantations PLC",
+   "name_raw": "BALANGODA PLANTATIONS PLC"
+  },
+  {
+   "ticker": "BERU",
+   "symbol": "BERU.R0000",
+   "name": "Beruwala Resorts PLC",
+   "name_raw": "BERUWALA RESORTS PLC"
+  },
+  {
+   "ticker": "BERU",
+   "symbol": "BERU.N0000",
+   "name": "Beruwala Resorts PLC",
+   "name_raw": "BERUWALA RESORTS PLC"
+  },
+  {
+   "ticker": "BFL",
+   "symbol": "BFL.N0000",
+   "name": "Bairaha Farms PLC",
+   "name_raw": "BAIRAHA FARMS PLC"
+  },
+  {
+   "ticker": "BFN",
+   "symbol": "BFN.N0000",
+   "name": "Janashakthi Finance PLC",
+   "name_raw": "JANASHAKTHI FINANCE PLC"
+  },
+  {
+   "ticker": "BIL",
+   "symbol": "BIL.N0000",
+   "name": "Browns Investments PLC",
+   "name_raw": "BROWNS INVESTMENTS PLC"
+  },
+  {
+   "ticker": "BLI",
+   "symbol": "BLI.N0000",
+   "name": "Bimputh Lanka Investments PLC",
+   "name_raw": "BIMPUTH LANKA INVESTMENTS PLC"
+  },
+  {
+   "ticker": "BLUE",
+   "symbol": "BLUE.X0000",
+   "name": "Blue Diamonds Jewellery Worldwide PLC",
+   "name_raw": "BLUE DIAMONDS JEWELLERY WORLDWIDE PLC"
+  },
+  {
+   "ticker": "BLUE",
+   "symbol": "BLUE.N0000",
+   "name": "Blue Diamonds Jewellery Worldwide PLC",
+   "name_raw": "BLUE DIAMONDS JEWELLERY WORLDWIDE PLC"
+  },
+  {
+   "ticker": "BOC",
+   "symbol": "BOC.D0000",
+   "name": "Bank of Ceylon",
+   "name_raw": "BANK OF CEYLON"
+  },
+  {
+   "ticker": "BOGA",
+   "symbol": "BOGA.N0000",
+   "name": "Bogala Graphite Lanka PLC",
+   "name_raw": "BOGALA GRAPHITE LANKA PLC"
+  },
+  {
+   "ticker": "BOPL",
+   "symbol": "BOPL.N0000",
+   "name": "Bogawantalawa Tea Estates PLC",
+   "name_raw": "BOGAWANTALAWA TEA ESTATES PLC"
+  },
+  {
+   "ticker": "BPPL",
+   "symbol": "BPPL.N0000",
+   "name": "B P P L Holdings PLC",
+   "name_raw": "B P P L HOLDINGS PLC"
+  },
+  {
+   "ticker": "BREW",
+   "symbol": "BREW.N0000",
+   "name": "Ceylon Beverage Holdings PLC",
+   "name_raw": "CEYLON BEVERAGE HOLDINGS PLC"
+  },
+  {
+   "ticker": "BRR",
+   "symbol": "BRR.N0000",
+   "name": "Bansei Royal Resorts Hikkaduwa PLC",
+   "name_raw": "BANSEI ROYAL RESORTS HIKKADUWA PLC"
+  },
+  {
+   "ticker": "BRWN",
+   "symbol": "BRWN.N0000",
+   "name": "Brown & Company PLC",
+   "name_raw": "BROWN & COMPANY PLC"
+  },
+  {
+   "ticker": "BUKI",
+   "symbol": "BUKI.N0000",
+   "name": "Bukit Darah PLC",
+   "name_raw": "BUKIT DARAH PLC"
+  },
+  {
+   "ticker": "CABO",
+   "symbol": "CABO.N0000",
+   "name": "Cargo Boat Development Company PLC",
+   "name_raw": "CARGO BOAT DEVELOPMENT COMPANY PLC"
+  },
+  {
+   "ticker": "CALC",
+   "symbol": "CALC.U0000",
+   "name": "Cal Five Year Closed End Fund (“units”)",
+   "name_raw": "CAL FIVE YEAR CLOSED END FUND (“Units”)"
+  },
+  {
+   "ticker": "CALF",
+   "symbol": "CALF.N0000",
+   "name": "Dialog Finance PLC",
+   "name_raw": "DIALOG FINANCE PLC"
+  },
+  {
+   "ticker": "CALH",
+   "symbol": "CALH.N0000",
+   "name": "Capital Alliance Holdings PLC",
+   "name_raw": "CAPITAL ALLIANCE HOLDINGS PLC"
+  },
+  {
+   "ticker": "CALI",
+   "symbol": "CALI.U0000",
+   "name": "Cal Five Year Optimum Fund (“units”)",
+   "name_raw": "CAL FIVE YEAR OPTIMUM FUND (“Units”)"
+  },
+  {
+   "ticker": "CALT",
+   "symbol": "CALT.N0000",
+   "name": "Capital Alliance PLC",
+   "name_raw": "CAPITAL ALLIANCE PLC"
+  },
+  {
+   "ticker": "CALU",
+   "symbol": "CALU.U0000",
+   "name": "Cal Three Year Closed End Fund (“units”)",
+   "name_raw": "CAL THREE YEAR CLOSED END FUND (“Units”)"
+  },
+  {
+   "ticker": "CARE",
+   "symbol": "CARE.N0000",
+   "name": "Printcare  PLC",
+   "name_raw": "PRINTCARE  PLC"
+  },
+  {
+   "ticker": "CARG",
+   "symbol": "CARG.N0000",
+   "name": "Cargills (ceylon) PLC",
+   "name_raw": "CARGILLS (CEYLON) PLC"
+  },
+  {
+   "ticker": "CARS",
+   "symbol": "CARS.N0000",
+   "name": "Carson Cumberbatch PLC",
+   "name_raw": "CARSON CUMBERBATCH PLC"
+  },
+  {
+   "ticker": "CBCF",
+   "symbol": "CBCF.D0000",
+   "name": "Cbc Finance PLC",
+   "name_raw": "CBC FINANCE PLC"
+  },
+  {
+   "ticker": "CBNK",
+   "symbol": "CBNK.N0000",
+   "name": "Cargills Bank PLC",
+   "name_raw": "CARGILLS BANK PLC"
+  },
+  {
+   "ticker": "CCS",
+   "symbol": "CCS.N0000",
+   "name": "Ceylon Cold Stores PLC",
+   "name_raw": "CEYLON COLD STORES PLC"
+  },
+  {
+   "ticker": "CDB",
+   "symbol": "CDB.X0000",
+   "name": "Citizens Development Business Finance PLC",
+   "name_raw": "CITIZENS DEVELOPMENT BUSINESS FINANCE PLC"
+  },
+  {
+   "ticker": "CDB",
+   "symbol": "CDB.N0000",
+   "name": "Citizens Development Business Finance PLC",
+   "name_raw": "CITIZENS DEVELOPMENT BUSINESS FINANCE PLC"
+  },
+  {
+   "ticker": "CERA",
+   "symbol": "CERA.N0000",
+   "name": "Lanka Ceramic PLC",
+   "name_raw": "LANKA CERAMIC PLC"
+  },
+  {
+   "ticker": "CFI",
+   "symbol": "CFI.N0000",
+   "name": "Colombo Fort Investments PLC",
+   "name_raw": "COLOMBO FORT INVESTMENTS PLC"
+  },
+  {
+   "ticker": "CFIN",
+   "symbol": "CFIN.N0000",
+   "name": "Central Finance Company PLC",
+   "name_raw": "CENTRAL FINANCE COMPANY PLC"
+  },
+  {
+   "ticker": "CFLB",
+   "symbol": "CFLB.N0000",
+   "name": "The Colombo Fort Land & Building PLC",
+   "name_raw": "THE COLOMBO FORT LAND & BUILDING PLC"
+  },
+  {
+   "ticker": "CFVF",
+   "symbol": "CFVF.N0000",
+   "name": "First Capital Holdings PLC",
+   "name_raw": "FIRST CAPITAL HOLDINGS PLC"
+  },
+  {
+   "ticker": "CHL",
+   "symbol": "CHL.N0000",
+   "name": "Ceylon Hospitals PLC (durdans)",
+   "name_raw": "CEYLON HOSPITALS PLC (DURDANS)"
+  },
+  {
+   "ticker": "CHL",
+   "symbol": "CHL.X0000",
+   "name": "Ceylon Hospitals PLC (durdans)",
+   "name_raw": "CEYLON HOSPITALS PLC (DURDANS)"
+  },
+  {
+   "ticker": "CHMX",
+   "symbol": "CHMX.N0000",
+   "name": "Chemanex PLC",
+   "name_raw": "CHEMANEX PLC"
+  },
+  {
+   "ticker": "CHOT",
+   "symbol": "CHOT.N0000",
+   "name": "Ceylon Hotels Corporation PLC",
+   "name_raw": "CEYLON HOTELS CORPORATION PLC"
+  },
+  {
+   "ticker": "CHOU",
+   "symbol": "CHOU.N0000",
+   "name": "City Housing & Real Estate Co. PLC",
+   "name_raw": "CITY HOUSING & REAL ESTATE CO. PLC"
+  },
+  {
+   "ticker": "CIC",
+   "symbol": "CIC.N0000",
+   "name": "CIC Holdings PLC",
+   "name_raw": "CIC HOLDINGS PLC"
+  },
+  {
+   "ticker": "CIC",
+   "symbol": "CIC.X0000",
+   "name": "CIC Holdings PLC",
+   "name_raw": "CIC HOLDINGS PLC"
+  },
+  {
+   "ticker": "CIND",
+   "symbol": "CIND.N0000",
+   "name": "Central Industries PLC",
+   "name_raw": "CENTRAL INDUSTRIES PLC"
+  },
+  {
+   "ticker": "CINS",
+   "symbol": "CINS.N0000",
+   "name": "Ceylinco Holdings PLC",
+   "name_raw": "CEYLINCO HOLDINGS PLC"
+  },
+  {
+   "ticker": "CINS",
+   "symbol": "CINS.X0000",
+   "name": "Ceylinco Holdings PLC",
+   "name_raw": "CEYLINCO HOLDINGS PLC"
+  },
+  {
+   "ticker": "CINV",
+   "symbol": "CINV.N0000",
+   "name": "Ceylon Investment PLC",
+   "name_raw": "CEYLON INVESTMENT PLC"
+  },
+  {
+   "ticker": "CIT",
+   "symbol": "CIT.N0000",
+   "name": "Colombo Investment Trust PLC",
+   "name_raw": "COLOMBO INVESTMENT TRUST PLC"
+  },
+  {
+   "ticker": "CITH",
+   "symbol": "CITH.N0000",
+   "name": "Hikkaduwa Beach Resort PLC",
+   "name_raw": "HIKKADUWA BEACH RESORT PLC"
+  },
+  {
+   "ticker": "CITW",
+   "symbol": "CITW.N0000",
+   "name": "Waskaduwa Beach Resort PLC",
+   "name_raw": "WASKADUWA BEACH RESORT PLC"
+  },
+  {
+   "ticker": "CLND",
+   "symbol": "CLND.N0000",
+   "name": "Colombo Land & Development Company PLC",
+   "name_raw": "COLOMBO LAND & DEVELOPMENT COMPANY PLC"
+  },
+  {
+   "ticker": "COCO",
+   "symbol": "COCO.N0000",
+   "name": "Renuka Foods PLC",
+   "name_raw": "RENUKA FOODS PLC"
+  },
+  {
+   "ticker": "COCO",
+   "symbol": "COCO.X0000",
+   "name": "Renuka Foods PLC",
+   "name_raw": "RENUKA FOODS PLC"
+  },
+  {
+   "ticker": "COCR",
+   "symbol": "COCR.N0000",
+   "name": "Commercial Credit and Finance PLC",
+   "name_raw": "COMMERCIAL CREDIT AND FINANCE PLC"
+  },
+  {
+   "ticker": "COF",
+   "symbol": "COF.U0000",
+   "name": "Senfin Securities Limited",
+   "name_raw": "SENFIN SECURITIES LIMITED"
+  },
+  {
+   "ticker": "COLO",
+   "symbol": "COLO.N0000",
+   "name": "C M Holdings PLC",
+   "name_raw": "C M HOLDINGS PLC"
+  },
+  {
+   "ticker": "COMB",
+   "symbol": "COMB.N0000",
+   "name": "Commercial Bank of Ceylon PLC",
+   "name_raw": "COMMERCIAL BANK OF CEYLON PLC"
+  },
+  {
+   "ticker": "COMB",
+   "symbol": "COMB.X0000",
+   "name": "Commercial Bank of Ceylon PLC",
+   "name_raw": "COMMERCIAL BANK OF CEYLON PLC"
+  },
+  {
+   "ticker": "COMD",
+   "symbol": "COMD.N0000",
+   "name": "Commercial Development Company PLC",
+   "name_raw": "COMMERCIAL DEVELOPMENT COMPANY PLC"
+  },
+  {
+   "ticker": "CONN",
+   "symbol": "CONN.N0000",
+   "name": "Hayleys Leisure  PLC",
+   "name_raw": "HAYLEYS LEISURE  PLC"
+  },
+  {
+   "ticker": "COOP",
+   "symbol": "COOP.N0000",
+   "name": "Co-operative Insurance Company PLC",
+   "name_raw": "CO-OPERATIVE INSURANCE COMPANY PLC"
+  },
+  {
+   "ticker": "CPRT",
+   "symbol": "CPRT.N0000",
+   "name": "Kerner Haus Global Solutions PLC",
+   "name_raw": "KERNER HAUS GLOBAL SOLUTIONS PLC"
+  },
+  {
+   "ticker": "CRL",
+   "symbol": "CRL.N0000",
+   "name": "Softlogic Finance PLC",
+   "name_raw": "SOFTLOGIC FINANCE PLC"
+  },
+  {
+   "ticker": "CRL",
+   "symbol": "CRL.R0000",
+   "name": "Softlogic Finance PLC",
+   "name_raw": "SOFTLOGIC FINANCE PLC"
+  },
+  {
+   "ticker": "CSD",
+   "symbol": "CSD.N0000",
+   "name": "Seylan Developments PLC",
+   "name_raw": "SEYLAN DEVELOPMENTS PLC"
+  },
+  {
+   "ticker": "CSF",
+   "symbol": "CSF.N0000",
+   "name": "Nation Lanka Finance PLC",
+   "name_raw": "NATION LANKA FINANCE PLC"
+  },
+  {
+   "ticker": "CSLK",
+   "symbol": "CSLK.N0000",
+   "name": "Cable Solutions PLC",
+   "name_raw": "CABLE SOLUTIONS PLC"
+  },
+  {
+   "ticker": "CTBL",
+   "symbol": "CTBL.N0000",
+   "name": "Ceylon Tea Brokers PLC",
+   "name_raw": "CEYLON TEA BROKERS PLC"
+  },
+  {
+   "ticker": "CTC",
+   "symbol": "CTC.N0000",
+   "name": "Ceylon Tobacco Company PLC",
+   "name_raw": "CEYLON TOBACCO COMPANY PLC"
+  },
+  {
+   "ticker": "CTEA",
+   "symbol": "CTEA.N0000",
+   "name": "Dilmah Ceylon Tea Company PLC",
+   "name_raw": "DILMAH CEYLON TEA COMPANY PLC"
+  },
+  {
+   "ticker": "CTHR",
+   "symbol": "CTHR.N0000",
+   "name": "C T Holdings PLC",
+   "name_raw": "C T HOLDINGS PLC"
+  },
+  {
+   "ticker": "CTLD",
+   "symbol": "CTLD.N0000",
+   "name": "C T Land Development PLC",
+   "name_raw": "C T LAND DEVELOPMENT PLC"
+  },
+  {
+   "ticker": "CWL",
+   "symbol": "CWL.N0000",
+   "name": "Chrissworld PLC",
+   "name_raw": "CHRISSWORLD PLC"
+  },
+  {
+   "ticker": "CWM",
+   "symbol": "CWM.N0000",
+   "name": "C. W. Mackie PLC",
+   "name_raw": "C. W. MACKIE PLC"
+  },
+  {
+   "ticker": "DFCC",
+   "symbol": "DFCC.N0000",
+   "name": "DFCC Bank PLC",
+   "name_raw": "DFCC BANK PLC"
+  },
+  {
+   "ticker": "DIAL",
+   "symbol": "DIAL.N0000",
+   "name": "Dialog Axiata PLC",
+   "name_raw": "DIALOG AXIATA PLC"
+  },
+  {
+   "ticker": "DIMO",
+   "symbol": "DIMO.N0000",
+   "name": "Diesel & Motor Engineering PLC",
+   "name_raw": "DIESEL & MOTOR ENGINEERING PLC"
+  },
+  {
+   "ticker": "DIPD",
+   "symbol": "DIPD.N0000",
+   "name": "Dipped Products PLC",
+   "name_raw": "DIPPED PRODUCTS PLC"
+  },
+  {
+   "ticker": "DIST",
+   "symbol": "DIST.N0000",
+   "name": "Distilleries Company of Sri Lanka PLC",
+   "name_raw": "DISTILLERIES COMPANY OF SRI LANKA PLC"
+  },
+  {
+   "ticker": "DOCK",
+   "symbol": "DOCK.N0000",
+   "name": "Colombo Dockyard PLC",
+   "name_raw": "COLOMBO DOCKYARD PLC"
+  },
+  {
+   "ticker": "DPL",
+   "symbol": "DPL.N0000",
+   "name": "Dankotuwa Porcelain PLC",
+   "name_raw": "DANKOTUWA PORCELAIN PLC"
+  },
+  {
+   "ticker": "EAST",
+   "symbol": "EAST.N0000",
+   "name": "East West Properties PLC",
+   "name_raw": "EAST WEST PROPERTIES PLC"
+  },
+  {
+   "ticker": "EBCR",
+   "symbol": "EBCR.N0000",
+   "name": "E B Creasy & Company PLC",
+   "name_raw": "E B CREASY & COMPANY PLC"
+  },
+  {
+   "ticker": "ECL",
+   "symbol": "ECL.N0000",
+   "name": "E-channelling PLC",
+   "name_raw": "E-CHANNELLING PLC"
+  },
+  {
+   "ticker": "EDEN",
+   "symbol": "EDEN.N0000",
+   "name": "Eden Hotel Lanka PLC",
+   "name_raw": "EDEN HOTEL LANKA PLC"
+  },
+  {
+   "ticker": "ELPL",
+   "symbol": "ELPL.N0000",
+   "name": "Elpitiya Plantations PLC",
+   "name_raw": "ELPITIYA PLANTATIONS PLC"
+  },
+  {
+   "ticker": "EMER",
+   "symbol": "EMER.N0000",
+   "name": "Eastern Merchants PLC",
+   "name_raw": "EASTERN MERCHANTS PLC"
+  },
+  {
+   "ticker": "EML",
+   "symbol": "EML.N0000",
+   "name": "E M L Consultants PLC",
+   "name_raw": "E M L CONSULTANTS PLC"
+  },
+  {
+   "ticker": "ETWO",
+   "symbol": "ETWO.N0000",
+   "name": "Equity Two PLC",
+   "name_raw": "EQUITY TWO PLC"
+  },
+  {
+   "ticker": "EXT",
+   "symbol": "EXT.N0000",
+   "name": "Exterminators PLC",
+   "name_raw": "EXTERMINATORS PLC"
+  },
+  {
+   "ticker": "FCT",
+   "symbol": "FCT.N0000",
+   "name": "First Capital Treasuries PLC",
+   "name_raw": "FIRST CAPITAL TREASURIES PLC"
+  },
+  {
+   "ticker": "FFL",
+   "symbol": "FFL.D0000",
+   "name": "Fintrex Finance PLC",
+   "name_raw": "FINTREX FINANCE PLC"
+  },
+  {
+   "ticker": "FVH",
+   "symbol": "FVH.N0000",
+   "name": "Falcon Valley Hydro Limited",
+   "name_raw": "FALCON VALLEY HYDRO LIMITED"
+  },
+  {
+   "ticker": "GEST",
+   "symbol": "GEST.N0000",
+   "name": "Gestetner of Ceylon PLC",
+   "name_raw": "GESTETNER OF CEYLON PLC"
+  },
+  {
+   "ticker": "GHLL",
+   "symbol": "GHLL.N0000",
+   "name": "Galadari Hotels (lanka) PLC",
+   "name_raw": "GALADARI HOTELS (LANKA) PLC"
+  },
+  {
+   "ticker": "GLAS",
+   "symbol": "GLAS.N0000",
+   "name": "Pgp Glass Ceylon PLC",
+   "name_raw": "PGP GLASS CEYLON PLC"
+  },
+  {
+   "ticker": "GRAN",
+   "symbol": "GRAN.N0000",
+   "name": "Ceylon Grain Elevators PLC",
+   "name_raw": "CEYLON GRAIN ELEVATORS PLC"
+  },
+  {
+   "ticker": "GREG",
+   "symbol": "GREG.N0000",
+   "name": "Ambeon Holdings PLC",
+   "name_raw": "AMBEON HOLDINGS PLC"
+  },
+  {
+   "ticker": "GUAR",
+   "symbol": "GUAR.N0000",
+   "name": "Ceylon Guardian Investment Trust PLC",
+   "name_raw": "CEYLON GUARDIAN INVESTMENT TRUST PLC"
+  },
+  {
+   "ticker": "HAPU",
+   "symbol": "HAPU.N0000",
+   "name": "Hapugastenne Plantations PLC",
+   "name_raw": "HAPUGASTENNE PLANTATIONS PLC"
+  },
+  {
+   "ticker": "HARI",
+   "symbol": "HARI.N0000",
+   "name": "Harischandra Mills PLC",
+   "name_raw": "HARISCHANDRA MILLS PLC"
+  },
+  {
+   "ticker": "HASU",
+   "symbol": "HASU.N0000",
+   "name": "HNB Life  PLC",
+   "name_raw": "HNB LIFE  PLC"
+  },
+  {
+   "ticker": "HAYC",
+   "symbol": "HAYC.N0000",
+   "name": "Haycarb PLC",
+   "name_raw": "HAYCARB PLC"
+  },
+  {
+   "ticker": "HAYL",
+   "symbol": "HAYL.N0000",
+   "name": "Hayleys PLC",
+   "name_raw": "HAYLEYS PLC"
+  },
+  {
+   "ticker": "HAYL",
+   "symbol": "HAYL.R0000",
+   "name": "Hayleys PLC",
+   "name_raw": "HAYLEYS PLC"
+  },
+  {
+   "ticker": "HBS",
+   "symbol": "HBS.N0000",
+   "name": "Hsenid Business Solutions PLC",
+   "name_raw": "HSENID BUSINESS SOLUTIONS PLC"
+  },
+  {
+   "ticker": "HDFC",
+   "symbol": "HDFC.N0000",
+   "name": "Housing Development Finance Corporation Bank of Sri Lanka",
+   "name_raw": "HOUSING DEVELOPMENT FINANCE CORPORATION BANK OF SRI LANKA"
+  },
+  {
+   "ticker": "HELA",
+   "symbol": "HELA.N0000",
+   "name": "Hela Apparel Holdings PLC",
+   "name_raw": "HELA APPAREL HOLDINGS PLC"
+  },
+  {
+   "ticker": "HEXP",
+   "symbol": "HEXP.N0000",
+   "name": "Hayleys Fibre PLC",
+   "name_raw": "HAYLEYS FIBRE PLC"
+  },
+  {
+   "ticker": "HHL",
+   "symbol": "HHL.N0000",
+   "name": "Hemas Holdings PLC",
+   "name_raw": "HEMAS HOLDINGS PLC"
+  },
+  {
+   "ticker": "HNB",
+   "symbol": "HNB.N0000",
+   "name": "Hatton National Bank PLC",
+   "name_raw": "HATTON NATIONAL BANK PLC"
+  },
+  {
+   "ticker": "HNB",
+   "symbol": "HNB.X0000",
+   "name": "Hatton National Bank PLC",
+   "name_raw": "HATTON NATIONAL BANK PLC"
+  },
+  {
+   "ticker": "HNBF",
+   "symbol": "HNBF.N0000",
+   "name": "HNB Finance PLC",
+   "name_raw": "HNB FINANCE PLC"
+  },
+  {
+   "ticker": "HNBF",
+   "symbol": "HNBF.R0000",
+   "name": "HNB Finance PLC",
+   "name_raw": "HNB FINANCE PLC"
+  },
+  {
+   "ticker": "HNBF",
+   "symbol": "HNBF.R0001",
+   "name": "HNB Finance PLC",
+   "name_raw": "HNB FINANCE PLC"
+  },
+  {
+   "ticker": "HNBF",
+   "symbol": "HNBF.X0000",
+   "name": "HNB Finance PLC",
+   "name_raw": "HNB FINANCE PLC"
+  },
+  {
+   "ticker": "HOPL",
+   "symbol": "HOPL.N0000",
+   "name": "Horana Plantations PLC",
+   "name_raw": "HORANA PLANTATIONS PLC"
+  },
+  {
+   "ticker": "HPFL",
+   "symbol": "HPFL.N0000",
+   "name": "Lotus Hydro Power PLC",
+   "name_raw": "LOTUS HYDRO POWER PLC"
+  },
+  {
+   "ticker": "HPL",
+   "symbol": "HPL.N0000",
+   "name": "Hatton Plantations PLC",
+   "name_raw": "HATTON PLANTATIONS PLC"
+  },
+  {
+   "ticker": "HPWR",
+   "symbol": "HPWR.N0000",
+   "name": "Resus Energy PLC",
+   "name_raw": "RESUS ENERGY PLC"
+  },
+  {
+   "ticker": "HSIG",
+   "symbol": "HSIG.N0000",
+   "name": "Hotel Sigiriya PLC",
+   "name_raw": "HOTEL SIGIRIYA PLC"
+  },
+  {
+   "ticker": "HUNA",
+   "symbol": "HUNA.N0000",
+   "name": "Hunas Holdings PLC",
+   "name_raw": "HUNAS HOLDINGS PLC"
+  },
+  {
+   "ticker": "HUNT",
+   "symbol": "HUNT.N0000",
+   "name": "Hunters & Company PLC",
+   "name_raw": "HUNTERS & COMPANY PLC"
+  },
+  {
+   "ticker": "HVA",
+   "symbol": "HVA.N0000",
+   "name": "Hva Foods PLC",
+   "name_raw": "HVA FOODS PLC"
+  },
+  {
+   "ticker": "INME",
+   "symbol": "INME.N0000",
+   "name": "Insureme Insurance Brokers PLC",
+   "name_raw": "INSUREME INSURANCE BROKERS PLC"
+  },
+  {
+   "ticker": "JAT",
+   "symbol": "JAT.N0000",
+   "name": "Jat Holdings PLC",
+   "name_raw": "JAT HOLDINGS PLC"
+  },
+  {
+   "ticker": "JETS",
+   "symbol": "JETS.N0000",
+   "name": "Jetwing Symphony PLC",
+   "name_raw": "JETWING SYMPHONY PLC"
+  },
+  {
+   "ticker": "JFP",
+   "symbol": "JFP.N0000",
+   "name": "Jf Packaging PLC",
+   "name_raw": "JF PACKAGING PLC"
+  },
+  {
+   "ticker": "JINS",
+   "symbol": "JINS.N0000",
+   "name": "Janashakthi Insurance PLC",
+   "name_raw": "JANASHAKTHI INSURANCE PLC"
+  },
+  {
+   "ticker": "JKH",
+   "symbol": "JKH.N0000",
+   "name": "John Keells Holdings PLC",
+   "name_raw": "JOHN KEELLS HOLDINGS PLC"
+  },
+  {
+   "ticker": "JKL",
+   "symbol": "JKL.N0000",
+   "name": "John Keells PLC",
+   "name_raw": "JOHN KEELLS PLC"
+  },
+  {
+   "ticker": "JXG",
+   "symbol": "JXG.N0000",
+   "name": "Janashakthi PLC",
+   "name_raw": "JANASHAKTHI PLC"
+  },
+  {
+   "ticker": "KAHA",
+   "symbol": "KAHA.N0000",
+   "name": "Kahawatte Plantations PLC",
+   "name_raw": "KAHAWATTE PLANTATIONS PLC"
+  },
+  {
+   "ticker": "KCAB",
+   "symbol": "KCAB.N0000",
+   "name": "Kelani Cables PLC",
+   "name_raw": "KELANI CABLES PLC"
+  },
+  {
+   "ticker": "KDL",
+   "symbol": "KDL.N0000",
+   "name": "Kelsey Developments PLC",
+   "name_raw": "KELSEY DEVELOPMENTS PLC"
+  },
+  {
+   "ticker": "KFP",
+   "symbol": "KFP.N0000",
+   "name": "Keells Food Products PLC",
+   "name_raw": "KEELLS FOOD PRODUCTS PLC"
+  },
+  {
+   "ticker": "KGAL",
+   "symbol": "KGAL.N0000",
+   "name": "Kegalle Plantations PLC",
+   "name_raw": "KEGALLE PLANTATIONS PLC"
+  },
+  {
+   "ticker": "KHC",
+   "symbol": "KHC.N0000",
+   "name": "The Kandy Hotels Company (1938) PLC",
+   "name_raw": "THE KANDY HOTELS COMPANY (1938) PLC"
+  },
+  {
+   "ticker": "KHL",
+   "symbol": "KHL.N0000",
+   "name": "John Keells Hotels PLC",
+   "name_raw": "JOHN KEELLS HOTELS PLC"
+  },
+  {
+   "ticker": "KOTA",
+   "symbol": "KOTA.N0000",
+   "name": "Kotagala Plantations PLC",
+   "name_raw": "KOTAGALA PLANTATIONS PLC"
+  },
+  {
+   "ticker": "KOTA",
+   "symbol": "KOTA.D0000",
+   "name": "Kotagala Plantations PLC",
+   "name_raw": "KOTAGALA PLANTATIONS PLC"
+  },
+  {
+   "ticker": "KPHL",
+   "symbol": "KPHL.N0000",
+   "name": "Kapruka Holdings PLC",
+   "name_raw": "KAPRUKA HOLDINGS PLC"
+  },
+  {
+   "ticker": "KVAL",
+   "symbol": "KVAL.N0000",
+   "name": "Kelani Valley Plantations PLC",
+   "name_raw": "KELANI VALLEY PLANTATIONS PLC"
+  },
+  {
+   "ticker": "KZOO",
+   "symbol": "KZOO.N0000",
+   "name": "Ceylon Land & Equity PLC",
+   "name_raw": "CEYLON LAND & EQUITY PLC"
+  },
+  {
+   "ticker": "LALU",
+   "symbol": "LALU.N0000",
+   "name": "Lanka Aluminium Industries PLC",
+   "name_raw": "LANKA ALUMINIUM INDUSTRIES PLC"
+  },
+  {
+   "ticker": "LAMB",
+   "symbol": "LAMB.N0000",
+   "name": "Kotmale Holdings PLC",
+   "name_raw": "KOTMALE HOLDINGS PLC"
+  },
+  {
+   "ticker": "LCBF",
+   "symbol": "LCBF.N0000",
+   "name": "Lanka Credit and Business Finance PLC",
+   "name_raw": "LANKA CREDIT AND BUSINESS FINANCE PLC"
+  },
+  {
+   "ticker": "LCEY",
+   "symbol": "LCEY.N0000",
+   "name": "Lankem Ceylon PLC",
+   "name_raw": "LANKEM CEYLON PLC"
+  },
+  {
+   "ticker": "LDEV",
+   "symbol": "LDEV.N0000",
+   "name": "Lankem Developments PLC",
+   "name_raw": "LANKEM DEVELOPMENTS PLC"
+  },
+  {
+   "ticker": "LFIN",
+   "symbol": "LFIN.N0000",
+   "name": "L B Finance PLC",
+   "name_raw": "L B FINANCE PLC"
+  },
+  {
+   "ticker": "LGIL",
+   "symbol": "LGIL.N0000",
+   "name": "LOLC General Insurance PLC",
+   "name_raw": "LOLC GENERAL INSURANCE PLC"
+  },
+  {
+   "ticker": "LGL",
+   "symbol": "LGL.N0000",
+   "name": "Laugfs Gas PLC",
+   "name_raw": "LAUGFS GAS PLC"
+  },
+  {
+   "ticker": "LGL",
+   "symbol": "LGL.X0000",
+   "name": "Laugfs Gas PLC",
+   "name_raw": "LAUGFS GAS PLC"
+  },
+  {
+   "ticker": "LHCL",
+   "symbol": "LHCL.N0000",
+   "name": "The Lanka Hospitals Corporation PLC",
+   "name_raw": "THE LANKA HOSPITALS CORPORATION PLC"
+  },
+  {
+   "ticker": "LHL",
+   "symbol": "LHL.N0000",
+   "name": "The Lighthouse Hotel PLC",
+   "name_raw": "THE LIGHTHOUSE HOTEL PLC"
+  },
+  {
+   "ticker": "LIOC",
+   "symbol": "LIOC.N0000",
+   "name": "Lanka Ioc PLC",
+   "name_raw": "LANKA IOC PLC"
+  },
+  {
+   "ticker": "LION",
+   "symbol": "LION.N0000",
+   "name": "Lion Brewery Ceylon PLC",
+   "name_raw": "LION BREWERY CEYLON PLC"
+  },
+  {
+   "ticker": "LITE",
+   "symbol": "LITE.N0000",
+   "name": "Laxapana PLC",
+   "name_raw": "LAXAPANA PLC"
+  },
+  {
+   "ticker": "LLUB",
+   "symbol": "LLUB.N0000",
+   "name": "Chevron Lubricants Lanka PLC",
+   "name_raw": "CHEVRON LUBRICANTS LANKA PLC"
+  },
+  {
+   "ticker": "LMF",
+   "symbol": "LMF.N0000",
+   "name": "Lanka Milk Foods (cwe) PLC",
+   "name_raw": "LANKA MILK FOODS (CWE) PLC"
+  },
+  {
+   "ticker": "LOFC",
+   "symbol": "LOFC.N0000",
+   "name": "LOLC Finance PLC",
+   "name_raw": "LOLC FINANCE PLC"
+  },
+  {
+   "ticker": "LOLC",
+   "symbol": "LOLC.N0000",
+   "name": "LOLC Holdings PLC",
+   "name_raw": "LOLC HOLDINGS PLC"
+  },
+  {
+   "ticker": "LPL",
+   "symbol": "LPL.X0000",
+   "name": "Laugfs Power PLC",
+   "name_raw": "LAUGFS POWER PLC"
+  },
+  {
+   "ticker": "LPL",
+   "symbol": "LPL.N0000",
+   "name": "Laugfs Power PLC",
+   "name_raw": "LAUGFS POWER PLC"
+  },
+  {
+   "ticker": "LPRT",
+   "symbol": "LPRT.N0000",
+   "name": "Lake House Printers and Publishers PLC",
+   "name_raw": "LAKE HOUSE PRINTERS AND PUBLISHERS PLC"
+  },
+  {
+   "ticker": "LUMX",
+   "symbol": "LUMX.N0000",
+   "name": "Luminex PLC",
+   "name_raw": "LUMINEX PLC"
+  },
+  {
+   "ticker": "LVEF",
+   "symbol": "LVEF.N0000",
+   "name": "Lvl Energy Fund PLC",
+   "name_raw": "LVL ENERGY FUND PLC"
+  },
+  {
+   "ticker": "LVEF",
+   "symbol": "LVEF.R0000",
+   "name": "Lvl Energy Fund PLC",
+   "name_raw": "LVL ENERGY FUND PLC"
+  },
+  {
+   "ticker": "LVEN",
+   "symbol": "LVEN.N0000",
+   "name": "Lanka Ventures PLC",
+   "name_raw": "LANKA VENTURES PLC"
+  },
+  {
+   "ticker": "LWL",
+   "symbol": "LWL.R0000",
+   "name": "Lanka Walltiles PLC",
+   "name_raw": "LANKA WALLTILES PLC"
+  },
+  {
+   "ticker": "LWL",
+   "symbol": "LWL.N0000",
+   "name": "Lanka Walltiles PLC",
+   "name_raw": "LANKA WALLTILES PLC"
+  },
+  {
+   "ticker": "MADU",
+   "symbol": "MADU.N0000",
+   "name": "Madulsima Plantations PLC",
+   "name_raw": "MADULSIMA PLANTATIONS PLC"
+  },
+  {
+   "ticker": "MAL",
+   "symbol": "MAL.N0000",
+   "name": "Malwatte Valley Plantations PLC",
+   "name_raw": "MALWATTE VALLEY PLANTATIONS PLC"
+  },
+  {
+   "ticker": "MAL",
+   "symbol": "MAL.X0000",
+   "name": "Malwatte Valley Plantations PLC",
+   "name_raw": "MALWATTE VALLEY PLANTATIONS PLC"
+  },
+  {
+   "ticker": "MARA",
+   "symbol": "MARA.N0000",
+   "name": "Marawila Resorts PLC",
+   "name_raw": "MARAWILA RESORTS PLC"
+  },
+  {
+   "ticker": "MASK",
+   "symbol": "MASK.N0000",
+   "name": "Maskeliya Plantations PLC",
+   "name_raw": "MASKELIYA PLANTATIONS PLC"
+  },
+  {
+   "ticker": "MBSL",
+   "symbol": "MBSL.N0000",
+   "name": "Merchant Bank of Sri Lanka & Finance PLC",
+   "name_raw": "MERCHANT BANK OF SRI LANKA & FINANCE PLC"
+  },
+  {
+   "ticker": "MBSL",
+   "symbol": "MBSL.P0000",
+   "name": "Merchant Bank of Sri Lanka & Finance PLC",
+   "name_raw": "MERCHANT BANK OF SRI LANKA & FINANCE PLC"
+  },
+  {
+   "ticker": "MBSL",
+   "symbol": "MBSL.R0001",
+   "name": "Merchant Bank of Sri Lanka & Finance PLC",
+   "name_raw": "MERCHANT BANK OF SRI LANKA & FINANCE PLC"
+  },
+  {
+   "ticker": "MCPL",
+   "symbol": "MCPL.N0000",
+   "name": "Mahaweli Coconut Plantations PLC",
+   "name_raw": "MAHAWELI COCONUT PLANTATIONS PLC"
+  },
+  {
+   "ticker": "MDL",
+   "symbol": "MDL.N0000",
+   "name": "Myland Developments PLC",
+   "name_raw": "MYLAND DEVELOPMENTS PLC"
+  },
+  {
+   "ticker": "MEL",
+   "symbol": "MEL.N0000",
+   "name": "Greentech Energy PLC",
+   "name_raw": "GREENTECH ENERGY PLC"
+  },
+  {
+   "ticker": "MELS",
+   "symbol": "MELS.N0000",
+   "name": "Melstacorp PLC",
+   "name_raw": "MELSTACORP PLC"
+  },
+  {
+   "ticker": "MERC",
+   "symbol": "MERC.N0000",
+   "name": "Mercantile Investments and Finance PLC",
+   "name_raw": "MERCANTILE INVESTMENTS AND FINANCE PLC"
+  },
+  {
+   "ticker": "MERC",
+   "symbol": "MERC.R0000",
+   "name": "Mercantile Investments and Finance PLC",
+   "name_raw": "MERCANTILE INVESTMENTS AND FINANCE PLC"
+  },
+  {
+   "ticker": "MFPE",
+   "symbol": "MFPE.N0000",
+   "name": "Maharaja Foods PLC",
+   "name_raw": "MAHARAJA FOODS PLC"
+  },
+  {
+   "ticker": "MGT",
+   "symbol": "MGT.N0000",
+   "name": "Hayleys Fabric PLC",
+   "name_raw": "HAYLEYS FABRIC PLC"
+  },
+  {
+   "ticker": "MHDL",
+   "symbol": "MHDL.N0000",
+   "name": "Millennium Housing Developers PLC",
+   "name_raw": "MILLENNIUM HOUSING DEVELOPERS PLC"
+  },
+  {
+   "ticker": "MIFL",
+   "symbol": "MIFL",
+   "name": "Mahindra Ideal Finance PLC",
+   "name_raw": "MAHINDRA IDEAL FINANCE PLC"
+  },
+  {
+   "ticker": "MRH",
+   "symbol": "MRH.N0000",
+   "name": "Mahaweli Reach Hotels PLC",
+   "name_raw": "MAHAWELI REACH HOTELS PLC"
+  },
+  {
+   "ticker": "MSL",
+   "symbol": "MSL.N0000",
+   "name": "Mercantile Shipping Company PLC",
+   "name_raw": "MERCANTILE SHIPPING COMPANY PLC"
+  },
+  {
+   "ticker": "MULL",
+   "symbol": "MULL.N0000",
+   "name": "Muller and Phipps (ceylon) PLC",
+   "name_raw": "MULLER AND PHIPPS (CEYLON) PLC"
+  },
+  {
+   "ticker": "NAMU",
+   "symbol": "NAMU.N0000",
+   "name": "Namunukula Plantations PLC",
+   "name_raw": "NAMUNUKULA PLANTATIONS PLC"
+  },
+  {
+   "ticker": "NAVF",
+   "symbol": "NAVF.U0000",
+   "name": "Namal Acuity Value Fund",
+   "name_raw": "NAMAL ACUITY VALUE FUND"
+  },
+  {
+   "ticker": "NDB",
+   "symbol": "NDB.N0000",
+   "name": "National Development Bank PLC",
+   "name_raw": "NATIONAL DEVELOPMENT BANK PLC"
+  },
+  {
+   "ticker": "NEH",
+   "symbol": "NEH.N0000",
+   "name": "The Nuwara Eliya Hotels Company PLC",
+   "name_raw": "THE NUWARA ELIYA HOTELS COMPANY PLC"
+  },
+  {
+   "ticker": "NHL",
+   "symbol": "NHL.N0000",
+   "name": "Nawaloka Hospitals PLC",
+   "name_raw": "NAWALOKA HOSPITALS PLC"
+  },
+  {
+   "ticker": "NTB",
+   "symbol": "NTB.X0000",
+   "name": "Nations Trust Bank PLC",
+   "name_raw": "NATIONS TRUST BANK PLC"
+  },
+  {
+   "ticker": "NTB",
+   "symbol": "NTB.R0000",
+   "name": "Nations Trust Bank PLC",
+   "name_raw": "NATIONS TRUST BANK PLC"
+  },
+  {
+   "ticker": "NTB",
+   "symbol": "NTB.R0001",
+   "name": "Nations Trust Bank PLC",
+   "name_raw": "NATIONS TRUST BANK PLC"
+  },
+  {
+   "ticker": "NTB",
+   "symbol": "NTB.N0000",
+   "name": "Nations Trust Bank PLC",
+   "name_raw": "NATIONS TRUST BANK PLC"
+  },
+  {
+   "ticker": "ODEL",
+   "symbol": "ODEL.N0000",
+   "name": "Odel PLC",
+   "name_raw": "ODEL PLC"
+  },
+  {
+   "ticker": "OFEQ",
+   "symbol": "OFEQ.N0000",
+   "name": "Office Equipment PLC",
+   "name_raw": "OFFICE EQUIPMENT PLC"
+  },
+  {
+   "ticker": "ONAL",
+   "symbol": "ONAL.N0000",
+   "name": "On Ally Holdings PLC",
+   "name_raw": "ON ALLY HOLDINGS PLC"
+  },
+  {
+   "ticker": "OSEA",
+   "symbol": "OSEA.N0000",
+   "name": "Overseas Realty (ceylon) PLC",
+   "name_raw": "OVERSEAS REALTY (CEYLON) PLC"
+  },
+  {
+   "ticker": "PABC",
+   "symbol": "PABC.N0000",
+   "name": "Pan Asia Banking Corporation PLC",
+   "name_raw": "PAN ASIA BANKING CORPORATION PLC"
+  },
+  {
+   "ticker": "PACK",
+   "symbol": "PACK.N0000",
+   "name": "Ex-pack Corrugated Cartons PLC",
+   "name_raw": "EX-PACK CORRUGATED CARTONS PLC"
+  },
+  {
+   "ticker": "PALM",
+   "symbol": "PALM.N0000",
+   "name": "Palm Garden Hotels PLC",
+   "name_raw": "PALM GARDEN HOTELS PLC"
+  },
+  {
+   "ticker": "PAP",
+   "symbol": "PAP.N0000",
+   "name": "Panasian Power PLC",
+   "name_raw": "PANASIAN POWER PLC"
+  },
+  {
+   "ticker": "PARA",
+   "symbol": "PARA.N0000",
+   "name": "Paragon Ceylon PLC",
+   "name_raw": "PARAGON CEYLON PLC"
+  },
+  {
+   "ticker": "PARQ",
+   "symbol": "PARQ.N0000",
+   "name": "Swisstek (ceylon) PLC",
+   "name_raw": "SWISSTEK (CEYLON) PLC"
+  },
+  {
+   "ticker": "PEG",
+   "symbol": "PEG.N0000",
+   "name": "Pegasus Hotels of Ceylon PLC",
+   "name_raw": "PEGASUS HOTELS OF CEYLON PLC"
+  },
+  {
+   "ticker": "PHAR",
+   "symbol": "PHAR.N0000",
+   "name": "Colombo City Holdings PLC",
+   "name_raw": "COLOMBO CITY HOLDINGS PLC"
+  },
+  {
+   "ticker": "PINS",
+   "symbol": "PINS.N0000",
+   "name": "People's Insurance PLC",
+   "name_raw": "PEOPLE'S INSURANCE PLC"
+  },
+  {
+   "ticker": "PKME",
+   "symbol": "PKME.N0000",
+   "name": "Digital Mobility Solutions Lanka PLC",
+   "name_raw": "DIGITAL MOBILITY SOLUTIONS LANKA PLC"
+  },
+  {
+   "ticker": "PLC",
+   "symbol": "PLC.N0000",
+   "name": "People's Leasing & Finance PLC",
+   "name_raw": "PEOPLE'S LEASING & FINANCE PLC"
+  },
+  {
+   "ticker": "PLR",
+   "symbol": "PLR.N0000",
+   "name": "Prime Lands Residencies PLC",
+   "name_raw": "PRIME LANDS RESIDENCIES PLC"
+  },
+  {
+   "ticker": "PMB",
+   "symbol": "PMB.N0000",
+   "name": "Pmf Finance PLC",
+   "name_raw": "PMF FINANCE PLC"
+  },
+  {
+   "ticker": "RAL",
+   "symbol": "RAL.N0000",
+   "name": "Renuka Agri Foods PLC",
+   "name_raw": "RENUKA AGRI FOODS PLC"
+  },
+  {
+   "ticker": "RCH",
+   "symbol": "RCH.N0000",
+   "name": "Renuka Hotels PLC",
+   "name_raw": "RENUKA HOTELS PLC"
+  },
+  {
+   "ticker": "RCL",
+   "symbol": "RCL.N0000",
+   "name": "Royal Ceramics Lanka PLC",
+   "name_raw": "ROYAL CERAMICS LANKA PLC"
+  },
+  {
+   "ticker": "REEF",
+   "symbol": "REEF.N0000",
+   "name": "Citrus Leisure  PLC",
+   "name_raw": "CITRUS LEISURE  PLC"
+  },
+  {
+   "ticker": "RENU",
+   "symbol": "RENU.N0000",
+   "name": "Renuka City Hotel PLC",
+   "name_raw": "RENUKA CITY HOTEL PLC"
+  },
+  {
+   "ticker": "REXP",
+   "symbol": "REXP.N0000",
+   "name": "Richard Pieris Exports PLC",
+   "name_raw": "RICHARD PIERIS EXPORTS PLC"
+  },
+  {
+   "ticker": "RFL",
+   "symbol": "RFL.N0000",
+   "name": "Ramboda Falls PLC",
+   "name_raw": "RAMBODA FALLS PLC"
+  },
+  {
+   "ticker": "RGEM",
+   "symbol": "RGEM.N0000",
+   "name": "Radiant Gems International PLC",
+   "name_raw": "RADIANT GEMS INTERNATIONAL PLC"
+  },
+  {
+   "ticker": "RHL",
+   "symbol": "RHL.X0000",
+   "name": "Renuka Holdings PLC",
+   "name_raw": "RENUKA HOLDINGS PLC"
+  },
+  {
+   "ticker": "RHL",
+   "symbol": "RHL.N0000",
+   "name": "Renuka Holdings PLC",
+   "name_raw": "RENUKA HOLDINGS PLC"
+  },
+  {
+   "ticker": "RHTL",
+   "symbol": "RHTL.N0000",
+   "name": "The Fortress Resorts PLC",
+   "name_raw": "THE FORTRESS RESORTS PLC"
+  },
+  {
+   "ticker": "RICH",
+   "symbol": "RICH.N0000",
+   "name": "Richard Pieris and Company PLC",
+   "name_raw": "RICHARD PIERIS AND COMPANY PLC"
+  },
+  {
+   "ticker": "RIL",
+   "symbol": "RIL.N0000",
+   "name": "R I L Property PLC",
+   "name_raw": "R I L PROPERTY PLC"
+  },
+  {
+   "ticker": "RPBH",
+   "symbol": "RPBH.N0000",
+   "name": "Royal Palms Beach Hotels PLC",
+   "name_raw": "ROYAL PALMS BEACH HOTELS PLC"
+  },
+  {
+   "ticker": "RWSL",
+   "symbol": "RWSL.N0000",
+   "name": "Raigam Wayamba Salterns PLC",
+   "name_raw": "RAIGAM WAYAMBA SALTERNS PLC"
+  },
+  {
+   "ticker": "SAMP",
+   "symbol": "SAMP.N0000",
+   "name": "Sampath Bank PLC",
+   "name_raw": "SAMPATH BANK PLC"
+  },
+  {
+   "ticker": "SCAP",
+   "symbol": "SCAP.N0000",
+   "name": "Softlogic Capital PLC",
+   "name_raw": "SOFTLOGIC CAPITAL PLC"
+  },
+  {
+   "ticker": "SDB",
+   "symbol": "SDB.N0000",
+   "name": "Sanasa Development Bank PLC",
+   "name_raw": "SANASA DEVELOPMENT BANK PLC"
+  },
+  {
+   "ticker": "SDF",
+   "symbol": "SDF.N0000",
+   "name": "Sarvodaya Development Finance PLC",
+   "name_raw": "SARVODAYA DEVELOPMENT FINANCE PLC"
+  },
+  {
+   "ticker": "SEMB",
+   "symbol": "SEMB.N0000",
+   "name": "Smb Finance PLC",
+   "name_raw": "SMB FINANCE PLC"
+  },
+  {
+   "ticker": "SEMB",
+   "symbol": "SEMB.X0000",
+   "name": "Smb Finance PLC",
+   "name_raw": "SMB FINANCE PLC"
+  },
+  {
+   "ticker": "SERV",
+   "symbol": "SERV.N0000",
+   "name": "The Kingsbury PLC",
+   "name_raw": "THE KINGSBURY PLC"
+  },
+  {
+   "ticker": "SEYB",
+   "symbol": "SEYB.N0000",
+   "name": "Seylan Bank PLC",
+   "name_raw": "SEYLAN BANK PLC"
+  },
+  {
+   "ticker": "SEYB",
+   "symbol": "SEYB.X0000",
+   "name": "Seylan Bank PLC",
+   "name_raw": "SEYLAN BANK PLC"
+  },
+  {
+   "ticker": "SFCL",
+   "symbol": "SFCL.N0000",
+   "name": "Senkadagala Finance PLC",
+   "name_raw": "SENKADAGALA FINANCE PLC"
+  },
+  {
+   "ticker": "SFIN",
+   "symbol": "SFIN.N0000",
+   "name": "Singer Finance (lanka) PLC",
+   "name_raw": "SINGER FINANCE (LANKA) PLC"
+  },
+  {
+   "ticker": "SFIN",
+   "symbol": "SFIN.R0000",
+   "name": "Singer Finance (lanka) PLC",
+   "name_raw": "SINGER FINANCE (LANKA) PLC"
+  },
+  {
+   "ticker": "SHAW",
+   "symbol": "SHAW.N0000",
+   "name": "Lee Hedges PLC",
+   "name_raw": "LEE HEDGES PLC"
+  },
+  {
+   "ticker": "SHL",
+   "symbol": "SHL.N0000",
+   "name": "Softlogic Holdings PLC",
+   "name_raw": "SOFTLOGIC HOLDINGS PLC"
+  },
+  {
+   "ticker": "SHL",
+   "symbol": "SHL.W0000",
+   "name": "Softlogic Holdings PLC",
+   "name_raw": "SOFTLOGIC HOLDINGS PLC"
+  },
+  {
+   "ticker": "SHOT",
+   "symbol": "SHOT.X0000",
+   "name": "Serendib Hotels PLC",
+   "name_raw": "SERENDIB HOTELS PLC"
+  },
+  {
+   "ticker": "SHOT",
+   "symbol": "SHOT.N0000",
+   "name": "Serendib Hotels PLC",
+   "name_raw": "SERENDIB HOTELS PLC"
+  },
+  {
+   "ticker": "SIC",
+   "symbol": "SIC.D0000",
+   "name": "Sanasa Life Insurance Company PLC",
+   "name_raw": "SANASA LIFE INSURANCE COMPANY PLC"
+  },
+  {
+   "ticker": "SIGV",
+   "symbol": "SIGV.N0000",
+   "name": "Sigiriya Village Hotels PLC",
+   "name_raw": "SIGIRIYA VILLAGE HOTELS PLC"
+  },
+  {
+   "ticker": "SIL",
+   "symbol": "SIL.N0000",
+   "name": "Samson International PLC",
+   "name_raw": "SAMSON INTERNATIONAL PLC"
+  },
+  {
+   "ticker": "SING",
+   "symbol": "SING.N0000",
+   "name": "Standard Capital PLC",
+   "name_raw": "STANDARD CAPITAL PLC"
+  },
+  {
+   "ticker": "SINH",
+   "symbol": "SINH.N0000",
+   "name": "Singhe Hospitals PLC",
+   "name_raw": "SINGHE HOSPITALS PLC"
+  },
+  {
+   "ticker": "SINS",
+   "symbol": "SINS.N0000",
+   "name": "Singer (sri Lanka) PLC",
+   "name_raw": "SINGER (SRI LANKA) PLC"
+  },
+  {
+   "ticker": "SIRA",
+   "symbol": "SIRA.N0000",
+   "name": "Sierra Cables PLC",
+   "name_raw": "SIERRA CABLES PLC"
+  },
+  {
+   "ticker": "SLFL",
+   "symbol": "SLFL",
+   "name": "Siyapatha Finance PLC",
+   "name_raw": "SIYAPATHA FINANCE PLC"
+  },
+  {
+   "ticker": "SLND",
+   "symbol": "SLND.N0000",
+   "name": "Serendib Land PLC",
+   "name_raw": "SERENDIB LAND PLC"
+  },
+  {
+   "ticker": "SLTL",
+   "symbol": "SLTL.N0000",
+   "name": "Sri Lanka Telecom PLC",
+   "name_raw": "SRI LANKA TELECOM PLC"
+  },
+  {
+   "ticker": "SMOT",
+   "symbol": "SMOT.N0000",
+   "name": "Sathosa Motors PLC",
+   "name_raw": "SATHOSA MOTORS PLC"
+  },
+  {
+   "ticker": "SOY",
+   "symbol": "SOY.N0000",
+   "name": "Convenience  Foods (lanka )PLC",
+   "name_raw": "CONVENIENCE  FOODS (LANKA )PLC"
+  },
+  {
+   "ticker": "SPEN",
+   "symbol": "SPEN.N0000",
+   "name": "Aitken Spence PLC",
+   "name_raw": "AITKEN SPENCE PLC"
+  },
+  {
+   "ticker": "STAF",
+   "symbol": "STAF.N0000",
+   "name": "Dolphin Hotels PLC",
+   "name_raw": "DOLPHIN HOTELS PLC"
+  },
+  {
+   "ticker": "SUN",
+   "symbol": "SUN.N0000",
+   "name": "Sunshine Holdings PLC",
+   "name_raw": "SUNSHINE HOLDINGS PLC"
+  },
+  {
+   "ticker": "SWAD",
+   "symbol": "SWAD.N0000",
+   "name": "Swadeshi Industrial Works PLC",
+   "name_raw": "SWADESHI INDUSTRIAL WORKS PLC"
+  },
+  {
+   "ticker": "TAFL",
+   "symbol": "TAFL.N0000",
+   "name": "Three Acre Farms PLC",
+   "name_raw": "THREE ACRE FARMS PLC"
+  },
+  {
+   "ticker": "TAJ",
+   "symbol": "TAJ.R0000",
+   "name": "Tal Lanka Hotels PLC",
+   "name_raw": "TAL LANKA HOTELS PLC"
+  },
+  {
+   "ticker": "TAJ",
+   "symbol": "TAJ.N0000",
+   "name": "Tal Lanka Hotels PLC",
+   "name_raw": "TAL LANKA HOTELS PLC"
+  },
+  {
+   "ticker": "TANG",
+   "symbol": "TANG.N0000",
+   "name": "Tangerine Beach Hotels PLC",
+   "name_raw": "TANGERINE BEACH HOTELS PLC"
+  },
+  {
+   "ticker": "TAP",
+   "symbol": "TAP.N0000",
+   "name": "Ambeon Capital PLC",
+   "name_raw": "AMBEON CAPITAL PLC"
+  },
+  {
+   "ticker": "TESS",
+   "symbol": "TESS.X0000",
+   "name": "Tess Agro PLC",
+   "name_raw": "TESS AGRO PLC"
+  },
+  {
+   "ticker": "TESS",
+   "symbol": "TESS.N0000",
+   "name": "Tess Agro PLC",
+   "name_raw": "TESS AGRO PLC"
+  },
+  {
+   "ticker": "TILE",
+   "symbol": "TILE.N0000",
+   "name": "Lanka Tiles PLC",
+   "name_raw": "LANKA TILES PLC"
+  },
+  {
+   "ticker": "TJL",
+   "symbol": "TJL.N0000",
+   "name": "Teejay Lanka PLC",
+   "name_raw": "TEEJAY LANKA PLC"
+  },
+  {
+   "ticker": "TKYO",
+   "symbol": "TKYO.X0000",
+   "name": "Tokyo Cement Company (lanka) PLC",
+   "name_raw": "TOKYO CEMENT COMPANY (LANKA) PLC"
+  },
+  {
+   "ticker": "TKYO",
+   "symbol": "TKYO.N0000",
+   "name": "Tokyo Cement Company (lanka) PLC",
+   "name_raw": "TOKYO CEMENT COMPANY (LANKA) PLC"
+  },
+  {
+   "ticker": "TPL",
+   "symbol": "TPL.N0000",
+   "name": "Talawakelle Tea Estates  PLC",
+   "name_raw": "TALAWAKELLE TEA ESTATES  PLC"
+  },
+  {
+   "ticker": "TRAN",
+   "symbol": "TRAN.N0000",
+   "name": "Trans Asia Hotels PLC",
+   "name_raw": "TRANS ASIA HOTELS PLC"
+  },
+  {
+   "ticker": "TSML",
+   "symbol": "TSML.N0000",
+   "name": "Tea Smallholder Factories PLC",
+   "name_raw": "TEA SMALLHOLDER FACTORIES PLC"
+  },
+  {
+   "ticker": "TYRE",
+   "symbol": "TYRE.N0000",
+   "name": "Kelani Tyres PLC",
+   "name_raw": "KELANI TYRES PLC"
+  },
+  {
+   "ticker": "UAL",
+   "symbol": "UAL.N0000",
+   "name": "Union Assurance PLC",
+   "name_raw": "UNION ASSURANCE PLC"
+  },
+  {
+   "ticker": "UBC",
+   "symbol": "UBC.N0000",
+   "name": "Union Bank of Colombo PLC",
+   "name_raw": "UNION BANK OF COLOMBO PLC"
+  },
+  {
+   "ticker": "UBC",
+   "symbol": "UBC.R0000",
+   "name": "Union Bank of Colombo PLC",
+   "name_raw": "UNION BANK OF COLOMBO PLC"
+  },
+  {
+   "ticker": "UBF",
+   "symbol": "UBF.N0000",
+   "name": "Ub Finance PLC",
+   "name_raw": "UB FINANCE PLC"
+  },
+  {
+   "ticker": "UCAR",
+   "symbol": "UCAR.N0000",
+   "name": "Union Chemicals Lanka PLC",
+   "name_raw": "UNION CHEMICALS LANKA PLC"
+  },
+  {
+   "ticker": "UDPL",
+   "symbol": "UDPL.N0000",
+   "name": "Udapussellawa Plantations PLC",
+   "name_raw": "UDAPUSSELLAWA PLANTATIONS PLC"
+  },
+  {
+   "ticker": "UML",
+   "symbol": "UML.N0000",
+   "name": "United Motors Lanka PLC",
+   "name_raw": "UNITED MOTORS LANKA PLC"
+  },
+  {
+   "ticker": "VFIN",
+   "symbol": "VFIN.N0000",
+   "name": "Vallibel Finance PLC",
+   "name_raw": "VALLIBEL FINANCE PLC"
+  },
+  {
+   "ticker": "VFIN",
+   "symbol": "VFIN.R0000",
+   "name": "Vallibel Finance PLC",
+   "name_raw": "VALLIBEL FINANCE PLC"
+  },
+  {
+   "ticker": "VLL",
+   "symbol": "VLL.X0000",
+   "name": "Vidullanka PLC",
+   "name_raw": "VIDULLANKA PLC"
+  },
+  {
+   "ticker": "VLL",
+   "symbol": "VLL.N0000",
+   "name": "Vidullanka PLC",
+   "name_raw": "VIDULLANKA PLC"
+  },
+  {
+   "ticker": "VONE",
+   "symbol": "VONE.N0000",
+   "name": "Vallibel One PLC",
+   "name_raw": "VALLIBEL ONE PLC"
+  },
+  {
+   "ticker": "VPEL",
+   "symbol": "VPEL.N0000",
+   "name": "Vallibel Power Erathna PLC",
+   "name_raw": "VALLIBEL POWER ERATHNA PLC"
+  },
+  {
+   "ticker": "WAPO",
+   "symbol": "WAPO.N0000",
+   "name": "Galle Face Capital Partners PLC",
+   "name_raw": "GALLE FACE CAPITAL PARTNERS PLC"
+  },
+  {
+   "ticker": "WAPO",
+   "symbol": "WAPO.R0000",
+   "name": "Galle Face Capital Partners PLC",
+   "name_raw": "GALLE FACE CAPITAL PARTNERS PLC"
+  },
+  {
+   "ticker": "WATA",
+   "symbol": "WATA.N0000",
+   "name": "Watawala Plantations PLC",
+   "name_raw": "WATAWALA PLANTATIONS PLC"
+  },
+  {
+   "ticker": "WIND",
+   "symbol": "WIND.N0000",
+   "name": "Windforce PLC",
+   "name_raw": "WINDFORCE PLC"
+  },
+  {
+   "ticker": "WLTH",
+   "symbol": "WLTH.N0000",
+   "name": "Wealthtrust Securities PLC",
+   "name_raw": "WEALTHTRUST SECURITIES PLC"
+  },
+  {
+   "ticker": "YORK",
+   "symbol": "YORK.N0000",
+   "name": "York Arcade Holdings PLC",
+   "name_raw": "YORK ARCADE HOLDINGS PLC"
+  }
+ ]
+}
