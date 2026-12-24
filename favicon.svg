@@ -1,1 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" fill="#ffffff"/><text x="32" y="47" font-family="Times New Roman, Times, serif" font-size="46" font-weight="700" fill="#000000" text-anchor="middle">R</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" role="img" aria-label="RupeeWire">
+  <rect width="180" height="180" fill="#000000"/>
+  <text x="28" y="142" font-family="Times New Roman, Times, serif" font-size="160" font-weight="700" fill="#ffffff">R</text>
+  <polyline points="18,128 74,128 96,84 122,152 142,112 172,112" fill="none" stroke="#ffffff" stroke-width="9" stroke-linejoin="miter" stroke-linecap="square"/>
+</svg>
