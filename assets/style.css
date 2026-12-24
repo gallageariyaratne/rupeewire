@@ -197,24 +197,13 @@ footer p{text-align:center;margin:4px 0}
   .mainnav a{padding:10px 9px;font-size:11px}
 }
 
-/* Images and video: square corners, typographic captions, no shadows */
+/* Images: square corners, typographic captions, no shadows */
 .lead-figure{margin:14px 0 16px}
 .lead-figure img{display:block;width:100%;height:auto}
 .lead-figure figcaption{font-family:var(--sans);font-size:11px;color:var(--muted);
   margin-top:7px}
 .story-thumb{float:right;width:190px;height:auto;margin:4px 0 14px 24px}
 .story.has-thumb::after{content:"";display:block;clear:both}
-.video-facade{position:relative;margin-top:14px;background:#000000}
-.video-facade img{display:block;width:100%;height:auto}
-.video-facade iframe{display:block;width:100%;aspect-ratio:16/9;border:0}
-.video-facade button{position:absolute;inset:0;width:100%;background:none;
-  border:0;cursor:pointer;padding:0}
-.play-mark{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
-  width:58px;height:58px;background:#000000}
-.play-mark::after{content:"";position:absolute;left:23px;top:17px;
-  border-left:18px solid #ffffff;border-top:12px solid transparent;
-  border-bottom:12px solid transparent}
-.video-facade button:hover .play-mark{background:#333333}
 @media(max-width:900px){
   .story-thumb{width:128px;margin-left:16px}
 }
@@ -225,7 +214,7 @@ footer p{text-align:center;margin:4px 0}
 .skip-link:focus{left:0;color:#ffffff}
 .visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;
   clip:rect(0 0 0 0);white-space:nowrap}
-a:focus-visible,button:focus-visible,input:focus-visible,{
+a:focus-visible,button:focus-visible,input:focus-visible,iframe:focus-visible{
   outline:2px solid var(--link);outline-offset:2px}
 .signup-box button{cursor:pointer}
 .signup-box button:hover{background:#333333}

@@ -108,7 +108,7 @@ function renderWire() {
       <div class="kicker">${esc(a.type)}${a.paid ? ' <span class="paid-label">Press Release</span>' : ""}</div>
       <h3><a href="#announcement/${encodeURIComponent(a.id)}">${esc(a.headline)}</a></h3>
       ${i === 0 ? figure : ""}
-      <p class="byline">${esc(a.source_name)} &middot; ${esc(a.published_colombo || a.date || "")}
+      <p class="byline">${esc(a.published_colombo || a.date || "")}
         ${a.ticker ? `&middot; <a href="#wire" class="ticker-link" data-ticker="${esc(a.ticker)}">${esc(a.ticker)}</a>` : ""}
         ${a.company ? `&middot; ${esc(a.company)}` : ""}</p>
       <p class="summary">${esc(a.summary)}</p>
@@ -167,9 +167,7 @@ function renderReader(id) {
     <div class="doc-frame"><iframe src="${esc(docs[0].url)}" title="Full announcement document from ${esc(a.company || "the company")}" loading="lazy"></iframe></div>
     <ul class="doc-list">
       ${docs.map((d) => `<li><a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.name)}</a>${esc(fmtSize(d.size))}</li>`).join("")}
-    </ul>` : ""}
-    <p class="source">Source: ${esc(a.source_name)} filing${a.date ? `, ${esc(a.date)}` : ""}.
-      <a href="${esc(a.source_url)}" target="_blank" rel="noopener">Original filing on cse.lk</a></p>`;
+    </ul>` : ""}`;
   body.querySelectorAll(".ticker-link").forEach((b) =>
     b.addEventListener("click", (e) => { e.preventDefault(); setTickerQuery(b.dataset.ticker); }));
 }
@@ -254,21 +252,6 @@ async function loadMarket() {
   } catch (e) { /* keep the live at launch fallback labels */ }
 }
 
-/* Video: click to load the official CSE Sri Lanka uploads playlist.
-   No YouTube iframe or tracking loads until the reader presses play. */
-const videoPlay = $("#videoPlay");
-if (videoPlay) {
-  videoPlay.addEventListener("click", () => {
-    const frame = document.createElement("iframe");
-    frame.src = "https://www.youtube-nocookie.com/embed?listType=playlist" +
-      "&list=UU3BPD9JfNz_jsyHjMVM1LSQ&autoplay=1";
-    frame.title = "Colombo Stock Exchange videos on YouTube";
-    frame.allow = "accelerometer; autoplay; encrypted-media; picture-in-picture";
-    frame.allowFullscreen = true;
-    frame.loading = "lazy";
-    $("#videoFacade").replaceChildren(frame);
-  });
-}
 
 /* Load */
 async function load() {
