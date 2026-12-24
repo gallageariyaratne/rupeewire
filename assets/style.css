@@ -243,6 +243,6 @@ footer a{color:var(--link)}
   .doc-frame iframe{height:70vh}
 }
 
-.briefing-band{grid-column:1/-1;width:100%;max-width:560px;margin:60px auto 10px;text-align:left}
+.briefing-band{width:560px;max-width:100%;margin:60px auto 10px;text-align:left}
 .briefing-band h3{font-size:20px;margin:0 0 6px}
 .briefing-band p{color:var(--muted);margin:0 0 14px}
