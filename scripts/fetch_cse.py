@@ -26,6 +26,7 @@ import json
 import re
 import sys
 import time
+import urllib.parse
 import urllib.request
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
@@ -87,18 +88,155 @@ HEADLINE_PHRASE = {
     "CORPORATE DISCLOSURE": "makes a corporate disclosure",
 }
 
-# One line "what this means" per wire type. Factual only, never advice.
-WHAT_IT_MEANS = {
-    "Dividends": "Shareholders on the register on the record date receive the payment. Check the filing for the amount per share and payment date.",
-    "Rights and Debentures": "The company is raising money from shareholders or debt investors. Existing shareholders should check whether they can or must take part, and by when.",
-    "Board Changes": "A change in who sits on the board. The filing names the person, their role and the effective date.",
-    "Director Dealings": "A director or a connected party has bought or sold shares. The filing shows the number of shares and the price.",
-    "Trading Halts": "Trading in the shares was paused or has resumed. Halts usually surround price sensitive news, so read the related filing.",
-    "AGMs and EGMs": "Shareholders are being asked to vote. The filing lists the resolutions and the meeting date.",
-    "Deals and Acquisitions": "The company is buying, selling or restructuring a business or stake. The filing gives the value and any approvals still needed.",
-    "Financial Reports": "A financial document has been filed with the Exchange. Open the source document for the full numbers.",
-    "Corporate Disclosures": "A formal disclosure to the Exchange under the Listing Rules. The filing itself is the authoritative version.",
+# Full announcement detail. The CSE site itself loads each general
+# announcement from POST /api/getAnnouncementById (form field
+# announcementId), which returns reqBaseAnnouncement (all structured
+# fields) and reqAnnouncementDocs (PDFs on cdn.cse.lk, embeddable).
+# Verified live 24 Dec 2026. Details are cached in data/raw/detail/ so
+# each run only fetches announcements it has not seen before.
+DETAIL_DIR = RAW_DIR / "detail"
+CDN = "https://cdn.cse.lk"
+
+DETAIL_SKIP = {
+    "id", "dType", "cbApproved", "cbApprovedReceived", "cbApprovedNotRequired",
+    "cbApprovedPending", "approveStatus", "approveStatusDisplay", "cseComment",
+    "createdDate", "updatedDate", "company", "profile", "announcementDocuments",
+    "dirId", "logoUrl",
 }
+DETAIL_LABELS = {
+    "remarks": "Announcement", "dateOfAnnouncement": "Date of announcement",
+    "symbol": "Ticker", "companyName": "Company",
+    "dirList": "Director appointed", "anuResDirectors": "Director resigned",
+    "directorTransactions": "Director transactions",
+    "dircetorsName": "Director", "natureOfDir": "Nature of directorship",
+    "relInterestAccountName": "Related interest account",
+    "dateOfNotification": "Date of notification",
+    "recordDate": "Record date", "paymentDate": "Payment date",
+    "agmDate": "AGM date", "dateOfAgm": "EGM date",
+    "dateOfAgmInitial": "Date of initial AGM announcement",
+    "dateOfEgm": "EGM date", "time": "Time", "venue": "Venue",
+    "resToBePassed": "Resolutions to be passed",
+    "resolutionApproved": "Resolutions approved",
+    "perposeOfTheIssue": "Purpose of the issue",
+    "numOfVotingShrsIssued": "Voting shares to be issued",
+    "votingShrsPropToBeIssued": "Proportion", "votingShareConsideration": "Consideration per share (LKR)",
+    "curStatCapOfEntity": "Current stated capital (LKR)",
+    "allotment": "Allotment", "xr": "XR date", "xc": "XC date", "xd": "XD date",
+    "tradingCommencement": "Trading commencement", "tradingSuspended": "Trading suspended",
+    "type": "Type",
+}
+
+
+def detail_label(key):
+    if key in DETAIL_LABELS:
+        return DETAIL_LABELS[key]
+    text = re.sub(r"(?<=[a-z0-9])(?=[A-Z])", " ", key)
+    text = text.replace("_", " ").strip()
+    return text[:1].upper() + text[1:]
+
+
+def detail_value(value):
+    if isinstance(value, bool):
+        return "Yes" if value else "No"
+    if isinstance(value, (int, float)):
+        if float(value).is_integer():
+            return f"{int(value):,}"
+        return f"{value:,.2f}".rstrip("0").rstrip(".")
+    return re.sub(r"\s+", " ", str(value)).strip()
+
+
+def flatten_details(base):
+    """Structured CSE fields -> ordered [{label, value}] for the reader."""
+    details = []
+    for key, value in (base or {}).items():
+        if key in DETAIL_SKIP or value in (None, "", [], {}):
+            continue
+        label = detail_label(key)
+        if isinstance(value, list):
+            entries = []
+            for entry in value:
+                if isinstance(entry, dict):
+                    parts = [f"{detail_label(k)}: {detail_value(v)}"
+                             for k, v in entry.items()
+                             if k not in DETAIL_SKIP and v not in (None, "", [], {})]
+                    if parts:
+                        entries.append("; ".join(parts))
+                elif entry not in (None, ""):
+                    entries.append(detail_value(entry))
+            for i, entry in enumerate(entries):
+                details.append({"label": label if len(entries) == 1 else f"{label} {i + 1}",
+                                "value": entry})
+        elif isinstance(value, dict):
+            parts = [f"{detail_label(k)}: {detail_value(v)}"
+                     for k, v in value.items()
+                     if k not in DETAIL_SKIP and v not in (None, "", [], {})]
+            if parts:
+                details.append({"label": label, "value": "; ".join(parts)})
+        else:
+            details.append({"label": label, "value": detail_value(value)})
+    return details
+
+
+def fetch_detail(announcement_id):
+    """Cached full announcement detail, or None if CSE will not give it."""
+    cache = DETAIL_DIR / f"{announcement_id}.json"
+    if cache.exists():
+        try:
+            return json.loads(cache.read_text())
+        except Exception:
+            pass
+    if "--from-raw" in sys.argv:
+        return None
+    body = urllib.parse.urlencode({"announcementId": announcement_id}).encode()
+    # Two CSE detail endpoints by announcement template: portal filings
+    # answer on getAnnouncementById, general filings on
+    # getGeneralAnnouncementById. The wrong one returns an empty body.
+    for endpoint in ("getAnnouncementById", "getGeneralAnnouncementById"):
+        for attempt in range(2):
+            try:
+                req = urllib.request.Request(
+                    f"{BASE}/{endpoint}", data=body,
+                    headers={"User-Agent": USER_AGENT,
+                             "Content-Type": "application/x-www-form-urlencoded",
+                             "Accept": "application/json"},
+                )
+                with urllib.request.urlopen(req, timeout=60) as resp:
+                    text = resp.read()
+                if not text.strip():
+                    break  # wrong endpoint for this template, try the other
+                parsed = json.loads(text)
+                if not parsed.get("reqBaseAnnouncement"):
+                    break  # wrong endpoint for this template, try the other
+                DETAIL_DIR.mkdir(parents=True, exist_ok=True)
+                cache.write_text(json.dumps(parsed))
+                time.sleep(0.5)  # be gentle with the CSE site
+                return parsed
+            except Exception as error:
+                print(f"detail {announcement_id} via {endpoint}: "
+                      f"attempt {attempt + 1} failed: {error}")
+                if attempt == 0:
+                    time.sleep(3)
+    return None
+
+
+def documents_from(detail):
+    docs = []
+    for doc in (detail or {}).get("reqAnnouncementDocs") or []:
+        path = doc.get("fileUrl") or ""
+        if not path:
+            continue
+        base = doc.get("baseUrl") or (CDN + "/")
+        docs.append({
+            "name": doc.get("fileOriginalName") or doc.get("fileName") or "Announcement document",
+            "url": base + urllib.parse.quote(path),
+            "size": doc.get("fileSize"),
+        })
+    return docs
+
+
+def logo_url(raw):
+    # Logos live under cdn.cse.lk/cmt/<logoUrl>; the bare path returns 403.
+    return f"{CDN}/cmt/{urllib.parse.quote(raw)}" if raw else None
 
 
 def fetch(name):
@@ -227,23 +365,37 @@ def build():
         if remarks and category.upper() == "CORPORATE DISCLOSURE":
             headline = f"{display}: {sentence_case(remarks)}"
         summary = (
-            f"{display} filed a {category.lower()} announcement with the "
-            f"Colombo Stock Exchange"
+            f"{display} filed an announcement with the Colombo Stock Exchange"
             + (f" on {a['dateOfAnnouncement']}" if a.get("dateOfAnnouncement") else "")
-            + (f". Filing note: {remarks}" if remarks else "")
+            + f": {category.title()}"
+            + (f". {sentence_case(remarks)}" if remarks else "")
             + "."
         )
         when = colombo_time(a.get("createdDate"))
+        detail = fetch_detail(ann_id)
+        base = (detail or {}).get("reqBaseAnnouncement") or {}
+        documents = documents_from(detail)
+        details = flatten_details(base)
+        if not details:
+            # CSE detail unavailable: fall back to the list record fields.
+            details = flatten_details({k: a.get(k) for k in (
+                "remarks", "recordDate", "paymentDate", "agmDate",
+                "dateOfAgmInitial", "allotment", "xr", "xc", "xd",
+                "tradingCommencement", "tradingSuspended")})
         items.append({
             "id": key,
-            "ticker": match["ticker"] if match else None,
+            "ticker": (match["ticker"] if match else None) or base.get("symbol") or a.get("symbol"),
             "company": display,
             "company_raw": company_raw,
             "type": wire_type,
             "category_raw": category,
             "headline": headline,
             "summary": summary,
-            "what_it_means": WHAT_IT_MEANS.get(wire_type, ""),
+            "remarks": remarks or base.get("remarks"),
+            "details": details,
+            "documents": documents,
+            "document_url": documents[0]["url"] if documents else None,
+            "logo_url": logo_url(a.get("logoUrl")),
             "date": a.get("dateOfAnnouncement"),
             "published_colombo": when[0] if when else a.get("dateOfAnnouncement"),
             "published_iso": when[1] if when else None,
@@ -270,13 +422,22 @@ def build():
             "headline": f"{display} files: {doc}",
             "summary": f"{display} filed \"{doc}\" with the Colombo Stock Exchange"
                        + (f" on {f['uploadedDate']}" if f.get("uploadedDate") else "") + ".",
-            "what_it_means": WHAT_IT_MEANS["Financial Reports"],
+            "remarks": doc,
+            "details": flatten_details({
+                "Document": doc, "uploadedDate": f.get("uploadedDate"),
+                "authorizedDate": f.get("authorizedDate"),
+                "symbol": (f.get("symbol") or "").split(".")[0] or None}),
+            "documents": ([{"name": doc,
+                            "url": f"{CDN}/{urllib.parse.quote(path)}",
+                            "size": None}] if path else []),
+            "document_url": f"{CDN}/{urllib.parse.quote(path)}" if path else None,
+            "logo_url": logo_url(f.get("logoUrl")),
             "date": (f.get("uploadedDate") or "")[:11] or None,
             "published_colombo": (f.get("authorizedDate") or f.get("uploadedDate") or "")
                                  + " Colombo time",
             "published_iso": None,
             "source_name": "Colombo Stock Exchange (PDF)",
-            "source_url": f"https://cdn.cse.lk/{path}" if path else "https://www.cse.lk",
+            "source_url": f"{CDN}/{urllib.parse.quote(path)}" if path else "https://www.cse.lk",
             "paid": False,
         })
 
@@ -338,6 +499,9 @@ def build():
     else:
         print("index data: none fetched, market.json not written")
 
+    with_docs = sum(1 for i in items if i.get("documents"))
+    print(f"full document embedded: {with_docs} of {len(items)}; "
+          f"structured details only: {len(items) - with_docs}")
     dates = [i["date"] for i in items if i["date"]]
     print(f"announcements: {len(items)}  companies: {len(companies)}")
     if dates:
