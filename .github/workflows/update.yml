@@ -1,0 +1,46 @@
+name: Update RupeeWire data
+
+# Exactly ONE scheduled trigger. RxBriefing failed in Dec 2026 because an
+# external repository_dispatch and the schedule cron both fired and raced
+# on the data commit. Do not add a second trigger here. Manual runs use
+# workflow_dispatch only.
+on:
+  schedule:
+    # Every 30 minutes, weekdays, 04:00 to 08:30 UTC.
+    # Colombo is UTC+5:30, so this is 09:30 to 14:15 Colombo, covering CSE
+    # trading hours. GitHub cron is always UTC.
+    - cron: "0,30 4-8 * * 1-5"
+  workflow_dispatch:
+
+# Never let two runs overlap and race on the data commit.
+concurrency:
+  group: rupeewire-data-update
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch CSE announcements and index data
+        run: python3 scripts/fetch_cse.py
+
+      - name: Commit data changes
+        run: |
+          git config user.name "RupeeWire Bot"
+          git config user.email "news@rupeewire.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "No data changes."
+          else
+            git commit -m "Update CSE data $(TZ=Asia/Colombo date '+%Y-%m-%d %H:%M') Colombo"
+            git push
+          fi
