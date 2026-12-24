@@ -103,15 +103,25 @@ WHAT_IT_MEANS = {
 
 def fetch(name):
     method, filename = ENDPOINTS[name]
-    req = urllib.request.Request(
-        f"{BASE}/{name}", method=method,
-        headers={"User-Agent": USER_AGENT, "Accept": "application/json"},
-    )
-    with urllib.request.urlopen(req, timeout=60) as resp:
-        body = resp.read()
-    RAW_DIR.mkdir(parents=True, exist_ok=True)
-    (RAW_DIR / filename).write_bytes(body)
-    return json.loads(body)
+    last_error = None
+    for attempt in range(3):
+        try:
+            req = urllib.request.Request(
+                f"{BASE}/{name}", method=method,
+                headers={"User-Agent": USER_AGENT, "Accept": "application/json"},
+            )
+            with urllib.request.urlopen(req, timeout=60) as resp:
+                body = resp.read()
+            parsed = json.loads(body)
+            RAW_DIR.mkdir(parents=True, exist_ok=True)
+            (RAW_DIR / filename).write_bytes(body)
+            return parsed
+        except Exception as error:
+            last_error = error
+            print(f"{name}: attempt {attempt + 1} failed: {error}")
+            if attempt < 2:
+                time.sleep(5)
+    raise last_error
 
 
 def load_raw(name):
@@ -171,7 +181,14 @@ def build():
         else:
             if i:
                 time.sleep(2)  # be gentle: 5 requests total, spaced out
-            data[name] = fetch(name)
+            try:
+                data[name] = fetch(name)
+            except Exception as error:
+                if name in ("aspiData", "snpData"):
+                    print(f"{name}: unavailable after retries ({error}), "
+                          "keeping previous market data for this index")
+                    continue
+                raise
         print(f"{name}: ok")
 
     # Companies: active security codes, base ticker without the .N0000 suffix.
@@ -280,10 +297,20 @@ def build():
         "count": len(companies),
         "companies": companies,
     }, indent=1, ensure_ascii=False))
+    previous_indices = {}
+    market_path = DATA_DIR / "market.json"
+    if market_path.exists():
+        try:
+            for old in json.loads(market_path.read_text()).get("indices", []):
+                previous_indices[old.get("name")] = old
+        except Exception:
+            pass
     indices = []
     for endpoint, short, full in INDICES:
         row = data.get(endpoint)
         if not isinstance(row, dict) or row.get("value") is None:
+            if short in previous_indices:
+                indices.append(previous_indices[short])
             continue
         when = colombo_time(row.get("timestamp"))
         indices.append({
