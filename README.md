@@ -2,7 +2,7 @@
 
 Sri Lankan listed company announcements in plain English. Static site, no
 build step, plain HTML, CSS and JavaScript, ready for Cloudflare Pages.
-Template approved by Nipun on 24 Dec 2026: WSJ type broadsheet, Arial
+Template approved 24 Dec 2026: WSJ type broadsheet, Arial
 interior, Times New Roman masthead, typographic separation, no decorative
 lines.
 
@@ -71,15 +71,11 @@ S&P SL20 values with Colombo timestamps to data/market.json.
 
 ## Briefing signup
 
-The form validates the email in the browser. It sends nothing until
-`BRIEFING_FORM_ENDPOINT` at the top of assets/app.js is set to a real form
-provider URL at launch. While empty, readers are told signup opens at
-launch and that their address has not been stored. That message is true.
-Do not change it until an endpoint is actually configured.
+Signup is a beehiiv embedded form (publication rupeewire.beehiiv.com, free plan to 2,500 subscribers). The embed lives in index.html in the briefing box. Export subscribers monthly as backup.
 
 ## Deploy steps
 
-Publishing needs Nipun's approval and his GitHub and Cloudflare access.
+Publishing needs owner approval and GitHub and Cloudflare access.
 
 1. Create a GitHub repo, for example `rupeewire`, and push this `site/`
    folder as the repo root, so index.html and .github/ sit at the top.
@@ -93,17 +89,15 @@ Publishing needs Nipun's approval and his GitHub and Cloudflare access.
 4. Set up mailboxes before outreach: news@rupeewire.com for corrections and
    readers, press@rupeewire.com for releases, partners@rupeewire.com for
    syndication. The site already links news@ and press@.
-5. The workflow in .github/workflows/update.yml refreshes data every 15
+5. The workflow in .github/workflows/update.yml refreshes data every 30
    minutes on weekdays during Colombo market hours and commits changes,
    which triggers a Cloudflare Pages deploy. It has exactly one scheduled
    trigger plus manual workflow_dispatch, and a concurrency group.
    RxBriefing failed in Dec 2026 because two triggers raced on the data
    commit. Do not add repository_dispatch or a second cron.
-6. Set BRIEFING_FORM_ENDPOINT in assets/app.js when the email provider is
-   chosen, and test one real signup before announcing the briefing.
+6. Test one real beehiiv signup after each form change.
 7. Before announcing launch: CSE permission asked, trademark search done,
-   company registered and ownership disclosure added to the About view and
-   footer, analytics chosen, CSE source links spot checked in a browser.
+   company registered, analytics chosen, CSE source links spot checked in a browser.
 
 ## Next build steps
 

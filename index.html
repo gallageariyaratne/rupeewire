@@ -12,6 +12,7 @@
 <meta property="og:title" content="RupeeWire: Sri Lanka Company Announcements in Plain English">
 <meta property="og:description" content="Earnings, dividends, board changes and deals from Colombo Stock Exchange filings, explained in plain English and searchable by ticker.">
 <meta property="og:url" content="https://rupeewire.com/">
+<meta property="og:image" content="https://rupeewire.com/assets/img/colombo-financial-district.jpg">
 <meta property="og:locale" content="en_LK">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="RupeeWire: Sri Lanka Company Announcements in Plain English">
@@ -66,7 +67,6 @@
 
   <aside class="latest-col" id="latestCol" aria-label="Latest announcements">
     <h2 class="col-head"><span class="live-dot" aria-hidden="true"></span>The Latest</h2>
-    <p class="col-note" id="latestMeta">Newest CSE filings first, Colombo time.</p>
     <ol id="latestList" class="latest-list"></ol>
   </aside>
 
@@ -77,11 +77,16 @@
       <div class="section-head">
         <p class="section-label">Markets</p>
         <h2 id="wireHeading">Latest CSE announcements</h2>
-        <p class="feedmeta" id="feedMeta">Loading the wire...</p>
       </div>
       <div id="filters" class="chips" role="group" aria-label="Filter by announcement type"></div>
       <div id="wireList"></div>
       <p class="empty" id="wireEmpty" hidden>No announcements match. Try a different ticker or clear the filter.</p>
+    </section>
+
+    <!-- READER: full announcement, on RupeeWire -->
+    <section id="view-reader" class="view" hidden>
+      <p class="reader-back"><a href="#wire">&larr; Back to the wire</a></p>
+      <div id="readerBody"></div>
     </section>
 
     <!-- COMPANIES -->
@@ -160,7 +165,6 @@
         <li>Price sensitive information is published only after it is public through the CSE.</li>
         <li>We explain what happened and why it matters. We do not give investment advice, price targets or buy and sell calls.</li>
         <li>Errors are corrected openly, with the correction noted on the item. Send corrections to <a href="mailto:news@rupeewire.com">news@rupeewire.com</a>.</li>
-        <li>Ownership will be disclosed here once company registration is complete, together with any shareholdings of the owners in covered companies.</li>
       </ul>
       <h3>Data Source</h3>
       <p>Announcement and index data come from the Colombo Stock Exchange website, read-only and cached, with CSE attributed on every item and index values timestamped in Colombo time. RupeeWire is not affiliated with or endorsed by the CSE.</p>
@@ -168,6 +172,18 @@
   </div>
 
   <aside class="rail" id="rail">
+    <div class="rail-box video-box">
+      <h3>RupeeWire Video</h3>
+      <div class="video-facade" id="videoFacade">
+        <img src="assets/img/colombo-financial-district.jpg" alt="Colombo financial district" loading="lazy" width="1200" height="675">
+        <button type="button" id="videoPlay" aria-label="Play latest Colombo Stock Exchange videos">
+          <span class="play-mark" aria-hidden="true"></span>
+        </button>
+      </div>
+      <p class="rail-note">Latest videos from the Colombo Stock Exchange on YouTube. Plays here on click.</p>
+      <p><a href="https://www.youtube.com/channel/UC3BPD9JfNz_jsyHjMVM1LSQ" target="_blank" rel="noopener">CSE Sri Lanka on YouTube</a></p>
+    </div>
+
     <div class="rail-box">
       <h3>Most Active Companies</h3>
       <p class="rail-note">By announcements on the wire in the current feed.</p>
@@ -182,12 +198,9 @@
     <div class="rail-box signup-box" id="briefingBox">
       <h3>Free Pre-Market Briefing</h3>
       <p>Overnight CSE filings, dividends going ex and earnings due, in your inbox at 6:30am Colombo time on trading days.</p>
-      <form id="briefingForm" novalidate>
-        <label class="visually-hidden" for="briefingEmail">Email address</label>
-        <input id="briefingEmail" name="email" type="email" autocomplete="email" placeholder="Your email address" aria-describedby="briefingMsg">
-        <button type="submit">Sign Up Free</button>
-        <p class="rail-note" id="briefingMsg" role="status" aria-live="polite">Free on trading days. No spam, unsubscribe any time.</p>
-      </form>
+      <script async src="https://subscribe-forms.beehiiv.com/embed.js"></script>
+      <iframe src="https://subscribe-forms.beehiiv.com/ac113fb5-d64d-476c-92b3-8952eb958635" class="beehiiv-embed" data-test-id="beehiiv-embed" frameborder="0" scrolling="no" title="Sign up for the RupeeWire briefing" style="width: 100%; height: 291px; margin: 0; border-radius: 0; background-color: transparent; box-shadow: none; max-width: 100%;"></iframe>
+      <p class="rail-note">Free on trading days. No spam, unsubscribe any time.</p>
     </div>
 
     <div class="rail-box">
@@ -205,7 +218,6 @@
     <p class="footer-name">RupeeWire</p>
     <p>Source for announcements and index data: Colombo Stock Exchange filings and market data, linked or timestamped on every item. RupeeWire is not affiliated with or endorsed by the Colombo Stock Exchange.</p>
     <p>Editorial policy and corrections: paid content is labelled, errors are corrected openly on the item. Corrections to <a href="mailto:news@rupeewire.com">news@rupeewire.com</a>. Press releases to <a href="mailto:press@rupeewire.com">press@rupeewire.com</a>.</p>
-    <p>Ownership disclosure will be published once company registration is complete.</p>
     <p>Nothing on this site is investment advice. Always read the original filing and consider advice from a licensed adviser before investing.</p>
     <p>&copy; 2026 RupeeWire. Colombo, Sri Lanka.</p>
   </div>
