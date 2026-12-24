@@ -1,8 +1,157 @@
 {
- "generated_colombo": "24 Dec 2026, 09:46 AM Colombo time",
+ "generated_colombo": "24 Dec 2026, 04:32 PM Colombo time",
  "source": "Colombo Stock Exchange (cse.lk), unofficial public API, read-only",
- "count": 64,
+ "count": 61,
  "announcements": [
+  {
+   "id": "cse-40566",
+   "ticker": "PABC",
+   "company": "Pan Asia Banking Corporation PLC",
+   "company_raw": "PAN ASIA BANKING CORPORATION PLC",
+   "type": "Rights and Debentures",
+   "category_raw": "DEBENTURE ISSUE(OVERSUBSCRIBED)",
+   "headline": "Pan Asia Banking Corporation PLC files an announcement",
+   "summary": "Pan Asia Banking Corporation PLC filed an announcement with the Colombo Stock Exchange on 24 Dec 2026: Debenture Issue(Oversubscribed).",
+   "remarks": "Pan Asia Banking Corporation PLC - Debenture Issue 2026",
+   "details": [
+    {
+     "label": "Announcement",
+     "value": "Pan Asia Banking Corporation PLC - Debenture Issue 2026"
+    },
+    {
+     "label": "Title",
+     "value": "DEBENTURE ISSUE(OVERSUBSCRIBED)"
+    },
+    {
+     "label": "Date of announcement",
+     "value": "24 Dec 2026"
+    },
+    {
+     "label": "Ticker",
+     "value": "PABC"
+    },
+    {
+     "label": "Company",
+     "value": "PAN ASIA BANKING CORPORATION PLC"
+    }
+   ],
+   "documents": [
+    {
+     "name": "Oversubscription Letter.pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Oversubscription%20Letter_20970734947674721.pdf",
+     "size": 603365
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Oversubscription%20Letter_20970734947674721.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/388_1601462524.jpeg",
+   "date": "24 Dec 2026",
+   "published_colombo": "24 Dec 2026, 01:48 PM Colombo time",
+   "published_iso": "2026-12-24T13:48:54+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40566",
+   "paid": false
+  },
+  {
+   "id": "cse-40565",
+   "ticker": "MBSL",
+   "company": "Merchant Bank of Sri Lanka & Finance PLC",
+   "company_raw": "MERCHANT BANK OF SRI LANKA & FINANCE PLC",
+   "type": "Rights and Debentures",
+   "category_raw": "DEBENTURE ISSUE",
+   "headline": "Merchant Bank of Sri Lanka & Finance PLC announces a debenture issue",
+   "summary": "Merchant Bank of Sri Lanka & Finance PLC filed an announcement with the Colombo Stock Exchange on 24 Dec 2026: Debenture Issue.",
+   "remarks": "Merchant Bank of Sri Lanka & Finance PLC – Debenture Issue 2026",
+   "details": [
+    {
+     "label": "Announcement",
+     "value": "Merchant Bank of Sri Lanka & Finance PLC – Debenture Issue 2026"
+    },
+    {
+     "label": "Title",
+     "value": "DEBENTURE ISSUE"
+    },
+    {
+     "label": "Date of announcement",
+     "value": "24 Dec 2026"
+    },
+    {
+     "label": "Ticker",
+     "value": "MBSL"
+    },
+    {
+     "label": "Company",
+     "value": "MERCHANT BANK OF SRI LANKA & FINANCE PLC"
+    }
+   ],
+   "documents": [
+    {
+     "name": "2026.12.24-CSE-Debenture Letter.pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/2026.12.24-CSE-Debenture%20Letter_20955952463795170.pdf",
+     "size": 274531
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/2026.12.24-CSE-Debenture%20Letter_20955952463795170.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/380_1601462338.jpeg",
+   "date": "24 Dec 2026",
+   "published_colombo": "24 Dec 2026, 11:21 AM Colombo time",
+   "published_iso": "2026-12-24T11:21:33+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40565",
+   "paid": false
+  },
+  {
+   "id": "cse-40563",
+   "ticker": "COCR",
+   "company": "Commercial Credit and Finance PLC",
+   "company_raw": "COMMERCIAL CREDIT AND FINANCE PLC",
+   "type": "Board Changes",
+   "category_raw": "APPOINTMENT OF DIRECTORS",
+   "headline": "Commercial Credit and Finance PLC appoints a director",
+   "summary": "Commercial Credit and Finance PLC filed an announcement with the Colombo Stock Exchange on 24 Dec 2026: Appointment Of Directors.",
+   "remarks": "APPOINTMENT OF MR. SUPUL CHAMIKARA WIJESINGHE AS AN  INDEPENDENT  NON - EXECUTIVE DIRECTOR ",
+   "details": [
+    {
+     "label": "Date of announcement",
+     "value": "24 Dec 2026"
+    },
+    {
+     "label": "Announcement",
+     "value": "APPOINTMENT OF MR. SUPUL CHAMIKARA WIJESINGHE AS AN INDEPENDENT NON - EXECUTIVE DIRECTOR"
+    },
+    {
+     "label": "Ticker",
+     "value": "COCR"
+    },
+    {
+     "label": "Company",
+     "value": "COMMERCIAL CREDIT AND FINANCE PLC"
+    },
+    {
+     "label": "Director appointed",
+     "value": "Dir Name: Supul Chamikara Wijesinghe; Nature of directorship: Independent Non Executive; Effective Date: 22 Dec 2026"
+    }
+   ],
+   "documents": [
+    {
+     "name": "CSE Letter .pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/CSE%20Letter%20_20953488325967990.pdf",
+     "size": 253051
+    },
+    {
+     "name": "NW Profile_Mr. S C Wijesinghe.docx.pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/NW%20Profile_Mr.%20S%20C%20Wijesinghe.docx_20953488675017654.pdf",
+     "size": 78154
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/CSE%20Letter%20_20953488325967990.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/1063_1448356254.jpeg",
+   "date": "24 Dec 2026",
+   "published_colombo": "24 Dec 2026, 11:18 AM Colombo time",
+   "published_iso": "2026-12-24T11:18:13+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40563",
+   "paid": false
+  },
   {
    "id": "cse-40564",
    "ticker": "SEYB",
@@ -2733,284 +2882,6 @@
    "published_iso": "2026-12-17T11:43:32+05:30",
    "source_name": "Colombo Stock Exchange",
    "source_url": "https://www.cse.lk/general-announcements?id=40504",
-   "paid": false
-  },
-  {
-   "id": "cse-40494",
-   "ticker": "DFCC",
-   "company": "DFCC Bank PLC",
-   "company_raw": "DFCC BANK PLC",
-   "type": "Board Changes",
-   "category_raw": "CORPORATE DISCLOSURE",
-   "headline": "DFCC Bank PLC: Change to the Composition of the Board Human Resources and Remuneration Committee",
-   "summary": "DFCC Bank PLC filed an announcement with the Colombo Stock Exchange on 16 Dec 2026: Corporate Disclosure. Change to the Composition of the Board Human Resources and Remuneration Committee.",
-   "remarks": "Change to the Composition of the Board Human Resources and Remuneration Committee",
-   "details": [
-    {
-     "label": "Announcement",
-     "value": "Change to the Composition of the Board Human Resources and Remuneration Committee"
-    },
-    {
-     "label": "Title",
-     "value": "CORPORATE DISCLOSURE"
-    },
-    {
-     "label": "Date of announcement",
-     "value": "16 Dec 2026"
-    },
-    {
-     "label": "Ticker",
-     "value": "DFCC"
-    },
-    {
-     "label": "Company",
-     "value": "DFCC BANK PLC"
-    }
-   ],
-   "documents": [
-    {
-     "name": "CSE Announcement Reconstitution of HR Committee.pdf",
-     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/CSE%20Announcement%20Reconstitution%20of%20HR%20Committee_20293146258714346.pdf",
-     "size": 361514
-    }
-   ],
-   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/CSE%20Announcement%20Reconstitution%20of%20HR%20Committee_20293146258714346.pdf",
-   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/371_1601452506.jpeg",
-   "date": "16 Dec 2026",
-   "published_colombo": "17 Dec 2026, 10:57 AM Colombo time",
-   "published_iso": "2026-12-17T10:57:04+05:30",
-   "source_name": "Colombo Stock Exchange",
-   "source_url": "https://www.cse.lk/general-announcements?id=40494",
-   "paid": false
-  },
-  {
-   "id": "cse-40493",
-   "ticker": "VFIN",
-   "company": "Vallibel Finance PLC",
-   "company_raw": "VALLIBEL FINANCE PLC",
-   "type": "Board Changes",
-   "category_raw": "CORPORATE DISCLOSURE",
-   "headline": "Vallibel Finance PLC: Reconstitution of the Board Sub-Committees",
-   "summary": "Vallibel Finance PLC filed an announcement with the Colombo Stock Exchange on 16 Dec 2026: Corporate Disclosure. Reconstitution of the Board Sub-Committees.",
-   "remarks": "Reconstitution of the Board Sub-Committees",
-   "details": [
-    {
-     "label": "Announcement",
-     "value": "Reconstitution of the Board Sub-Committees"
-    },
-    {
-     "label": "Title",
-     "value": "CORPORATE DISCLOSURE"
-    },
-    {
-     "label": "Date of announcement",
-     "value": "16 Dec 2026"
-    },
-    {
-     "label": "Ticker",
-     "value": "VFIN"
-    },
-    {
-     "label": "Company",
-     "value": "VALLIBEL FINANCE PLC"
-    }
-   ],
-   "documents": [
-    {
-     "name": "Reconstitution of Board Sub Committees-Dec 2026.pdf",
-     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Reconstitution%20of%20Board%20Sub%20Committees-Dec%202026_20292115028229563.pdf",
-     "size": 690953
-    }
-   ],
-   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Reconstitution%20of%20Board%20Sub%20Committees-Dec%202026_20292115028229563.pdf",
-   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/949_1603173391.jpeg",
-   "date": "16 Dec 2026",
-   "published_colombo": "17 Dec 2026, 10:52 AM Colombo time",
-   "published_iso": "2026-12-17T10:52:52+05:30",
-   "source_name": "Colombo Stock Exchange",
-   "source_url": "https://www.cse.lk/general-announcements?id=40493",
-   "paid": false
-  },
-  {
-   "id": "cse-40500",
-   "ticker": "SERV",
-   "company": "The Kingsbury PLC",
-   "company_raw": "THE KINGSBURY PLC",
-   "type": "Board Changes",
-   "category_raw": "APPOINTMENT OF DIRECTORS",
-   "headline": "The Kingsbury PLC appoints a director",
-   "summary": "The Kingsbury PLC filed an announcement with the Colombo Stock Exchange on 16 Dec 2026: Appointment Of Directors.",
-   "remarks": "APPOINTMENT OF DIRECTORS",
-   "details": [
-    {
-     "label": "Date of announcement",
-     "value": "16 Dec 2026"
-    },
-    {
-     "label": "Announcement",
-     "value": "APPOINTMENT OF DIRECTORS"
-    },
-    {
-     "label": "Ticker",
-     "value": "SERV"
-    },
-    {
-     "label": "Company",
-     "value": "THE KINGSBURY PLC"
-    },
-    {
-     "label": "Director appointed",
-     "value": "Dir Name: Darshini Gayani Talpahewa; Nature of directorship: Non-Executive Director; Effective Date: 16 Dec 2026; Number Of Shares: 0"
-    }
-   ],
-   "documents": [
-    {
-     "name": "The Kingsbury- CSE Announcement - Appointment of D.G. Talpahewa w.e.f. 16.12.2026-UPLOAD.pdf",
-     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/The%20Kingsbury-%20CSE%20Announcement%20-%20Appointment%20of%20D.G.%20Talpahewa%20w.e.f.%2016.12.2026-UPLOAD_20310225863262212.pdf",
-     "size": 316813
-    }
-   ],
-   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/The%20Kingsbury-%20CSE%20Announcement%20-%20Appointment%20of%20D.G.%20Talpahewa%20w.e.f.%2016.12.2026-UPLOAD_20310225863262212.pdf",
-   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/543_1603176056.jpeg",
-   "date": "16 Dec 2026",
-   "published_colombo": "17 Dec 2026, 10:02 AM Colombo time",
-   "published_iso": "2026-12-17T10:02:24+05:30",
-   "source_name": "Colombo Stock Exchange",
-   "source_url": "https://www.cse.lk/general-announcements?id=40500",
-   "paid": false
-  },
-  {
-   "id": "cse-40503",
-   "ticker": "MBSL",
-   "company": "Merchant Bank of Sri Lanka & Finance PLC",
-   "company_raw": "MERCHANT BANK OF SRI LANKA & FINANCE PLC",
-   "type": "Rights and Debentures",
-   "category_raw": "DEBENTURE ISSUE",
-   "headline": "Merchant Bank of Sri Lanka & Finance PLC announces a debenture issue",
-   "summary": "Merchant Bank of Sri Lanka & Finance PLC filed an announcement with the Colombo Stock Exchange on 17 Dec 2026: Debenture Issue.",
-   "remarks": "Merchant Bank of Sri Lanka & Finance PLC – Debenture Issue 2026",
-   "details": [
-    {
-     "label": "Announcement",
-     "value": "Merchant Bank of Sri Lanka & Finance PLC – Debenture Issue 2026"
-    },
-    {
-     "label": "Title",
-     "value": "DEBENTURE ISSUE"
-    },
-    {
-     "label": "Date of announcement",
-     "value": "17 Dec 2026"
-    },
-    {
-     "label": "Ticker",
-     "value": "MBSL"
-    },
-    {
-     "label": "Company",
-     "value": "MERCHANT BANK OF SRI LANKA & FINANCE PLC"
-    }
-   ],
-   "documents": [
-    {
-     "name": "17.12.2026 - CSE Announcement.pdf",
-     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/17.12.2026%20-%20CSE%20Announcement_20350781708597937.pdf",
-     "size": 247492
-    }
-   ],
-   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/17.12.2026%20-%20CSE%20Announcement_20350781708597937.pdf",
-   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/380_1601462338.jpeg",
-   "date": "17 Dec 2026",
-   "published_colombo": "17 Dec 2026, 09:39 AM Colombo time",
-   "published_iso": "2026-12-17T09:39:56+05:30",
-   "source_name": "Colombo Stock Exchange",
-   "source_url": "https://www.cse.lk/general-announcements?id=40503",
-   "paid": false
-  },
-  {
-   "id": "cse-40501",
-   "ticker": "NTB",
-   "company": "Nations Trust Bank PLC",
-   "company_raw": "NATIONS TRUST BANK PLC",
-   "type": "Rights and Debentures",
-   "category_raw": "RIGHTS ISSUE",
-   "headline": "Nations Trust Bank PLC announces a rights issue",
-   "summary": "Nations Trust Bank PLC filed an announcement with the Colombo Stock Exchange on 17 Dec 2026: Rights Issue.",
-   "remarks": "Level of Subscription  - Ordinary Non Voting Shares at a Rights Issue price of Rs.305\r\n",
-   "details": [
-    {
-     "label": "Date of announcement",
-     "value": "17 Dec 2026"
-    },
-    {
-     "label": "Announcement",
-     "value": "Level of Subscription - Ordinary Non Voting Shares at a Rights Issue price of Rs.305"
-    },
-    {
-     "label": "Ticker",
-     "value": "NTB"
-    },
-    {
-     "label": "Company",
-     "value": "NATIONS TRUST BANK PLC"
-    }
-   ],
-   "documents": [
-    {
-     "name": "Announcement- Final Figures.pdf",
-     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Announcement-%20Final%20Figures_20347910059095437.pdf",
-     "size": 397470
-    }
-   ],
-   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Announcement-%20Final%20Figures_20347910059095437.pdf",
-   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/387_1216701989.gif",
-   "date": "17 Dec 2026",
-   "published_colombo": "17 Dec 2026, 09:00 AM Colombo time",
-   "published_iso": "2026-12-17T09:00:40+05:30",
-   "source_name": "Colombo Stock Exchange",
-   "source_url": "https://www.cse.lk/general-announcements?id=40501",
-   "paid": false
-  },
-  {
-   "id": "cse-40502",
-   "ticker": "SING",
-   "company": "Standard Capital PLC",
-   "company_raw": "STANDARD CAPITAL PLC",
-   "type": "Trading Halts",
-   "category_raw": "TRADING HALT LIFTED",
-   "headline": "Standard Capital PLC trading halt is lifted",
-   "summary": "Standard Capital PLC filed an announcement with the Colombo Stock Exchange on 17 Dec 2026: Trading Halt Lifted.",
-   "remarks": "The disclosure has been published on the CSE website. Accordingly, the trading halt will be lifted w.e.f 17th December 2026.",
-   "details": [
-    {
-     "label": "Announcement",
-     "value": "The disclosure has been published on the CSE website. Accordingly, the trading halt will be lifted w.e.f 17th December 2026."
-    },
-    {
-     "label": "Title",
-     "value": "TRADING HALT LIFTED"
-    },
-    {
-     "label": "Date of announcement",
-     "value": "17 Dec 2026"
-    },
-    {
-     "label": "Ticker",
-     "value": "SING"
-    },
-    {
-     "label": "Company",
-     "value": "STANDARD CAPITAL PLC"
-    }
-   ],
-   "documents": [],
-   "document_url": null,
-   "logo_url": null,
-   "date": "17 Dec 2026",
-   "published_colombo": "17 Dec 2026, 08:38 AM Colombo time",
-   "published_iso": "2026-12-17T08:38:17+05:30",
-   "source_name": "Colombo Stock Exchange",
-   "source_url": "https://www.cse.lk/general-announcements?id=40502",
    "paid": false
   },
   {
