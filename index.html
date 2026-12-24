@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RupeeWire: Sri Lanka Company Announcements in Plain English</title>
+<meta name="description" content="Every Sri Lankan listed company announcement, explained in plain English and searchable by ticker. Earnings, dividends, board changes and deals, sourced from Colombo Stock Exchange filings.">
+<link rel="canonical" href="https://rupeewire.com/">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="RupeeWire">
+<meta property="og:title" content="RupeeWire: Sri Lanka Company Announcements in Plain English">
+<meta property="og:description" content="Earnings, dividends, board changes and deals from Colombo Stock Exchange filings, explained in plain English and searchable by ticker.">
+<meta property="og:url" content="https://rupeewire.com/">
+<meta property="og:locale" content="en_LK">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="RupeeWire: Sri Lanka Company Announcements in Plain English">
+<meta name="twitter:description" content="Colombo Stock Exchange filings explained in plain English, searchable by ticker.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#ffffff">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"RupeeWire","url":"https://rupeewire.com/","description":"Sri Lankan listed company announcements explained in plain English.","inLanguage":"en-LK"}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#layout">Skip to main content</a>
+
+<div class="wrap">
+  <div class="utility-row">
+    <span id="todayLine">Colombo, Sri Lanka</span>
+    <div class="utility-right">
+      <input id="search" type="search" placeholder="Search ticker or company" aria-label="Search ticker or company">
+      <a class="subscribe-btn" href="#wire" data-view="wire" id="subscribeBtn">Subscribe to Briefing</a>
+    </div>
+  </div>
+
+  <header class="masthead">
+    <a class="logo" href="#wire" data-view="wire" data-type="All">RupeeWire</a>
+    <p class="edition-line">Colombo Edition &middot; Sri Lankan Listed Company Announcements in Plain English</p>
+  </header>
+
+  <div class="market-strip" aria-label="Market data">
+    <span class="strip-item"><strong>ASPI</strong> <span id="aspiValue" class="strip-note">live at launch</span></span><span class="strip-sep" aria-hidden="true">&middot;</span>
+    <span class="strip-item"><strong>S&amp;P SL20</strong> <span id="snpValue" class="strip-note">live at launch</span></span><span class="strip-sep" aria-hidden="true">&middot;</span>
+    <span class="strip-item"><strong>Announcements</strong> <span id="stripCount">loading</span></span><span class="strip-sep" aria-hidden="true">&middot;</span>
+    <span class="strip-item"><strong>Companies</strong> <span id="stripCompanies">loading</span></span><span class="strip-sep" aria-hidden="true">&middot;</span>
+    <span class="strip-item strip-source">Source: Colombo Stock Exchange filings</span>
+  </div>
+
+  <nav class="mainnav" aria-label="Main">
+    <a href="#wire" data-view="wire" data-type="All" class="active">Latest</a>
+    <a href="#wire" data-view="wire" data-type="All" data-noactive="1">Markets</a>
+    <a href="#wire" data-view="wire" data-type="Financial Reports">Earnings</a>
+    <a href="#wire" data-view="wire" data-type="Dividends">Dividends</a>
+    <a href="#wire" data-view="wire" data-type="Board Changes">Board Changes</a>
+    <a href="#wire" data-view="wire" data-type="Deals and Acquisitions">Deals</a>
+    <a href="#companies" data-view="companies">Companies</a>
+    <a href="#submit" data-view="submit">Submit a Release</a>
+    <a href="#about" data-view="about">About</a>
+  </nav>
+</div>
+
+<main class="wrap layout" id="layout">
+
+  <aside class="latest-col" id="latestCol" aria-label="Latest announcements">
+    <h2 class="col-head"><span class="live-dot" aria-hidden="true"></span>The Latest</h2>
+    <p class="col-note" id="latestMeta">Newest CSE filings first, Colombo time.</p>
+    <ol id="latestList" class="latest-list"></ol>
+  </aside>
+
+  <div class="content">
+
+    <!-- WIRE -->
+    <section id="view-wire" class="view">
+      <div class="section-head">
+        <p class="section-label">Markets</p>
+        <h2 id="wireHeading">Latest CSE announcements</h2>
+        <p class="feedmeta" id="feedMeta">Loading the wire...</p>
+      </div>
+      <div id="filters" class="chips" role="group" aria-label="Filter by announcement type"></div>
+      <div id="wireList"></div>
+      <p class="empty" id="wireEmpty" hidden>No announcements match. Try a different ticker or clear the filter.</p>
+    </section>
+
+    <!-- COMPANIES -->
+    <section id="view-companies" class="view" hidden>
+      <div class="section-head"><h2>Listed Companies</h2></div>
+      <p class="lede">Every security code on the Colombo Stock Exchange. Select a company to see its announcements on the wire. Claimed, verified company pages come later.</p>
+      <input id="companySearch" class="page-search" type="search" placeholder="Search companies by ticker or name" aria-label="Search companies">
+      <p class="feedmeta" id="companyMeta"></p>
+      <div id="companyList" class="company-grid"></div>
+    </section>
+
+    <!-- SUBMIT -->
+    <section id="view-submit" class="view" hidden>
+      <div class="section-head"><h2>Submit a Release</h2></div>
+      <p class="lede">RupeeWire distributes listed company news to investors who actually follow the CSE. You send the release, we publish it on the wire and your company page, include it in the pre-market email, and send you an analytics report.</p>
+
+      <div class="pricing">
+        <article class="price-card">
+          <h3>Single Release</h3>
+          <p class="price">LKR 35,000</p>
+          <ul>
+            <li>Published on RupeeWire and your ticker page</li>
+            <li>Included in the 6:30am pre-market email</li>
+            <li>Social post to investor channels</li>
+            <li>Analytics report after 7 days</li>
+          </ul>
+        </article>
+        <article class="price-card featured">
+          <h3>Distribution Plus</h3>
+          <p class="price">LKR 75,000</p>
+          <ul>
+            <li>Everything in Single release</li>
+            <li>Partner media syndication, as partners are signed</li>
+            <li>Sinhala version of your release</li>
+            <li>Shareholder ready PDF</li>
+          </ul>
+        </article>
+        <article class="price-card">
+          <h3>Investor Relations Retainer</h3>
+          <p class="price">LKR 150,000 to 300,000<span> / month</span></p>
+          <ul>
+            <li>All releases, all year</li>
+            <li>Earnings season package each quarter</li>
+            <li>Verified company page</li>
+            <li>Quarterly shareholder letter and media monitoring</li>
+          </ul>
+        </article>
+      </div>
+      <p class="note">Basic ticker pages are free. Claim and correct your company details at no cost. Rates will be confirmed in writing before any release is accepted.</p>
+
+      <h3>The Rules, Up Front</h3>
+      <ul class="rules">
+        <li><strong>CSE first.</strong> Price sensitive information must be disclosed to the Colombo Stock Exchange before it appears anywhere else, under Section 8 of the CSE Listing Rules. RupeeWire never publishes material news before the CSE filing is public, and never holds embargoed price sensitive news for a paying client.</li>
+        <li><strong>Paid means labelled.</strong> Every paid release carries "Press Release" or "Sponsored" at the top. Editorial coverage is never sold, and payment never buys a favourable headline.</li>
+        <li><strong>No investment advice.</strong> We explain what happened. We never tell readers to buy or sell.</li>
+        <li><strong>You confirm authority.</strong> The person submitting confirms they are authorised by the company and that the release is accurate.</li>
+      </ul>
+      <p class="note">To submit a release or register interest, email <a href="mailto:press@rupeewire.com">press@rupeewire.com</a>.</p>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="view-about" class="view" hidden>
+      <div class="section-head"><h2>About RupeeWire</h2></div>
+      <p class="lede">Sri Lanka has about 289 listed companies and one stock exchange. Their announcements are public, but they are written for compliance, not for shareholders. RupeeWire turns each filing into plain English, searchable by ticker, within minutes.</p>
+      <h3>Who It Is For</h3>
+      <ul>
+        <li><strong>Investors</strong> in Sri Lanka and the diaspora who want one clean source, not five news sites.</li>
+        <li><strong>Listed companies</strong>, especially small and mid caps, that need shareholders to actually see their news.</li>
+        <li><strong>Media and brokers</strong> who want a clean, structured feed they can syndicate.</li>
+      </ul>
+      <h3>Editorial Policy</h3>
+      <ul class="rules">
+        <li>Every item names its source and links to the original filing. For CSE announcements, the filing is the authoritative version.</li>
+        <li>Headlines and summaries are written by RupeeWire in plain English. We do not copy other publications.</li>
+        <li>Paid content is labelled "Press Release" or "Sponsored". Payment never buys favourable editorial coverage.</li>
+        <li>Price sensitive information is published only after it is public through the CSE.</li>
+        <li>We explain what happened and why it matters. We do not give investment advice, price targets or buy and sell calls.</li>
+        <li>Errors are corrected openly, with the correction noted on the item. Send corrections to <a href="mailto:news@rupeewire.com">news@rupeewire.com</a>.</li>
+        <li>Ownership will be disclosed here once company registration is complete, together with any shareholdings of the owners in covered companies.</li>
+      </ul>
+      <h3>Data Source</h3>
+      <p>Announcement and index data come from the Colombo Stock Exchange website, read-only and cached, with CSE attributed on every item and index values timestamped in Colombo time. RupeeWire is not affiliated with or endorsed by the CSE.</p>
+    </section>
+  </div>
+
+  <aside class="rail" id="rail">
+    <div class="rail-box">
+      <h3>Most Active Companies</h3>
+      <p class="rail-note">By announcements on the wire in the current feed.</p>
+      <ol id="mostActive" class="rail-list"></ol>
+    </div>
+
+    <div class="rail-box">
+      <h3>Announcement Types</h3>
+      <ul id="typeList" class="rail-list"></ul>
+    </div>
+
+    <div class="rail-box signup-box" id="briefingBox">
+      <h3>Free Pre-Market Briefing</h3>
+      <p>Overnight CSE filings, dividends going ex and earnings due, in your inbox at 6:30am Colombo time on trading days.</p>
+      <form id="briefingForm" novalidate>
+        <label class="visually-hidden" for="briefingEmail">Email address</label>
+        <input id="briefingEmail" name="email" type="email" autocomplete="email" placeholder="Your email address" aria-describedby="briefingMsg">
+        <button type="submit">Sign Up Free</button>
+        <p class="rail-note" id="briefingMsg" role="status" aria-live="polite">Free on trading days. No spam, unsubscribe any time.</p>
+      </form>
+    </div>
+
+    <div class="rail-box">
+      <h3>Submit a Release</h3>
+      <p class="rail-price">From <strong>LKR 35,000</strong> per release</p>
+      <p>Distribution plus LKR 75,000. Investor relations retainer LKR 150,000 to 300,000 per month. Paid releases are always labelled.</p>
+      <p><a href="#submit" data-view="submit">See pricing and rules</a></p>
+    </div>
+  </aside>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="footer-label">RupeeWire &middot; Colombo Edition</p>
+    <p class="footer-name">RupeeWire</p>
+    <p>Source for announcements and index data: Colombo Stock Exchange filings and market data, linked or timestamped on every item. RupeeWire is not affiliated with or endorsed by the Colombo Stock Exchange.</p>
+    <p>Editorial policy and corrections: paid content is labelled, errors are corrected openly on the item. Corrections to <a href="mailto:news@rupeewire.com">news@rupeewire.com</a>. Press releases to <a href="mailto:press@rupeewire.com">press@rupeewire.com</a>.</p>
+    <p>Ownership disclosure will be published once company registration is complete.</p>
+    <p>Nothing on this site is investment advice. Always read the original filing and consider advice from a licensed adviser before investing.</p>
+    <p>&copy; 2026 RupeeWire. Colombo, Sri Lanka.</p>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
