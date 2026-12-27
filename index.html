@@ -58,6 +58,7 @@
     <a href="#wire" data-view="wire" data-type="Board Changes">Board Changes</a>
     <a href="#wire" data-view="wire" data-type="Deals and Acquisitions">Deals</a>
     <a href="#companies" data-view="companies">Companies</a>
+    <a href="#archive" data-view="archive">Archive</a>
     <a href="#submit" data-view="submit">Submit a Release</a>
     <a href="#about" data-view="about">About</a>
   </nav>
@@ -87,6 +88,25 @@
     <section id="view-reader" class="view" hidden>
       <p class="reader-back"><a href="#wire">&larr; Back to the wire</a></p>
       <div id="readerBody"></div>
+    </section>
+
+    <!-- ARCHIVE -->
+    <section id="view-archive" class="view" hidden>
+      <div class="section-head"><h2>Archive</h2></div>
+      <div class="archive-controls">
+        <label>Year
+          <select id="archiveYear" aria-label="Archive year"></select>
+        </label>
+        <label>Month
+          <select id="archiveMonth" aria-label="Archive month"></select>
+        </label>
+        <label class="archive-search-label">Search
+          <input id="archiveSearch" type="search" placeholder="Headline, company or ticker" aria-label="Search archive">
+        </label>
+      </div>
+      <p class="archive-count" id="archiveCount"></p>
+      <div id="archiveList"></div>
+      <p class="empty" id="archiveEmpty" hidden>No announcements match.</p>
     </section>
 
     <!-- COMPANIES -->
