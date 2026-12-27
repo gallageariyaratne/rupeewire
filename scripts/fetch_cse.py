@@ -6,6 +6,8 @@ Pulls the latest corporate announcements from the Colombo Stock Exchange
 public website API and writes clean JSON for the static site:
 
     data/announcements.json   the wire, newest first
+    data/archive/YYYY-MM.json permanent monthly archive, merged by id
+    data/archive/index.json   archive months, counts and id locations
     data/companies.json       listed security codes for search / ticker list
     data/market.json          ASPI and S&P SL20 index values
     data/raw/*.json           untouched snapshots of every response
@@ -34,6 +36,7 @@ from pathlib import Path
 SITE_DIR = Path(__file__).resolve().parent.parent
 DATA_DIR = SITE_DIR / "data"
 RAW_DIR = DATA_DIR / "raw"
+ARCHIVE_DIR = DATA_DIR / "archive"
 COLOMBO = timezone(timedelta(hours=5, minutes=30))
 
 BASE = "https://www.cse.lk/api"
@@ -306,6 +309,128 @@ def colombo_time(epoch_ms):
     return dt.strftime("%d %b %Y, %I:%M %p") + " Colombo time", dt.isoformat()
 
 
+
+def parse_announcement_datetime(item):
+    """Best publication datetime for sorting and archive month placement."""
+    iso = item.get("published_iso")
+    if iso:
+        try:
+            return datetime.fromisoformat(iso)
+        except ValueError:
+            pass
+    for value in (item.get("published_colombo"), item.get("date")):
+        if not value:
+            continue
+        text = str(value).replace(" Colombo time", "").strip()
+        for fmt in ("%d %b %Y, %I:%M %p", "%d %b %Y %I:%M:%S %p",
+                    "%d %b %Y %I:%M %p", "%d %b %Y"):
+            try:
+                return datetime.strptime(text, fmt).replace(tzinfo=COLOMBO)
+            except ValueError:
+                continue
+    return None
+
+
+def archive_month(item):
+    when = parse_announcement_datetime(item)
+    return when.strftime("%Y-%m") if when else None
+
+
+def sorted_announcements(items):
+    epoch = datetime.min.replace(tzinfo=COLOMBO)
+    return sorted(items, key=lambda x: (
+        parse_announcement_datetime(x) or epoch, str(x.get("id") or "")),
+        reverse=True)
+
+
+def update_archive(current_items, generated):
+    """Merge items into permanent monthly archive files, never deleting.
+
+    Existing archive items are kept. If an id appears again, the newest
+    version wins and moves to its correct month if its date changed.
+    Returns (total, month_count).
+    """
+    ARCHIVE_DIR.mkdir(parents=True, exist_ok=True)
+    months = {}
+    for path in sorted(ARCHIVE_DIR.glob("[0-9][0-9][0-9][0-9]-[0-9][0-9].json")):
+        payload = json.loads(path.read_text())
+        month = payload.get("month") or path.stem
+        months[month] = {item["id"]: item
+                         for item in payload.get("announcements", [])
+                         if item.get("id")}
+
+    # Previous wire first, then current items, so current versions win.
+    for item in current_items:
+        if not item.get("id"):
+            continue
+        month = archive_month(item)
+        if not month:
+            print(f"archive: no date for {item['id']}, skipped")
+            continue
+        for existing in months.values():
+            existing.pop(item["id"], None)
+        months.setdefault(month, {})[item["id"]] = item
+
+    index_months = []
+    total = 0
+    for month in sorted(months, reverse=True):
+        announcements = sorted_announcements(months[month].values())
+        if not announcements:
+            continue
+        total += len(announcements)
+        year, month_number = (int(part) for part in month.split("-"))
+        label = datetime(year, month_number, 1).strftime("%B %Y")
+        path = ARCHIVE_DIR / f"{month}.json"
+        old = None
+        if path.exists():
+            try:
+                old = json.loads(path.read_text())
+            except Exception:
+                old = None
+        if not old or old.get("announcements") != announcements:
+            path.write_text(json.dumps({
+                "month": month,
+                "label": label,
+                "generated_colombo": generated,
+                "count": len(announcements),
+                "announcements": announcements,
+            }, indent=1, ensure_ascii=False))
+        index_months.append({
+            "month": month,
+            "year": year,
+            "month_number": month_number,
+            "label": label,
+            "count": len(announcements),
+            "file": f"data/archive/{month}.json",
+            "ids": [item["id"] for item in announcements],
+        })
+
+    years = {}
+    for entry in index_months:
+        years[entry["year"]] = years.get(entry["year"], 0) + entry["count"]
+    index = {
+        "generated_colombo": generated,
+        "total": total,
+        "years": [{"year": year, "count": years[year]}
+                  for year in sorted(years, reverse=True)],
+        "months": index_months,
+    }
+    index_path = ARCHIVE_DIR / "index.json"
+    old_index = None
+    if index_path.exists():
+        try:
+            old_index = json.loads(index_path.read_text())
+        except Exception:
+            old_index = None
+    comparable = {k: v for k, v in index.items() if k != "generated_colombo"}
+    old_comparable = ({k: v for k, v in old_index.items()
+                       if k != "generated_colombo"} if old_index else None)
+    if comparable != old_comparable:
+        index_path.write_text(json.dumps(index, indent=1, ensure_ascii=False))
+    print(f"archive: {total} announcements in {len(index_months)} month(s)")
+    return total, len(index_months)
+
+
 def build():
     from_raw = "--from-raw" in sys.argv
     data = {}
@@ -411,6 +536,10 @@ def build():
         seen.add(key)
         display = title_company(f.get("name") or "")
         doc = (f.get("fileText") or "Financial document").strip()
+        fin_when = parse_announcement_datetime({
+            "published_colombo": f.get("authorizedDate") or f.get("uploadedDate"),
+            "date": (f.get("uploadedDate") or "")[:11] or None,
+        })
         path = f.get("path") or ""
         items.append({
             "id": key,
@@ -435,18 +564,26 @@ def build():
             "date": (f.get("uploadedDate") or "")[:11] or None,
             "published_colombo": (f.get("authorizedDate") or f.get("uploadedDate") or "")
                                  + " Colombo time",
-            "published_iso": None,
+            "published_iso": fin_when.isoformat() if fin_when else None,
             "source_name": "Colombo Stock Exchange (PDF)",
             "source_url": f"{CDN}/{urllib.parse.quote(path)}" if path else "https://www.cse.lk",
             "paid": False,
         })
 
-    items.sort(key=lambda x: x["published_iso"] or "", reverse=True)
-    # Financial items have no ISO time; keep CSE order after dated items by
-    # stable sort on date string is unreliable, so dated items stay on top.
+    items = sorted_announcements(items)
 
     generated = datetime.now(COLOMBO).strftime("%d %b %Y, %I:%M %p") + " Colombo time"
     DATA_DIR.mkdir(parents=True, exist_ok=True)
+    previous_items = []
+    previous_path = DATA_DIR / "announcements.json"
+    if previous_path.exists():
+        try:
+            previous_items = json.loads(
+                previous_path.read_text()).get("announcements", [])
+        except Exception as error:
+            print(f"archive: previous wire unreadable ({error}), "
+                  "archiving current items only")
+    update_archive(previous_items + items, generated)
     (DATA_DIR / "announcements.json").write_text(json.dumps({
         "generated_colombo": generated,
         "source": "Colombo Stock Exchange (cse.lk), unofficial public API, read-only",
