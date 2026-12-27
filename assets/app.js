@@ -1,5 +1,7 @@
 "use strict";
-const state = { announcements: [], companies: [], type: "All", query: "" };
+const state = { announcements: [], companies: [], type: "All", query: "",
+  archiveIndex: null, archiveCache: new Map(), archiveYear: "all",
+  archiveMonth: "all", archiveQuery: "", archiveItems: [] };
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) =>
   ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -25,7 +27,9 @@ function route() {
     window.scrollTo({ top: 0 });
     return;
   }
-  showView(["wire", "companies", "submit", "about"].includes(name) ? name : "wire");
+  const view = ["wire", "companies", "archive", "submit", "about"].includes(name) ? name : "wire";
+  showView(view);
+  if (view === "archive") loadArchive();
 }
 window.addEventListener("hashchange", route);
 
@@ -139,12 +143,28 @@ function fmtSize(bytes) {
     ? ` (${(bytes / 1048576).toFixed(1)} MB)`
     : ` (${Math.max(1, Math.round(bytes / 1024))} KB)`;
 }
-function renderReader(id) {
-  const a = state.announcements.find((x) => x.id === id);
+async function findAnnouncement(id) {
+  const current = state.announcements.find((x) => x.id === id);
+  if (current) return current;
+  const index = await loadArchiveIndex();
+  if (!index) return null;
+  const located = (index.months || []).find((m) => (m.ids || []).includes(id));
+  const months = located ? [located.month]
+    : (index.months || []).map((m) => m.month);
+  for (const month of months) {
+    const items = await loadArchiveMonth(month);
+    const found = items.find((x) => x.id === id);
+    if (found) return found;
+  }
+  return null;
+}
+async function renderReader(id) {
   const body = $("#readerBody");
+  body.innerHTML = `<p class="lede">Loading announcement...</p>`;
+  const a = await findAnnouncement(id);
+  if ((location.hash || "") !== `#announcement/${encodeURIComponent(id)}`) return;
   if (!a) {
-    body.innerHTML = `<h2>Announcement not found</h2>
-      <p class="lede">This announcement is no longer in the current feed.</p>`;
+    body.innerHTML = `<h2>Announcement not found</h2>`;
     return;
   }
   document.title = `${a.headline} | RupeeWire`;
@@ -170,6 +190,97 @@ function renderReader(id) {
     </ul>` : ""}`;
   body.querySelectorAll(".ticker-link").forEach((b) =>
     b.addEventListener("click", (e) => { e.preventDefault(); setTickerQuery(b.dataset.ticker); }));
+}
+
+
+/* Archive: permanent monthly files under data/archive/. */
+async function loadArchiveIndex() {
+  if (state.archiveIndex) return state.archiveIndex;
+  try {
+    const r = await fetch("data/archive/index.json");
+    if (!r.ok) return null;
+    state.archiveIndex = await r.json();
+    return state.archiveIndex;
+  } catch (e) { return null; }
+}
+async function loadArchiveMonth(month) {
+  if (state.archiveCache.has(month)) return state.archiveCache.get(month);
+  try {
+    const r = await fetch(`data/archive/${month}.json`);
+    if (!r.ok) return [];
+    const data = await r.json();
+    const items = data.announcements || [];
+    state.archiveCache.set(month, items);
+    return items;
+  } catch (e) { return []; }
+}
+function archiveMonthsForYear() {
+  const months = (state.archiveIndex && state.archiveIndex.months) || [];
+  return state.archiveYear === "all" ? months
+    : months.filter((m) => String(m.year) === state.archiveYear);
+}
+function renderArchiveControls() {
+  const index = state.archiveIndex;
+  if (!index) return;
+  $("#archiveYear").innerHTML =
+    `<option value="all">All years (${index.total})</option>` +
+    (index.years || []).map((y) =>
+      `<option value="${y.year}">${y.year} (${y.count})</option>`).join("");
+  $("#archiveYear").value = state.archiveYear;
+  const months = archiveMonthsForYear();
+  const monthTotal = months.reduce((sum, m) => sum + m.count, 0);
+  $("#archiveMonth").innerHTML =
+    `<option value="all">All months (${monthTotal})</option>` +
+    months.map((m) =>
+      `<option value="${m.month}">${esc(m.label)} (${m.count})</option>`).join("");
+  if (!months.some((m) => m.month === state.archiveMonth)) state.archiveMonth = "all";
+  $("#archiveMonth").value = state.archiveMonth;
+}
+async function refreshArchiveItems() {
+  const months = state.archiveMonth === "all"
+    ? archiveMonthsForYear().map((m) => m.month)
+    : [state.archiveMonth];
+  const groups = await Promise.all(months.map(loadArchiveMonth));
+  const byId = new Map();
+  groups.flat().forEach((a) => byId.set(a.id, a));
+  state.archiveItems = [...byId.values()].sort((a, b) =>
+    String(b.published_iso || b.date || "").localeCompare(
+      String(a.published_iso || a.date || "")));
+  renderArchiveList();
+}
+function renderArchiveList() {
+  const q = state.archiveQuery.trim().toLowerCase();
+  const list = state.archiveItems.filter((a) => !q ||
+    [a.headline, a.company, a.ticker].some((f) =>
+      (f || "").toLowerCase().includes(q)));
+  $("#archiveCount").textContent =
+    `${list.length} announcement${list.length === 1 ? "" : "s"}`;
+  $("#archiveList").innerHTML = list.map((a) => `
+    <article class="archive-story">
+      <div class="kicker">${esc(a.type)}</div>
+      <h3><a href="#announcement/${encodeURIComponent(a.id)}">${esc(a.headline)}</a></h3>
+      <p class="byline">${esc(a.published_colombo || a.date || "")}
+        ${a.ticker ? `&middot; ${esc(a.ticker)}` : ""}
+        ${a.company ? `&middot; ${esc(a.company)}` : ""}</p>
+      <p class="summary">${esc(a.summary)}</p>
+    </article>`).join("");
+  $("#archiveEmpty").hidden = list.length > 0;
+}
+async function loadArchive() {
+  const index = await loadArchiveIndex();
+  if (!index) {
+    $("#archiveCount").textContent = "";
+    $("#archiveList").innerHTML = "";
+    $("#archiveEmpty").hidden = false;
+    return;
+  }
+  if (!state.archiveLoaded) {
+    state.archiveLoaded = true;
+    const latest = (index.years || [])[0];
+    if (latest) state.archiveYear = String(latest.year);
+  }
+  renderArchiveControls();
+  await refreshArchiveItems();
 }
 
 /* Right rail */
@@ -281,6 +392,20 @@ $("#search").addEventListener("input", (e) => {
 $("#companySearch").addEventListener("input", renderCompanies);
 $("#subscribeBtn").addEventListener("click", () => {
   setTimeout(() => $("#briefingBox").scrollIntoView({ behavior: "smooth", block: "center" }), 50);
+});
+$("#archiveYear").addEventListener("change", async (e) => {
+  state.archiveYear = e.target.value;
+  state.archiveMonth = "all";
+  renderArchiveControls();
+  await refreshArchiveItems();
+});
+$("#archiveMonth").addEventListener("change", async (e) => {
+  state.archiveMonth = e.target.value;
+  await refreshArchiveItems();
+});
+$("#archiveSearch").addEventListener("input", (e) => {
+  state.archiveQuery = e.target.value;
+  renderArchiveList();
 });
 loadMarket();
 load();
