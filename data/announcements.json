@@ -1,8 +1,104 @@
 {
- "generated_colombo": "25 Dec 2026, 04:43 PM Colombo time",
+ "generated_colombo": "28 Dec 2026, 06:07 PM Colombo time",
  "source": "Colombo Stock Exchange (cse.lk), unofficial public API, read-only",
- "count": 51,
+ "count": 33,
  "announcements": [
+  {
+   "id": "cse-40581",
+   "ticker": "LFIN",
+   "company": "L B Finance PLC",
+   "company_raw": "L B FINANCE PLC",
+   "type": "Rights and Debentures",
+   "category_raw": "DEBENTURE ISSUE",
+   "headline": "L B Finance PLC announces a debenture issue",
+   "summary": "L B Finance PLC filed an announcement with the Colombo Stock Exchange on 28 Dec 2026: Debenture Issue.",
+   "remarks": "L B FINANCE PLC (“COMPANY”) – LISTED, RATED, UNSECURED, SUBORDINATED, REDEEMABLE FIVE-YEAR DEBENTURES",
+   "details": [
+    {
+     "label": "Announcement",
+     "value": "L B FINANCE PLC (“COMPANY”) – LISTED, RATED, UNSECURED, SUBORDINATED, REDEEMABLE FIVE-YEAR DEBENTURES"
+    },
+    {
+     "label": "Title",
+     "value": "DEBENTURE ISSUE"
+    },
+    {
+     "label": "Date of announcement",
+     "value": "28 Dec 2026"
+    },
+    {
+     "label": "Ticker",
+     "value": "LFIN"
+    },
+    {
+     "label": "Company",
+     "value": "L B FINANCE PLC"
+    }
+   ],
+   "documents": [
+    {
+     "name": "Final Circular.pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Final%20Circular_21330593209006173.pdf",
+     "size": 391419
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Final%20Circular_21330593209006173.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/379_1601610854.jpeg",
+   "date": "28 Dec 2026",
+   "published_colombo": "28 Dec 2026, 05:01 PM Colombo time",
+   "published_iso": "2026-12-28T17:01:52+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40581",
+   "paid": false
+  },
+  {
+   "id": "cse-40577",
+   "ticker": "MBSL",
+   "company": "Merchant Bank of Sri Lanka & Finance PLC",
+   "company_raw": "MERCHANT BANK OF SRI LANKA & FINANCE PLC",
+   "type": "Rights and Debentures",
+   "category_raw": "DEBENTURE ISSUE",
+   "headline": "Merchant Bank of Sri Lanka & Finance PLC announces a debenture issue",
+   "summary": "Merchant Bank of Sri Lanka & Finance PLC filed an announcement with the Colombo Stock Exchange on 28 Dec 2026: Debenture Issue.",
+   "remarks": "Merchant Bank of Sri Lanka & Finance PLC – Debenture Issue 2026",
+   "details": [
+    {
+     "label": "Announcement",
+     "value": "Merchant Bank of Sri Lanka & Finance PLC – Debenture Issue 2026"
+    },
+    {
+     "label": "Title",
+     "value": "DEBENTURE ISSUE"
+    },
+    {
+     "label": "Date of announcement",
+     "value": "28 Dec 2026"
+    },
+    {
+     "label": "Ticker",
+     "value": "MBSL"
+    },
+    {
+     "label": "Company",
+     "value": "MERCHANT BANK OF SRI LANKA & FINANCE PLC"
+    }
+   ],
+   "documents": [
+    {
+     "name": "2026.12.28-CSE-Debenture Letter.pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/2026.12.28-CSE-Debenture%20Letter_21303950112301711.pdf",
+     "size": 116677
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/2026.12.28-CSE-Debenture%20Letter_21303950112301711.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/380_1601462338.jpeg",
+   "date": "28 Dec 2026",
+   "published_colombo": "28 Dec 2026, 10:38 AM Colombo time",
+   "published_iso": "2026-12-28T10:38:48+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40577",
+   "paid": false
+  },
   {
    "id": "cse-40570",
    "ticker": "SING",
@@ -1521,894 +1617,6 @@
    "paid": false
   },
   {
-   "id": "cse-40537",
-   "ticker": "BERU",
-   "company": "Beruwala Resorts PLC",
-   "company_raw": "BERUWALA RESORTS PLC",
-   "type": "Deals and Acquisitions",
-   "category_raw": "RELATED PARTY TRANSACTION",
-   "headline": "Beruwala Resorts PLC discloses a related party transaction",
-   "summary": "Beruwala Resorts PLC filed an announcement with the Colombo Stock Exchange on 18 Dec 2026: Related Party Transaction.",
-   "remarks": "Related Party Transaction",
-   "details": [
-    {
-     "label": "Announcement",
-     "value": "Related Party Transaction"
-    },
-    {
-     "label": "Title",
-     "value": "RELATED PARTY TRANSACTION"
-    },
-    {
-     "label": "Date of announcement",
-     "value": "18 Dec 2026"
-    },
-    {
-     "label": "Ticker",
-     "value": "BERU"
-    },
-    {
-     "label": "Company",
-     "value": "BERUWALA RESORTS PLC"
-    }
-   ],
-   "documents": [
-    {
-     "name": "CSE Disclosure RPT - 20 MN-12182026172505.pdf",
-     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/CSE%20Disclosure%20RPT%20-%2020%20MN-12182026172505_20489896398773525.pdf",
-     "size": 351347
-    }
-   ],
-   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/CSE%20Disclosure%20RPT%20-%2020%20MN-12182026172505_20489896398773525.pdf",
-   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/1201_1346313886.jpeg",
-   "date": "18 Dec 2026",
-   "published_colombo": "21 Dec 2026, 11:58 AM Colombo time",
-   "published_iso": "2026-12-21T11:58:01+05:30",
-   "source_name": "Colombo Stock Exchange",
-   "source_url": "https://www.cse.lk/general-announcements?id=40537",
-   "paid": false
-  },
-  {
-   "id": "cse-40526",
-   "ticker": "BERU",
-   "company": "Beruwala Resorts PLC",
-   "company_raw": "BERUWALA RESORTS PLC",
-   "type": "Corporate Disclosures",
-   "category_raw": "CORPORATE DISCLOSURE",
-   "headline": "Beruwala Resorts PLC: Disclosure in terms of Section 7.7.3 and Appendix 8A of Section 8",
-   "summary": "Beruwala Resorts PLC filed an announcement with the Colombo Stock Exchange on 18 Dec 2026: Corporate Disclosure. Disclosure in terms of Section 7.7.3 and Appendix 8A of Section 8.",
-   "remarks": "Disclosure in terms of Section 7.7.3 and Appendix 8A of Section 8",
-   "details": [
-    {
-     "label": "Announcement",
-     "value": "Disclosure in terms of Section 7.7.3 and Appendix 8A of Section 8"
-    },
-    {
-     "label": "Title",
-     "value": "CORPORATE DISCLOSURE"
-    },
-    {
-     "label": "Date of announcement",
-     "value": "18 Dec 2026"
-    },
-    {
-     "label": "Ticker",
-     "value": "BERU"
-    },
-    {
-     "label": "Company",
-     "value": "BERUWALA RESORTS PLC"
-    }
-   ],
-   "documents": [
-    {
-     "name": "CSE DISCLOSURE under 7.7.3 and appendix 8A-12182026121658.pdf",
-     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/CSE%20DISCLOSURE%20under%207.7.3%20and%20appendix%208A-12182026121658_20459300826083680.pdf",
-     "size": 360787
-    }
-   ],
-   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/CSE%20DISCLOSURE%20under%207.7.3%20and%20appendix%208A-12182026121658_20459300826083680.pdf",
-   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/1201_1346313886.jpeg",
-   "date": "18 Dec 2026",
-   "published_colombo": "21 Dec 2026, 10:55 AM Colombo time",
-   "published_iso": "2026-12-21T10:55:18+05:30",
-   "source_name": "Colombo Stock Exchange",
-   "source_url": "https://www.cse.lk/general-announcements?id=40526",
-   "paid": false
-  },
-  {
-   "id": "cse-40538",
-   "ticker": "MBSL",
-   "company": "Merchant Bank of Sri Lanka & Finance PLC",
-   "company_raw": "MERCHANT BANK OF SRI LANKA & FINANCE PLC",
-   "type": "Rights and Debentures",
-   "category_raw": "DEBENTURE ISSUE",
-   "headline": "Merchant Bank of Sri Lanka & Finance PLC announces a debenture issue",
-   "summary": "Merchant Bank of Sri Lanka & Finance PLC filed an announcement with the Colombo Stock Exchange on 21 Dec 2026: Debenture Issue.",
-   "remarks": "Merchant Bank of Sri Lanka & Finance PLC – Debenture Issue 2026",
-   "details": [
-    {
-     "label": "Announcement",
-     "value": "Merchant Bank of Sri Lanka & Finance PLC – Debenture Issue 2026"
-    },
-    {
-     "label": "Title",
-     "value": "DEBENTURE ISSUE"
-    },
-    {
-     "label": "Date of announcement",
-     "value": "21 Dec 2026"
-    },
-    {
-     "label": "Ticker",
-     "value": "MBSL"
-    },
-    {
-     "label": "Company",
-     "value": "MERCHANT BANK OF SRI LANKA & FINANCE PLC"
-    }
-   ],
-   "documents": [
-    {
-     "name": "2026.12.21 - Debenture Subscription DOc.pdf",
-     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/2026.12.21%20-%20Debenture%20Subscription%20DOc_20699595181650154.pdf",
-     "size": 233143
-    }
-   ],
-   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/2026.12.21%20-%20Debenture%20Subscription%20DOc_20699595181650154.pdf",
-   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/380_1601462338.jpeg",
-   "date": "21 Dec 2026",
-   "published_colombo": "21 Dec 2026, 10:24 AM Colombo time",
-   "published_iso": "2026-12-21T10:24:56+05:30",
-   "source_name": "Colombo Stock Exchange",
-   "source_url": "https://www.cse.lk/general-announcements?id=40538",
-   "paid": false
-  },
-  {
-   "id": "cse-40531",
-   "ticker": "NTB",
-   "company": "Nations Trust Bank PLC",
-   "company_raw": "NATIONS TRUST BANK PLC",
-   "type": "Board Changes",
-   "category_raw": "CORPORATE DISCLOSURE",
-   "headline": "Nations Trust Bank PLC: Change of compositions of Board Integrated Risk Management Committee and Nomination and Governance Committee with effect from 1 January 2027",
-   "summary": "Nations Trust Bank PLC filed an announcement with the Colombo Stock Exchange on 18 Dec 2026: Corporate Disclosure. Change of compositions of Board Integrated Risk Management Committee and Nomination and Governance Committee with effect from 1 January 2027.",
-   "remarks": "Change of compositions of Board Integrated Risk Management Committee and Nomination and Governance Committee with effect from 1 January 2027",
-   "details": [
-    {
-     "label": "Announcement",
-     "value": "Change of compositions of Board Integrated Risk Management Committee and Nomination and Governance Committee with effect from 1 January 2027"
-    },
-    {
-     "label": "Title",
-     "value": "CORPORATE DISCLOSURE"
-    },
-    {
-     "label": "Date of announcement",
-     "value": "18 Dec 2026"
-    },
-    {
-     "label": "Ticker",
-     "value": "NTB"
-    },
-    {
-     "label": "Company",
-     "value": "NATIONS TRUST BANK PLC"
-    }
-   ],
-   "documents": [
-    {
-     "name": "Disclosure Under Section 9.10.3 of the Listing Rules of Colombo Stock Exchange Changes to the Composition of Board-Sub Committees.pdf",
-     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Disclosure%20Under%20Section%209.10.3%20of%20the%20Listing%20Rules%20of%20Colombo%20Stock%20Exchange%20Changes%20to%20the%20Composition%20of%20Board-Sub%20Committees_20465685234357024.pdf",
-     "size": 132294
-    }
-   ],
-   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Disclosure%20Under%20Section%209.10.3%20of%20the%20Listing%20Rules%20of%20Colombo%20Stock%20Exchange%20Changes%20to%20the%20Composition%20of%20Board-Sub%20Committees_20465685234357024.pdf",
-   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/387_1216701989.gif",
-   "date": "18 Dec 2026",
-   "published_colombo": "18 Dec 2026, 07:22 PM Colombo time",
-   "published_iso": "2026-12-18T19:22:40+05:30",
-   "source_name": "Colombo Stock Exchange",
-   "source_url": "https://www.cse.lk/general-announcements?id=40531",
-   "paid": false
-  },
-  {
-   "id": "cse-40532",
-   "ticker": "NTB",
-   "company": "Nations Trust Bank PLC",
-   "company_raw": "NATIONS TRUST BANK PLC",
-   "type": "Board Changes",
-   "category_raw": "RESIGNATION OF DIRECTORS",
-   "headline": "Nations Trust Bank PLC announces a director resignation",
-   "summary": "Nations Trust Bank PLC filed an announcement with the Colombo Stock Exchange on 18 Dec 2026: Resignation Of Directors.",
-   "remarks": "Resignation of Dr. Ramesh Shanmuganathan, Non-Independent/Non-Executive Director with effect from 1 January 2027",
-   "details": [
-    {
-     "label": "Date of announcement",
-     "value": "18 Dec 2026"
-    },
-    {
-     "label": "Announcement",
-     "value": "Resignation of Dr. Ramesh Shanmuganathan, Non-Independent/Non-Executive Director with effect from 1 January 2027"
-    },
-    {
-     "label": "Ticker",
-     "value": "NTB"
-    },
-    {
-     "label": "Company",
-     "value": "NATIONS TRUST BANK PLC"
-    },
-    {
-     "label": "Director resigned",
-     "value": "Dir Name: Dr. Ramesh Shanmuganathan; Nature of directorship: Non-Independent/Non-Executive Director; Effective Date: 01 Jan 2027; Number Of Shares: 0"
-    }
-   ],
-   "documents": [
-    {
-     "name": "Nations Trust Bank PLC – Disclosure Under Section 8 of the Listing Rules – Resignation of a Director.pdf",
-     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Nations%20Trust%20Bank%20PLC%20%E2%80%93%20Disclosure%20Under%20Section%208%20of%20the%20Listing%20Rules%20%E2%80%93%20Resignation%20of%20a%20Director_20466648254924574.pdf",
-     "size": 124468
-    }
-   ],
-   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Nations%20Trust%20Bank%20PLC%20%E2%80%93%20Disclosure%20Under%20Section%208%20of%20the%20Listing%20Rules%20%E2%80%93%20Resignation%20of%20a%20Director_20466648254924574.pdf",
-   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/387_1216701989.gif",
-   "date": "18 Dec 2026",
-   "published_colombo": "18 Dec 2026, 07:18 PM Colombo time",
-   "published_iso": "2026-12-18T19:18:26+05:30",
-   "source_name": "Colombo Stock Exchange",
-   "source_url": "https://www.cse.lk/general-announcements?id=40532",
-   "paid": false
-  },
-  {
-   "id": "cse-40529",
-   "ticker": "SUN",
-   "company": "Sunshine Holdings PLC",
-   "company_raw": "SUNSHINE HOLDINGS PLC",
-   "type": "Corporate Disclosures",
-   "category_raw": "CORPORATE DISCLOSURE",
-   "headline": "Sunshine Holdings PLC: Change in composition of Nominations and Governance Committee",
-   "summary": "Sunshine Holdings PLC filed an announcement with the Colombo Stock Exchange on 18 Dec 2026: Corporate Disclosure. Change in composition of Nominations and Governance Committee.",
-   "remarks": "Change in composition of Nominations and Governance Committee",
-   "details": [
-    {
-     "label": "Announcement",
-     "value": "Change in composition of Nominations and Governance Committee"
-    },
-    {
-     "label": "Title",
-     "value": "CORPORATE DISCLOSURE"
-    },
-    {
-     "label": "Date of announcement",
-     "value": "18 Dec 2026"
-    },
-    {
-     "label": "Ticker",
-     "value": "SUN"
-    },
-    {
-     "label": "Company",
-     "value": "SUNSHINE HOLDINGS PLC"
-    }
-   ],
-   "documents": [
-    {
-     "name": "CSE-Subcommittee changes NGC.pdf",
-     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/CSE-Subcommittee%20changes%20NGC_20463238000694948.pdf",
-     "size": 462486
-    }
-   ],
-   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/CSE-Subcommittee%20changes%20NGC_20463238000694948.pdf",
-   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/510_1601463649.jpeg",
-   "date": "18 Dec 2026",
-   "published_colombo": "18 Dec 2026, 07:14 PM Colombo time",
-   "published_iso": "2026-12-18T19:14:12+05:30",
-   "source_name": "Colombo Stock Exchange",
-   "source_url": "https://www.cse.lk/general-announcements?id=40529",
-   "paid": false
-  },
-  {
-   "id": "cse-40528",
-   "ticker": "SUN",
-   "company": "Sunshine Holdings PLC",
-   "company_raw": "SUNSHINE HOLDINGS PLC",
-   "type": "Corporate Disclosures",
-   "category_raw": "CORPORATE DISCLOSURE",
-   "headline": "Sunshine Holdings PLC: Change of capacity of directorship- Mr. Sanjeev Shishoo",
-   "summary": "Sunshine Holdings PLC filed an announcement with the Colombo Stock Exchange on 18 Dec 2026: Corporate Disclosure. Change of capacity of directorship- Mr. Sanjeev Shishoo.",
-   "remarks": "Change of capacity of directorship- Mr. Sanjeev Shishoo",
-   "details": [
-    {
-     "label": "Announcement",
-     "value": "Change of capacity of directorship- Mr. Sanjeev Shishoo"
-    },
-    {
-     "label": "Title",
-     "value": "CORPORATE DISCLOSURE"
-    },
-    {
-     "label": "Date of announcement",
-     "value": "18 Dec 2026"
-    },
-    {
-     "label": "Ticker",
-     "value": "SUN"
-    },
-    {
-     "label": "Company",
-     "value": "SUNSHINE HOLDINGS PLC"
-    }
-   ],
-   "documents": [
-    {
-     "name": "CSE-Change of capacity_.pdf",
-     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/CSE-Change%20of%20capacity__20463161305999337.pdf",
-     "size": 231943
-    }
-   ],
-   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/CSE-Change%20of%20capacity__20463161305999337.pdf",
-   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/510_1601463649.jpeg",
-   "date": "18 Dec 2026",
-   "published_colombo": "18 Dec 2026, 07:11 PM Colombo time",
-   "published_iso": "2026-12-18T19:11:12+05:30",
-   "source_name": "Colombo Stock Exchange",
-   "source_url": "https://www.cse.lk/general-announcements?id=40528",
-   "paid": false
-  },
-  {
-   "id": "cse-40525",
-   "ticker": "BERU",
-   "company": "Beruwala Resorts PLC",
-   "company_raw": "BERUWALA RESORTS PLC",
-   "type": "Corporate Disclosures",
-   "category_raw": "CORPORATE DISCLOSURE",
-   "headline": "Beruwala Resorts PLC: Disclosure pertaining to share transaction by the Parent Company",
-   "summary": "Beruwala Resorts PLC filed an announcement with the Colombo Stock Exchange on 18 Dec 2026: Corporate Disclosure. Disclosure pertaining to share transaction by the Parent Company.",
-   "remarks": "Disclosure pertaining to share transaction by the Parent Company",
-   "details": [
-    {
-     "label": "Announcement",
-     "value": "Disclosure pertaining to share transaction by the Parent Company"
-    },
-    {
-     "label": "Title",
-     "value": "CORPORATE DISCLOSURE"
-    },
-    {
-     "label": "Date of announcement",
-     "value": "18 Dec 2026"
-    },
-    {
-     "label": "Ticker",
-     "value": "BERU"
-    },
-    {
-     "label": "Company",
-     "value": "BERUWALA RESORTS PLC"
-    }
-   ],
-   "documents": [
-    {
-     "name": "CSE Disclosure under 7.7.2 - Sale of BERU shares to CMH by CFH.pdf",
-     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/CSE%20Disclosure%20under%207.7.2%20-%20Sale%20of%20BERU%20shares%20to%20CMH%20by%20CFH_20459157645831736.pdf",
-     "size": 346697
-    }
-   ],
-   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/CSE%20Disclosure%20under%207.7.2%20-%20Sale%20of%20BERU%20shares%20to%20CMH%20by%20CFH_20459157645831736.pdf",
-   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/1201_1346313886.jpeg",
-   "date": "18 Dec 2026",
-   "published_colombo": "18 Dec 2026, 07:04 PM Colombo time",
-   "published_iso": "2026-12-18T19:04:31+05:30",
-   "source_name": "Colombo Stock Exchange",
-   "source_url": "https://www.cse.lk/general-announcements?id=40525",
-   "paid": false
-  },
-  {
-   "id": "cse-40522",
-   "ticker": "MBSL",
-   "company": "Merchant Bank of Sri Lanka & Finance PLC",
-   "company_raw": "MERCHANT BANK OF SRI LANKA & FINANCE PLC",
-   "type": "Board Changes",
-   "category_raw": "CORPORATE DISCLOSURE",
-   "headline": "Merchant Bank of Sri Lanka & Finance PLC: Reconstitution of board sub committees",
-   "summary": "Merchant Bank of Sri Lanka & Finance PLC filed an announcement with the Colombo Stock Exchange on 18 Dec 2026: Corporate Disclosure. Reconstitution of board sub committees.",
-   "remarks": "RECONSTITUTION OF BOARD SUB COMMITTEES",
-   "details": [
-    {
-     "label": "Announcement",
-     "value": "RECONSTITUTION OF BOARD SUB COMMITTEES"
-    },
-    {
-     "label": "Title",
-     "value": "CORPORATE DISCLOSURE"
-    },
-    {
-     "label": "Date of announcement",
-     "value": "18 Dec 2026"
-    },
-    {
-     "label": "Ticker",
-     "value": "MBSL"
-    },
-    {
-     "label": "Company",
-     "value": "MERCHANT BANK OF SRI LANKA & FINANCE PLC"
-    }
-   ],
-   "documents": [
-    {
-     "name": "2026.12.18-CSE Letter-Reconstitution of the Board Subcommittees.pdf",
-     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/2026.12.18-CSE%20Letter-Reconstitution%20of%20the%20Board%20Subcommittees_20452585868137824.pdf",
-     "size": 558465
-    }
-   ],
-   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/2026.12.18-CSE%20Letter-Reconstitution%20of%20the%20Board%20Subcommittees_20452585868137824.pdf",
-   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/380_1601462338.jpeg",
-   "date": "18 Dec 2026",
-   "published_colombo": "18 Dec 2026, 07:02 PM Colombo time",
-   "published_iso": "2026-12-18T19:02:28+05:30",
-   "source_name": "Colombo Stock Exchange",
-   "source_url": "https://www.cse.lk/general-announcements?id=40522",
-   "paid": false
-  },
-  {
-   "id": "cse-40524",
-   "ticker": "LFIN",
-   "company": "L B Finance PLC",
-   "company_raw": "L B FINANCE PLC",
-   "type": "Rights and Debentures",
-   "category_raw": "DEBENTURE ISSUE",
-   "headline": "L B Finance PLC announces a debenture issue",
-   "summary": "L B Finance PLC filed an announcement with the Colombo Stock Exchange on 18 Dec 2026: Debenture Issue.",
-   "remarks": "Debenture Issue - Basis of Allotment",
-   "details": [
-    {
-     "label": "Announcement",
-     "value": "Debenture Issue - Basis of Allotment"
-    },
-    {
-     "label": "Title",
-     "value": "DEBENTURE ISSUE"
-    },
-    {
-     "label": "Date of announcement",
-     "value": "18 Dec 2026"
-    },
-    {
-     "label": "Ticker",
-     "value": "LFIN"
-    },
-    {
-     "label": "Company",
-     "value": "L B FINANCE PLC"
-    }
-   ],
-   "documents": [
-    {
-     "name": "4. LB Finance PLC - Debenture Issue_Basis of Allotment Announcement.pdf",
-     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/4.%20LB%20Finance%20PLC%20-%20Debenture%20Issue_Basis%20of%20Allotment%20Announcement_20459148788396334.pdf",
-     "size": 401521
-    }
-   ],
-   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/4.%20LB%20Finance%20PLC%20-%20Debenture%20Issue_Basis%20of%20Allotment%20Announcement_20459148788396334.pdf",
-   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/379_1601610854.jpeg",
-   "date": "18 Dec 2026",
-   "published_colombo": "18 Dec 2026, 06:59 PM Colombo time",
-   "published_iso": "2026-12-18T18:59:08+05:30",
-   "source_name": "Colombo Stock Exchange",
-   "source_url": "https://www.cse.lk/general-announcements?id=40524",
-   "paid": false
-  },
-  {
-   "id": "cse-40535",
-   "ticker": "AAF",
-   "company": "Asia Asset Finance PLC",
-   "company_raw": "ASIA ASSET FINANCE PLC",
-   "type": "Rights and Debentures",
-   "category_raw": "DEBENTURE ISSUE",
-   "headline": "Asia Asset Finance PLC announces a debenture issue",
-   "summary": "Asia Asset Finance PLC filed an announcement with the Colombo Stock Exchange on 18 Dec 2026: Debenture Issue.",
-   "remarks": "ASIA ASSET FINANCE PLC (“COMPANY”) – SENIOR AND SUBORDINATED DEBENTURE ISSUE 2026",
-   "details": [
-    {
-     "label": "Announcement",
-     "value": "ASIA ASSET FINANCE PLC (“COMPANY”) – SENIOR AND SUBORDINATED DEBENTURE ISSUE 2026"
-    },
-    {
-     "label": "Title",
-     "value": "DEBENTURE ISSUE"
-    },
-    {
-     "label": "Date of announcement",
-     "value": "18 Dec 2026"
-    },
-    {
-     "label": "Ticker",
-     "value": "AAF"
-    },
-    {
-     "label": "Company",
-     "value": "ASIA ASSET FINANCE PLC"
-    }
-   ],
-   "documents": [
-    {
-     "name": "Final Circular.pdf",
-     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Final%20Circular_20467526149565920.pdf",
-     "size": 395518
-    }
-   ],
-   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Final%20Circular_20467526149565920.pdf",
-   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/1108_1608702562.jpeg",
-   "date": "18 Dec 2026",
-   "published_colombo": "18 Dec 2026, 05:40 PM Colombo time",
-   "published_iso": "2026-12-18T17:40:32+05:30",
-   "source_name": "Colombo Stock Exchange",
-   "source_url": "https://www.cse.lk/general-announcements?id=40535",
-   "paid": false
-  },
-  {
-   "id": "cse-40536",
-   "ticker": "PABC",
-   "company": "Pan Asia Banking Corporation PLC",
-   "company_raw": "PAN ASIA BANKING CORPORATION PLC",
-   "type": "Rights and Debentures",
-   "category_raw": "DEBENTURE ISSUE",
-   "headline": "Pan Asia Banking Corporation PLC announces a debenture issue",
-   "summary": "Pan Asia Banking Corporation PLC filed an announcement with the Colombo Stock Exchange on 18 Dec 2026: Debenture Issue.",
-   "remarks": "PAN ASIA BANKING CORPORATION PLC (“BANK”) – ISSUANCE OF BASEL III COMPLIANT, LISTED, RATED, UNSECURED, SUBORDINATED, REDEEMABLE 5-YEAR DEBENTURES WITH NON-VIABILITY CONVERSION FEATURE 2026",
-   "details": [
-    {
-     "label": "Announcement",
-     "value": "PAN ASIA BANKING CORPORATION PLC (“BANK”) – ISSUANCE OF BASEL III COMPLIANT, LISTED, RATED, UNSECURED, SUBORDINATED, REDEEMABLE 5-YEAR DEBENTURES WITH NON-VIABILITY CONVERSION FEATURE 2026"
-    },
-    {
-     "label": "Title",
-     "value": "DEBENTURE ISSUE"
-    },
-    {
-     "label": "Date of announcement",
-     "value": "18 Dec 2026"
-    },
-    {
-     "label": "Ticker",
-     "value": "PABC"
-    },
-    {
-     "label": "Company",
-     "value": "PAN ASIA BANKING CORPORATION PLC"
-    }
-   ],
-   "documents": [
-    {
-     "name": "Circular_ Issue Opening PABC.pdf",
-     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Circular_%20Issue%20Opening%20PABC_20467563331114601.pdf",
-     "size": 432961
-    }
-   ],
-   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Circular_%20Issue%20Opening%20PABC_20467563331114601.pdf",
-   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/388_1601462524.jpeg",
-   "date": "18 Dec 2026",
-   "published_colombo": "18 Dec 2026, 05:39 PM Colombo time",
-   "published_iso": "2026-12-18T17:39:22+05:30",
-   "source_name": "Colombo Stock Exchange",
-   "source_url": "https://www.cse.lk/general-announcements?id=40536",
-   "paid": false
-  },
-  {
-   "id": "cse-40530",
-   "ticker": "DIAL",
-   "company": "Dialog Axiata PLC",
-   "company_raw": "DIALOG AXIATA PLC",
-   "type": "Director Dealings",
-   "category_raw": "DEALINGS BY DIRECTORS",
-   "headline": "Dialog Axiata PLC discloses share dealings by a director",
-   "summary": "Dialog Axiata PLC filed an announcement with the Colombo Stock Exchange on 18 Dec 2026: Dealings By Directors.",
-   "remarks": "Disclosure of Share Dealings ",
-   "details": [
-    {
-     "label": "Date of announcement",
-     "value": "18 Dec 2026"
-    },
-    {
-     "label": "Announcement",
-     "value": "Disclosure of Share Dealings"
-    },
-    {
-     "label": "Ticker",
-     "value": "DIAL"
-    },
-    {
-     "label": "Company",
-     "value": "DIALOG AXIATA PLC"
-    },
-    {
-     "label": "Acc Type Rel Interest",
-     "value": "Yes"
-    },
-    {
-     "label": "Acc Type Own Acc",
-     "value": "No"
-    },
-    {
-     "label": "Director",
-     "value": "Mr Tarun Virmani"
-    },
-    {
-     "label": "Related interest account",
-     "value": "Nominee Director of Bharti Airtel Limited"
-    },
-    {
-     "label": "Date of notification",
-     "value": "18 Dec 2026"
-    },
-    {
-     "label": "Nature of directorship",
-     "value": "Non-Independent/Non-Executive Director"
-    },
-    {
-     "label": "Director transactions 1",
-     "value": "Trans Type: Sale; Transaction Date: 17 Dec 2026; Quantity: 3,979; Price: 45.5"
-    },
-    {
-     "label": "Director transactions 2",
-     "value": "Trans Type: Sale; Transaction Date: 17 Dec 2026; Quantity: 15,235; Price: 45.4"
-    },
-    {
-     "label": "Director transactions 3",
-     "value": "Trans Type: Sale; Transaction Date: 17 Dec 2026; Quantity: 7,928; Price: 45.8"
-    },
-    {
-     "label": "Director transactions 4",
-     "value": "Trans Type: Sale; Transaction Date: 17 Dec 2026; Quantity: 5,745; Price: 45.6"
-    },
-    {
-     "label": "Director transactions 5",
-     "value": "Trans Type: Sale; Transaction Date: 17 Dec 2026; Quantity: 1,751; Price: 45.2"
-    },
-    {
-     "label": "Director transactions 6",
-     "value": "Trans Type: Sale; Transaction Date: 17 Dec 2026; Quantity: 2,569; Price: 45.1"
-    },
-    {
-     "label": "Director transactions 7",
-     "value": "Trans Type: Sale; Transaction Date: 17 Dec 2026; Quantity: 1,000; Price: 43.6"
-    },
-    {
-     "label": "Director transactions 8",
-     "value": "Trans Type: Sale; Transaction Date: 17 Dec 2026; Quantity: 17,639; Price: 45.9"
-    },
-    {
-     "label": "Director transactions 9",
-     "value": "Trans Type: Sale; Transaction Date: 17 Dec 2026; Quantity: 50; Price: 44.9"
-    },
-    {
-     "label": "Director transactions 10",
-     "value": "Trans Type: Sale; Transaction Date: 17 Dec 2026; Quantity: 200; Price: 44.7"
-    },
-    {
-     "label": "Director transactions 11",
-     "value": "Trans Type: Sale; Transaction Date: 17 Dec 2026; Quantity: 551; Price: 44.6"
-    },
-    {
-     "label": "Director transactions 12",
-     "value": "Trans Type: Sale; Transaction Date: 17 Dec 2026; Quantity: 300; Price: 44.1"
-    },
-    {
-     "label": "Director transactions 13",
-     "value": "Trans Type: Sale; Transaction Date: 17 Dec 2026; Quantity: 914; Price: 45.3"
-    },
-    {
-     "label": "Director transactions 14",
-     "value": "Trans Type: Sale; Transaction Date: 17 Dec 2026; Quantity: 50,398; Price: 45"
-    },
-    {
-     "label": "Director transactions 15",
-     "value": "Trans Type: Sale; Transaction Date: 17 Dec 2026; Quantity: 1,300; Price: 44.5"
-    },
-    {
-     "label": "Director transactions 16",
-     "value": "Trans Type: Sale; Transaction Date: 17 Dec 2026; Quantity: 25,005; Price: 44.4"
-    },
-    {
-     "label": "Director transactions 17",
-     "value": "Trans Type: Sale; Transaction Date: 17 Dec 2026; Quantity: 2,899; Price: 44"
-    },
-    {
-     "label": "Director transactions 18",
-     "value": "Trans Type: Sale; Transaction Date: 17 Dec 2026; Quantity: 170,517,919; Price: 43.5"
-    },
-    {
-     "label": "Director transactions 19",
-     "value": "Trans Type: Sale; Transaction Date: 17 Dec 2026; Quantity: 10,832; Price: 45.7"
-    }
-   ],
-   "documents": [
-    {
-     "name": "CSE 29.2026 - Dealings in Shares.pdf",
-     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/CSE%2029.2026%20-%20Dealings%20in%20Shares_20463787077964187.pdf",
-     "size": 154455
-    }
-   ],
-   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/CSE%2029.2026%20-%20Dealings%20in%20Shares_20463787077964187.pdf",
-   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/389_1601452556.jpeg",
-   "date": "18 Dec 2026",
-   "published_colombo": "18 Dec 2026, 05:02 PM Colombo time",
-   "published_iso": "2026-12-18T17:02:28+05:30",
-   "source_name": "Colombo Stock Exchange",
-   "source_url": "https://www.cse.lk/general-announcements?id=40530",
-   "paid": false
-  },
-  {
-   "id": "cse-40523",
-   "ticker": "BERU",
-   "company": "Beruwala Resorts PLC",
-   "company_raw": "BERUWALA RESORTS PLC",
-   "type": "Corporate Disclosures",
-   "category_raw": "CORPORATE DISCLOSURE",
-   "headline": "Beruwala Resorts PLC: Further disclosure pertaining to share transaction by the Parent Company",
-   "summary": "Beruwala Resorts PLC filed an announcement with the Colombo Stock Exchange on 18 Dec 2026: Corporate Disclosure. Further disclosure pertaining to share transaction by the Parent Company.",
-   "remarks": "Further disclosure pertaining to share transaction by the Parent Company",
-   "details": [
-    {
-     "label": "Announcement",
-     "value": "Further disclosure pertaining to share transaction by the Parent Company"
-    },
-    {
-     "label": "Title",
-     "value": "CORPORATE DISCLOSURE"
-    },
-    {
-     "label": "Date of announcement",
-     "value": "18 Dec 2026"
-    },
-    {
-     "label": "Ticker",
-     "value": "BERU"
-    },
-    {
-     "label": "Company",
-     "value": "BERUWALA RESORTS PLC"
-    }
-   ],
-   "documents": [
-    {
-     "name": "CSE Disclosure under 7.7.2 - Sale of BERU shares to UIL by CFH.pdf",
-     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/CSE%20Disclosure%20under%207.7.2%20-%20Sale%20of%20BERU%20shares%20to%20UIL%20by%20CFH_20459023884817149.pdf",
-     "size": 350366
-    }
-   ],
-   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/CSE%20Disclosure%20under%207.7.2%20-%20Sale%20of%20BERU%20shares%20to%20UIL%20by%20CFH_20459023884817149.pdf",
-   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/1201_1346313886.jpeg",
-   "date": "18 Dec 2026",
-   "published_colombo": "18 Dec 2026, 04:30 PM Colombo time",
-   "published_iso": "2026-12-18T16:30:47+05:30",
-   "source_name": "Colombo Stock Exchange",
-   "source_url": "https://www.cse.lk/general-announcements?id=40523",
-   "paid": false
-  },
-  {
-   "id": "cse-40517",
-   "ticker": "JXG",
-   "company": "Janashakthi PLC",
-   "company_raw": "JANASHAKTHI PLC",
-   "type": "Director Dealings",
-   "category_raw": "DEALINGS BY DIRECTORS",
-   "headline": "Janashakthi PLC discloses share dealings by a director",
-   "summary": "Janashakthi PLC filed an announcement with the Colombo Stock Exchange on 18 Dec 2026: Dealings By Directors.",
-   "remarks": "Dealings by Director",
-   "details": [
-    {
-     "label": "Date of announcement",
-     "value": "18 Dec 2026"
-    },
-    {
-     "label": "Announcement",
-     "value": "Dealings by Director"
-    },
-    {
-     "label": "Ticker",
-     "value": "JXG"
-    },
-    {
-     "label": "Company",
-     "value": "JANASHAKTHI PLC"
-    },
-    {
-     "label": "Acc Type Rel Interest",
-     "value": "Yes"
-    },
-    {
-     "label": "Acc Type Own Acc",
-     "value": "No"
-    },
-    {
-     "label": "Director",
-     "value": "Mr Piranavan Sivagananathan"
-    },
-    {
-     "label": "Related interest account",
-     "value": "Atman Group (Pvt) Ltd"
-    },
-    {
-     "label": "Date of notification",
-     "value": "16 Dec 2026"
-    },
-    {
-     "label": "Nature of directorship",
-     "value": "Independent Non-Executive Director"
-    },
-    {
-     "label": "Director transactions",
-     "value": "Trans Type: Disposal; Transaction Date: 15 Dec 2026; Quantity: 5,000,000; Price: 9.8"
-    }
-   ],
-   "documents": [
-    {
-     "name": "CSE Announcement - 18 December 2026.pdf",
-     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/CSE%20Announcement%20-%2018%20December%202026_20437372592475817.pdf",
-     "size": 445069
-    }
-   ],
-   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/CSE%20Announcement%20-%2018%20December%202026_20437372592475817.pdf",
-   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/Xs4j2sXBjwj18fqR_24Apr2026060012GMT_1777010412343.jpeg",
-   "date": "18 Dec 2026",
-   "published_colombo": "18 Dec 2026, 01:32 PM Colombo time",
-   "published_iso": "2026-12-18T13:32:10+05:30",
-   "source_name": "Colombo Stock Exchange",
-   "source_url": "https://www.cse.lk/general-announcements?id=40517",
-   "paid": false
-  },
-  {
-   "id": "cse-40521",
-   "ticker": "LFIN",
-   "company": "L B Finance PLC",
-   "company_raw": "L B FINANCE PLC",
-   "type": "Rights and Debentures",
-   "category_raw": "DEBENTURE ISSUE",
-   "headline": "L B Finance PLC announces a debenture issue",
-   "summary": "L B Finance PLC filed an announcement with the Colombo Stock Exchange on 18 Dec 2026: Debenture Issue.",
-   "remarks": "Debenture Issue - Details of Subscription Received.",
-   "details": [
-    {
-     "label": "Announcement",
-     "value": "Debenture Issue - Details of Subscription Received."
-    },
-    {
-     "label": "Title",
-     "value": "DEBENTURE ISSUE"
-    },
-    {
-     "label": "Date of announcement",
-     "value": "18 Dec 2026"
-    },
-    {
-     "label": "Ticker",
-     "value": "LFIN"
-    },
-    {
-     "label": "Company",
-     "value": "L B FINANCE PLC"
-    }
-   ],
-   "documents": [
-    {
-     "name": "3. LB Finance PLC- Debenture Issue 2026__Subscription Detail Anouncement - V1.pdf",
-     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/3.%20LB%20Finance%20PLC-%20Debenture%20Issue%202026__Subscription%20Detail%20Anouncement%20-%20V1_20445919687172826.pdf",
-     "size": 227970
-    }
-   ],
-   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/3.%20LB%20Finance%20PLC-%20Debenture%20Issue%202026__Subscription%20Detail%20Anouncement%20-%20V1_20445919687172826.pdf",
-   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/379_1601610854.jpeg",
-   "date": "18 Dec 2026",
-   "published_colombo": "18 Dec 2026, 01:17 PM Colombo time",
-   "published_iso": "2026-12-18T13:17:44+05:30",
-   "source_name": "Colombo Stock Exchange",
-   "source_url": "https://www.cse.lk/general-announcements?id=40521",
-   "paid": false
-  },
-  {
    "id": "cse-fin-54044",
    "ticker": "AAF",
    "company": "Asia Asset Finance PLC",
@@ -2447,7 +1655,7 @@
    "logo_url": "https://cdn.cse.lk/cmt/upload_logo/1108_1608702562.jpeg",
    "date": "21 Dec 2026",
    "published_colombo": "21 Dec 2026 03:15:36 PM Colombo time",
-   "published_iso": null,
+   "published_iso": "2026-12-21T15:15:36+05:30",
    "source_name": "Colombo Stock Exchange (PDF)",
    "source_url": "https://cdn.cse.lk/cmt/upload_report_file/1108_1797830156240.pdf",
    "paid": false
@@ -2491,7 +1699,7 @@
    "logo_url": "https://cdn.cse.lk/cmt/upload_logo/1108_1608702562.jpeg",
    "date": "21 Dec 2026",
    "published_colombo": "21 Dec 2026 03:13:10 PM Colombo time",
-   "published_iso": null,
+   "published_iso": "2026-12-21T15:13:10+05:30",
    "source_name": "Colombo Stock Exchange (PDF)",
    "source_url": "https://cdn.cse.lk/cmt/upload_report_file/1108_1797829947117.pdf",
    "paid": false
@@ -2535,7 +1743,7 @@
    "logo_url": "https://cdn.cse.lk/cmt/upload_logo/1108_1608702562.jpeg",
    "date": "21 Dec 2026",
    "published_colombo": "21 Dec 2026 03:09:39 PM Colombo time",
-   "published_iso": null,
+   "published_iso": "2026-12-21T15:09:39+05:30",
    "source_name": "Colombo Stock Exchange (PDF)",
    "source_url": "https://cdn.cse.lk/cmt/upload_report_file/1108_1797829858175.pdf",
    "paid": false
@@ -2579,185 +1787,9 @@
    "logo_url": "https://cdn.cse.lk/cmt/upload_logo/1108_1608702562.jpeg",
    "date": "21 Dec 2026",
    "published_colombo": "21 Dec 2026 02:55:05 PM Colombo time",
-   "published_iso": null,
+   "published_iso": "2026-12-21T14:55:05+05:30",
    "source_name": "Colombo Stock Exchange (PDF)",
    "source_url": "https://cdn.cse.lk/cmt/upload_report_file/1108_1797829806674.pdf",
-   "paid": false
-  },
-  {
-   "id": "cse-fin-54036",
-   "ticker": "CBCF",
-   "company": "Cbc Finance PLC",
-   "company_raw": "CBC FINANCE PLC",
-   "type": "Financial Reports",
-   "category_raw": "FINANCIAL ANNOUNCEMENT",
-   "headline": "Cbc Finance PLC files: Accountant's Report and 5 Year Summary",
-   "summary": "Cbc Finance PLC filed \"Accountant's Report and 5 Year Summary\" with the Colombo Stock Exchange on 18 Dec 2026 12:53:59 PM.",
-   "remarks": "Accountant's Report and 5 Year Summary",
-   "details": [
-    {
-     "label": "Document",
-     "value": "Accountant's Report and 5 Year Summary"
-    },
-    {
-     "label": "Uploaded Date",
-     "value": "18 Dec 2026 12:53:59 PM"
-    },
-    {
-     "label": "Authorized Date",
-     "value": "21 Dec 2026 08:57:50 AM"
-    },
-    {
-     "label": "Ticker",
-     "value": "CBCF"
-    }
-   ],
-   "documents": [
-    {
-     "name": "Accountant's Report and 5 Year Summary",
-     "url": "https://cdn.cse.lk/cmt/upload_report_file/3439_1797578639933.pdf",
-     "size": null
-    }
-   ],
-   "document_url": "https://cdn.cse.lk/cmt/upload_report_file/3439_1797578639933.pdf",
-   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/UGbddDeEclenRaXJ_10Dec2025111611GMT_1765365371179.png",
-   "date": "18 Dec 2026",
-   "published_colombo": "21 Dec 2026 08:57:50 AM Colombo time",
-   "published_iso": null,
-   "source_name": "Colombo Stock Exchange (PDF)",
-   "source_url": "https://cdn.cse.lk/cmt/upload_report_file/3439_1797578639933.pdf",
-   "paid": false
-  },
-  {
-   "id": "cse-fin-54035",
-   "ticker": "CBCF",
-   "company": "Cbc Finance PLC",
-   "company_raw": "CBC FINANCE PLC",
-   "type": "Financial Reports",
-   "category_raw": "FINANCIAL ANNOUNCEMENT",
-   "headline": "Cbc Finance PLC files: Trust Deed",
-   "summary": "Cbc Finance PLC filed \"Trust Deed\" with the Colombo Stock Exchange on 18 Dec 2026 12:53:11 PM.",
-   "remarks": "Trust Deed",
-   "details": [
-    {
-     "label": "Document",
-     "value": "Trust Deed"
-    },
-    {
-     "label": "Uploaded Date",
-     "value": "18 Dec 2026 12:53:11 PM"
-    },
-    {
-     "label": "Authorized Date",
-     "value": "21 Dec 2026 08:54:45 AM"
-    },
-    {
-     "label": "Ticker",
-     "value": "CBCF"
-    }
-   ],
-   "documents": [
-    {
-     "name": "Trust Deed",
-     "url": "https://cdn.cse.lk/cmt/upload_report_file/3439_1797578591511.pdf",
-     "size": null
-    }
-   ],
-   "document_url": "https://cdn.cse.lk/cmt/upload_report_file/3439_1797578591511.pdf",
-   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/UGbddDeEclenRaXJ_10Dec2025111611GMT_1765365371179.png",
-   "date": "18 Dec 2026",
-   "published_colombo": "21 Dec 2026 08:54:45 AM Colombo time",
-   "published_iso": null,
-   "source_name": "Colombo Stock Exchange (PDF)",
-   "source_url": "https://cdn.cse.lk/cmt/upload_report_file/3439_1797578591511.pdf",
-   "paid": false
-  },
-  {
-   "id": "cse-fin-54034",
-   "ticker": "CBCF",
-   "company": "Cbc Finance PLC",
-   "company_raw": "CBC FINANCE PLC",
-   "type": "Financial Reports",
-   "category_raw": "FINANCIAL ANNOUNCEMENT",
-   "headline": "Cbc Finance PLC files: Prospectus",
-   "summary": "Cbc Finance PLC filed \"Prospectus\" with the Colombo Stock Exchange on 18 Dec 2026 12:51:48 PM.",
-   "remarks": "Prospectus",
-   "details": [
-    {
-     "label": "Document",
-     "value": "Prospectus"
-    },
-    {
-     "label": "Uploaded Date",
-     "value": "18 Dec 2026 12:51:48 PM"
-    },
-    {
-     "label": "Authorized Date",
-     "value": "21 Dec 2026 08:53:07 AM"
-    },
-    {
-     "label": "Ticker",
-     "value": "CBCF"
-    }
-   ],
-   "documents": [
-    {
-     "name": "Prospectus",
-     "url": "https://cdn.cse.lk/cmt/upload_report_file/3439_1797578508166.pdf",
-     "size": null
-    }
-   ],
-   "document_url": "https://cdn.cse.lk/cmt/upload_report_file/3439_1797578508166.pdf",
-   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/UGbddDeEclenRaXJ_10Dec2025111611GMT_1765365371179.png",
-   "date": "18 Dec 2026",
-   "published_colombo": "21 Dec 2026 08:53:07 AM Colombo time",
-   "published_iso": null,
-   "source_name": "Colombo Stock Exchange (PDF)",
-   "source_url": "https://cdn.cse.lk/cmt/upload_report_file/3439_1797578508166.pdf",
-   "paid": false
-  },
-  {
-   "id": "cse-fin-54032",
-   "ticker": "CBCF",
-   "company": "Cbc Finance PLC",
-   "company_raw": "CBC FINANCE PLC",
-   "type": "Financial Reports",
-   "category_raw": "FINANCIAL ANNOUNCEMENT",
-   "headline": "Cbc Finance PLC files: Articles of Association",
-   "summary": "Cbc Finance PLC filed \"Articles of Association\" with the Colombo Stock Exchange on 18 Dec 2026 12:52:31 PM.",
-   "remarks": "Articles of Association",
-   "details": [
-    {
-     "label": "Document",
-     "value": "Articles of Association"
-    },
-    {
-     "label": "Uploaded Date",
-     "value": "18 Dec 2026 12:52:31 PM"
-    },
-    {
-     "label": "Authorized Date",
-     "value": "21 Dec 2026 08:51:34 AM"
-    },
-    {
-     "label": "Ticker",
-     "value": "CBCF"
-    }
-   ],
-   "documents": [
-    {
-     "name": "Articles of Association",
-     "url": "https://cdn.cse.lk/cmt/upload_report_file/3439_1797578551712.pdf",
-     "size": null
-    }
-   ],
-   "document_url": "https://cdn.cse.lk/cmt/upload_report_file/3439_1797578551712.pdf",
-   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/UGbddDeEclenRaXJ_10Dec2025111611GMT_1765365371179.png",
-   "date": "18 Dec 2026",
-   "published_colombo": "21 Dec 2026 08:51:34 AM Colombo time",
-   "published_iso": null,
-   "source_name": "Colombo Stock Exchange (PDF)",
-   "source_url": "https://cdn.cse.lk/cmt/upload_report_file/3439_1797578551712.pdf",
    "paid": false
   }
  ]

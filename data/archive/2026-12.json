@@ -1,9 +1,374 @@
 {
  "month": "2026-12",
  "label": "December 2026",
- "generated_colombo": "28 Dec 2026, 12:12 AM Colombo time",
- "count": 64,
+ "generated_colombo": "28 Dec 2026, 06:07 PM Colombo time",
+ "count": 71,
  "announcements": [
+  {
+   "id": "cse-40581",
+   "ticker": "LFIN",
+   "company": "L B Finance PLC",
+   "company_raw": "L B FINANCE PLC",
+   "type": "Rights and Debentures",
+   "category_raw": "DEBENTURE ISSUE",
+   "headline": "L B Finance PLC announces a debenture issue",
+   "summary": "L B Finance PLC filed an announcement with the Colombo Stock Exchange on 28 Dec 2026: Debenture Issue.",
+   "remarks": "L B FINANCE PLC (“COMPANY”) – LISTED, RATED, UNSECURED, SUBORDINATED, REDEEMABLE FIVE-YEAR DEBENTURES",
+   "details": [
+    {
+     "label": "Announcement",
+     "value": "L B FINANCE PLC (“COMPANY”) – LISTED, RATED, UNSECURED, SUBORDINATED, REDEEMABLE FIVE-YEAR DEBENTURES"
+    },
+    {
+     "label": "Title",
+     "value": "DEBENTURE ISSUE"
+    },
+    {
+     "label": "Date of announcement",
+     "value": "28 Dec 2026"
+    },
+    {
+     "label": "Ticker",
+     "value": "LFIN"
+    },
+    {
+     "label": "Company",
+     "value": "L B FINANCE PLC"
+    }
+   ],
+   "documents": [
+    {
+     "name": "Final Circular.pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Final%20Circular_21330593209006173.pdf",
+     "size": 391419
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Final%20Circular_21330593209006173.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/379_1601610854.jpeg",
+   "date": "28 Dec 2026",
+   "published_colombo": "28 Dec 2026, 05:01 PM Colombo time",
+   "published_iso": "2026-12-28T17:01:52+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40581",
+   "paid": false
+  },
+  {
+   "id": "cse-40577",
+   "ticker": "MBSL",
+   "company": "Merchant Bank of Sri Lanka & Finance PLC",
+   "company_raw": "MERCHANT BANK OF SRI LANKA & FINANCE PLC",
+   "type": "Rights and Debentures",
+   "category_raw": "DEBENTURE ISSUE",
+   "headline": "Merchant Bank of Sri Lanka & Finance PLC announces a debenture issue",
+   "summary": "Merchant Bank of Sri Lanka & Finance PLC filed an announcement with the Colombo Stock Exchange on 28 Dec 2026: Debenture Issue.",
+   "remarks": "Merchant Bank of Sri Lanka & Finance PLC – Debenture Issue 2026",
+   "details": [
+    {
+     "label": "Announcement",
+     "value": "Merchant Bank of Sri Lanka & Finance PLC – Debenture Issue 2026"
+    },
+    {
+     "label": "Title",
+     "value": "DEBENTURE ISSUE"
+    },
+    {
+     "label": "Date of announcement",
+     "value": "28 Dec 2026"
+    },
+    {
+     "label": "Ticker",
+     "value": "MBSL"
+    },
+    {
+     "label": "Company",
+     "value": "MERCHANT BANK OF SRI LANKA & FINANCE PLC"
+    }
+   ],
+   "documents": [
+    {
+     "name": "2026.12.28-CSE-Debenture Letter.pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/2026.12.28-CSE-Debenture%20Letter_21303950112301711.pdf",
+     "size": 116677
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/2026.12.28-CSE-Debenture%20Letter_21303950112301711.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/380_1601462338.jpeg",
+   "date": "28 Dec 2026",
+   "published_colombo": "28 Dec 2026, 10:38 AM Colombo time",
+   "published_iso": "2026-12-28T10:38:48+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40577",
+   "paid": false
+  },
+  {
+   "id": "cse-40570",
+   "ticker": "SING",
+   "company": "Standard Capital PLC",
+   "company_raw": "STANDARD CAPITAL PLC",
+   "type": "Corporate Disclosures",
+   "category_raw": "CORPORATE DISCLOSURE",
+   "headline": "Standard Capital PLC: Share sale and purchase agreement with isle synergy ventures (private) limited",
+   "summary": "Standard Capital PLC filed an announcement with the Colombo Stock Exchange on 24 Dec 2026: Corporate Disclosure. Share sale and purchase agreement with isle synergy ventures (private) limited.",
+   "remarks": "SHARE SALE AND PURCHASE AGREEMENT WITH ISLE SYNERGY VENTURES (PRIVATE) LIMITED",
+   "details": [
+    {
+     "label": "Announcement",
+     "value": "SHARE SALE AND PURCHASE AGREEMENT WITH ISLE SYNERGY VENTURES (PRIVATE) LIMITED"
+    },
+    {
+     "label": "Title",
+     "value": "CORPORATE DISCLOSURE"
+    },
+    {
+     "label": "Date of announcement",
+     "value": "24 Dec 2026"
+    },
+    {
+     "label": "Ticker",
+     "value": "SING"
+    },
+    {
+     "label": "Company",
+     "value": "STANDARD CAPITAL PLC"
+    }
+   ],
+   "documents": [
+    {
+     "name": "Disclosure_Isle Synergy Ventures_amended.pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Disclosure_Isle%20Synergy%20Ventures_amended_20986869228958949.pdf",
+     "size": 170634
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Disclosure_Isle%20Synergy%20Ventures_amended_20986869228958949.pdf",
+   "logo_url": null,
+   "date": "24 Dec 2026",
+   "published_colombo": "24 Dec 2026, 05:42 PM Colombo time",
+   "published_iso": "2026-12-24T17:42:19+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40570",
+   "paid": false
+  },
+  {
+   "id": "cse-40569",
+   "ticker": "CWM",
+   "company": "C. W. Mackie PLC",
+   "company_raw": "C. W. MACKIE PLC",
+   "type": "Director Dealings",
+   "category_raw": "DEALINGS BY DIRECTORS",
+   "headline": "C. W. Mackie PLC discloses share dealings by a director",
+   "summary": "C. W. Mackie PLC filed an announcement with the Colombo Stock Exchange on 24 Dec 2026: Dealings By Directors.",
+   "remarks": "C. W. Mackie PLC – Disclosure of Dealings by Director",
+   "details": [
+    {
+     "label": "Date of announcement",
+     "value": "24 Dec 2026"
+    },
+    {
+     "label": "Announcement",
+     "value": "C. W. Mackie PLC – Disclosure of Dealings by Director"
+    },
+    {
+     "label": "Ticker",
+     "value": "CWM"
+    },
+    {
+     "label": "Company",
+     "value": "C. W. MACKIE PLC"
+    },
+    {
+     "label": "Acc Type Rel Interest",
+     "value": "Yes"
+    },
+    {
+     "label": "Acc Type Own Acc",
+     "value": "No"
+    },
+    {
+     "label": "Director",
+     "value": "Dr. Thirugnanasambandar Senthilverl"
+    },
+    {
+     "label": "Related interest account",
+     "value": "Sampath Bank PLC/Senthilverl Holdings (Pvt) Ltd"
+    },
+    {
+     "label": "Date of notification",
+     "value": "24 Dec 2026"
+    },
+    {
+     "label": "Nature of directorship",
+     "value": "Non-Executive Director of C. W. Mackie PLC"
+    },
+    {
+     "label": "Director transactions",
+     "value": "Trans Type: Disposal; Transaction Date: 24 Dec 2026; Quantity: 1,011; Price: 33"
+    }
+   ],
+   "documents": [
+    {
+     "name": "Letter to CSE.pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Letter%20to%20CSE_20982988197399902.pdf",
+     "size": 33579
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Letter%20to%20CSE_20982988197399902.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/765_1601449476.jpeg",
+   "date": "24 Dec 2026",
+   "published_colombo": "24 Dec 2026, 05:32 PM Colombo time",
+   "published_iso": "2026-12-24T17:32:03+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40569",
+   "paid": false
+  },
+  {
+   "id": "cse-40566",
+   "ticker": "PABC",
+   "company": "Pan Asia Banking Corporation PLC",
+   "company_raw": "PAN ASIA BANKING CORPORATION PLC",
+   "type": "Rights and Debentures",
+   "category_raw": "DEBENTURE ISSUE(OVERSUBSCRIBED)",
+   "headline": "Pan Asia Banking Corporation PLC files an announcement",
+   "summary": "Pan Asia Banking Corporation PLC filed an announcement with the Colombo Stock Exchange on 24 Dec 2026: Debenture Issue(Oversubscribed).",
+   "remarks": "Pan Asia Banking Corporation PLC - Debenture Issue 2026",
+   "details": [
+    {
+     "label": "Announcement",
+     "value": "Pan Asia Banking Corporation PLC - Debenture Issue 2026"
+    },
+    {
+     "label": "Title",
+     "value": "DEBENTURE ISSUE(OVERSUBSCRIBED)"
+    },
+    {
+     "label": "Date of announcement",
+     "value": "24 Dec 2026"
+    },
+    {
+     "label": "Ticker",
+     "value": "PABC"
+    },
+    {
+     "label": "Company",
+     "value": "PAN ASIA BANKING CORPORATION PLC"
+    }
+   ],
+   "documents": [
+    {
+     "name": "Oversubscription Letter.pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Oversubscription%20Letter_20970734947674721.pdf",
+     "size": 603365
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Oversubscription%20Letter_20970734947674721.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/388_1601462524.jpeg",
+   "date": "24 Dec 2026",
+   "published_colombo": "24 Dec 2026, 01:48 PM Colombo time",
+   "published_iso": "2026-12-24T13:48:54+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40566",
+   "paid": false
+  },
+  {
+   "id": "cse-40565",
+   "ticker": "MBSL",
+   "company": "Merchant Bank of Sri Lanka & Finance PLC",
+   "company_raw": "MERCHANT BANK OF SRI LANKA & FINANCE PLC",
+   "type": "Rights and Debentures",
+   "category_raw": "DEBENTURE ISSUE",
+   "headline": "Merchant Bank of Sri Lanka & Finance PLC announces a debenture issue",
+   "summary": "Merchant Bank of Sri Lanka & Finance PLC filed an announcement with the Colombo Stock Exchange on 24 Dec 2026: Debenture Issue.",
+   "remarks": "Merchant Bank of Sri Lanka & Finance PLC – Debenture Issue 2026",
+   "details": [
+    {
+     "label": "Announcement",
+     "value": "Merchant Bank of Sri Lanka & Finance PLC – Debenture Issue 2026"
+    },
+    {
+     "label": "Title",
+     "value": "DEBENTURE ISSUE"
+    },
+    {
+     "label": "Date of announcement",
+     "value": "24 Dec 2026"
+    },
+    {
+     "label": "Ticker",
+     "value": "MBSL"
+    },
+    {
+     "label": "Company",
+     "value": "MERCHANT BANK OF SRI LANKA & FINANCE PLC"
+    }
+   ],
+   "documents": [
+    {
+     "name": "2026.12.24-CSE-Debenture Letter.pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/2026.12.24-CSE-Debenture%20Letter_20955952463795170.pdf",
+     "size": 274531
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/2026.12.24-CSE-Debenture%20Letter_20955952463795170.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/380_1601462338.jpeg",
+   "date": "24 Dec 2026",
+   "published_colombo": "24 Dec 2026, 11:21 AM Colombo time",
+   "published_iso": "2026-12-24T11:21:33+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40565",
+   "paid": false
+  },
+  {
+   "id": "cse-40563",
+   "ticker": "COCR",
+   "company": "Commercial Credit and Finance PLC",
+   "company_raw": "COMMERCIAL CREDIT AND FINANCE PLC",
+   "type": "Board Changes",
+   "category_raw": "APPOINTMENT OF DIRECTORS",
+   "headline": "Commercial Credit and Finance PLC appoints a director",
+   "summary": "Commercial Credit and Finance PLC filed an announcement with the Colombo Stock Exchange on 24 Dec 2026: Appointment Of Directors.",
+   "remarks": "APPOINTMENT OF MR. SUPUL CHAMIKARA WIJESINGHE AS AN  INDEPENDENT  NON - EXECUTIVE DIRECTOR ",
+   "details": [
+    {
+     "label": "Date of announcement",
+     "value": "24 Dec 2026"
+    },
+    {
+     "label": "Announcement",
+     "value": "APPOINTMENT OF MR. SUPUL CHAMIKARA WIJESINGHE AS AN INDEPENDENT NON - EXECUTIVE DIRECTOR"
+    },
+    {
+     "label": "Ticker",
+     "value": "COCR"
+    },
+    {
+     "label": "Company",
+     "value": "COMMERCIAL CREDIT AND FINANCE PLC"
+    },
+    {
+     "label": "Director appointed",
+     "value": "Dir Name: Supul Chamikara Wijesinghe; Nature of directorship: Independent Non Executive; Effective Date: 22 Dec 2026"
+    }
+   ],
+   "documents": [
+    {
+     "name": "CSE Letter .pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/CSE%20Letter%20_20953488325967990.pdf",
+     "size": 253051
+    },
+    {
+     "name": "NW Profile_Mr. S C Wijesinghe.docx.pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/NW%20Profile_Mr.%20S%20C%20Wijesinghe.docx_20953488675017654.pdf",
+     "size": 78154
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/CSE%20Letter%20_20953488325967990.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/1063_1448356254.jpeg",
+   "date": "24 Dec 2026",
+   "published_colombo": "24 Dec 2026, 11:18 AM Colombo time",
+   "published_iso": "2026-12-24T11:18:13+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40563",
+   "paid": false
+  },
   {
    "id": "cse-40564",
    "ticker": "SEYB",
@@ -1611,7 +1976,7 @@
    "logo_url": "https://cdn.cse.lk/cmt/upload_logo/UGbddDeEclenRaXJ_10Dec2025111611GMT_1765365371179.png",
    "date": "18 Dec 2026",
    "published_colombo": "21 Dec 2026 08:57:50 AM Colombo time",
-   "published_iso": "2026-12-21T08:57:50+05:30",
+   "published_iso": null,
    "source_name": "Colombo Stock Exchange (PDF)",
    "source_url": "https://cdn.cse.lk/cmt/upload_report_file/3439_1797578639933.pdf",
    "paid": false
@@ -1655,7 +2020,7 @@
    "logo_url": "https://cdn.cse.lk/cmt/upload_logo/UGbddDeEclenRaXJ_10Dec2025111611GMT_1765365371179.png",
    "date": "18 Dec 2026",
    "published_colombo": "21 Dec 2026 08:54:45 AM Colombo time",
-   "published_iso": "2026-12-21T08:54:45+05:30",
+   "published_iso": null,
    "source_name": "Colombo Stock Exchange (PDF)",
    "source_url": "https://cdn.cse.lk/cmt/upload_report_file/3439_1797578591511.pdf",
    "paid": false
@@ -1699,7 +2064,7 @@
    "logo_url": "https://cdn.cse.lk/cmt/upload_logo/UGbddDeEclenRaXJ_10Dec2025111611GMT_1765365371179.png",
    "date": "18 Dec 2026",
    "published_colombo": "21 Dec 2026 08:53:07 AM Colombo time",
-   "published_iso": "2026-12-21T08:53:07+05:30",
+   "published_iso": null,
    "source_name": "Colombo Stock Exchange (PDF)",
    "source_url": "https://cdn.cse.lk/cmt/upload_report_file/3439_1797578508166.pdf",
    "paid": false
@@ -1743,7 +2108,7 @@
    "logo_url": "https://cdn.cse.lk/cmt/upload_logo/UGbddDeEclenRaXJ_10Dec2025111611GMT_1765365371179.png",
    "date": "18 Dec 2026",
    "published_colombo": "21 Dec 2026 08:51:34 AM Colombo time",
-   "published_iso": "2026-12-21T08:51:34+05:30",
+   "published_iso": null,
    "source_name": "Colombo Stock Exchange (PDF)",
    "source_url": "https://cdn.cse.lk/cmt/upload_report_file/3439_1797578551712.pdf",
    "paid": false
