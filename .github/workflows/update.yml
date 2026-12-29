@@ -37,7 +37,7 @@ jobs:
         run: |
           git config user.name "RupeeWire Bot"
           git config user.email "news@rupeewire.com"
-          git add data/
+          git add data/ rss.xml
           if git diff --cached --quiet; then
             echo "No data changes."
           else
