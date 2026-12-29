@@ -424,6 +424,10 @@ def update_archive(current_items, generated):
             old_index = json.loads(index_path.read_text())
         except Exception:
             old_index = None
+    # Permanent archive guard: never write a smaller archive.
+    if old_index and total < int(old_index.get("total") or 0):
+        raise RuntimeError(
+            f"archive shrink guard: {total} < {old_index.get('total')}, not writing")
     comparable = {k: v for k, v in index.items() if k != "generated_colombo"}
     old_comparable = ({k: v for k, v in old_index.items()
                        if k != "generated_colombo"} if old_index else None)
@@ -670,6 +674,7 @@ def update_index_history(indices, generated, from_raw):
             points = json.loads(path.read_text()).get("points", [])
         except Exception:
             points = []
+    old_point_count = len(points)
     point = {
         "date": date,
         "aspi": aspi.get("value"),
@@ -717,6 +722,9 @@ def update_index_history(indices, generated, from_raw):
             print(f"index history backfill failed: {error}")
     by_date[date] = point
     points = [by_date[day] for day in sorted(by_date)]
+    if len(points) < old_point_count:
+        raise RuntimeError(
+            f"index archive shrink guard: {len(points)} < {old_point_count}, not writing")
     PRICES_DIR.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps({
         "generated_colombo": generated,
@@ -919,6 +927,17 @@ def write_price_months(months, generated):
                 old = json.loads(path.read_text())
             except Exception:
                 pass
+        # Permanent price archive guard: dates and points never shrink.
+        if old:
+            old_points = sum(1 for series in (old.get("symbols") or {}).values()
+                             for point in series if point)
+            new_points = sum(1 for series in payload["symbols"].values()
+                             for point in series if point)
+            if len(payload["dates"]) < len(old.get("dates") or []) or new_points < old_points:
+                raise RuntimeError(
+                    f"price archive shrink guard {month}: "
+                    f"{len(payload['dates'])} dates/{new_points} points < "
+                    f"{len(old.get('dates') or [])}/{old_points}, not writing")
         comparable = {k: payload[k] for k in ("month", "dates", "symbols")}
         old_comparable = ({k: old.get(k) for k in ("month", "dates", "symbols")}
                           if old else None)
