@@ -19,6 +19,7 @@
 <meta name="twitter:description" content="Colombo Stock Exchange filings explained in plain English, searchable by ticker.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="manifest" href="manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="RupeeWire" href="rss.xml">
 <meta name="theme-color" content="#ffffff">
 <link rel="stylesheet" href="assets/style.css">
 <script type="application/ld+json">
@@ -58,6 +59,9 @@
     <a href="#wire" data-view="wire" data-type="Board Changes">Board Changes</a>
     <a href="#wire" data-view="wire" data-type="Deals and Acquisitions">Deals</a>
     <a href="#companies" data-view="companies">Companies</a>
+    <a href="#daily" data-view="daily">Daily</a>
+    <a href="#disclosure" data-view="disclosure">Disclosure</a>
+    <a href="#scoreboard" data-view="scoreboard">Scoreboard</a>
     <a href="#archive" data-view="archive">Archive</a>
     <a href="#submit" data-view="submit">Submit a Release</a>
     <a href="#about" data-view="about">About</a>
@@ -118,6 +122,43 @@
       <div id="companyList" class="company-grid"></div>
     </section>
 
+    <!-- COMPANY -->
+    <section id="view-company" class="view" hidden>
+      <p class="reader-back"><a href="#companies">&larr; All companies</a></p>
+      <div id="companyBody"></div>
+    </section>
+
+    <!-- DAILY UPDATE -->
+    <section id="view-daily" class="view" hidden>
+      <div class="section-head"><p class="section-label">After the close</p><h2 id="dailyHeading">Daily update</h2></div>
+      <div id="dailyBody"></div>
+    </section>
+
+    <!-- DISCLOSURE SCOREBOARD -->
+    <section id="view-disclosure" class="view" hidden>
+      <div class="section-head"><p class="section-label">Filing timing</p><h2>Disclosure scoreboard</h2></div>
+      <p class="note" id="disclosureNote"></p>
+      <div id="disclosureBody"></div>
+    </section>
+
+    <!-- SCOREBOARD -->
+    <section id="view-scoreboard" class="view" hidden>
+      <div class="section-head"><p class="section-label">Index race</p><h2>ASPI vs S&amp;P SL20</h2></div>
+      <div id="scoreboardBody"></div>
+    </section>
+
+    <!-- METHODOLOGY -->
+    <section id="view-methodology" class="view" hidden>
+      <div class="section-head"><h2>Methodology</h2></div>
+      <div class="methodology">
+        <p>Announcements come from Colombo Stock Exchange filings. Times are Colombo time.</p>
+        <p>The wire updates every 30 minutes during market hours, weekdays 9:30am to 2:30pm Colombo time.</p>
+        <p>Every announcement is kept in the permanent archive, by year and month. Nothing is deleted.</p>
+        <p>Prices, volume and index values are statistics from CSE market data, shown with the filing. Paid releases are labelled Press Release. Editorial coverage is not sold.</p>
+        <p>Corrections to <a href="mailto:news@rupeewire.com">news@rupeewire.com</a>. Nothing here is investment advice.</p>
+      </div>
+    </section>
+
     <!-- SUBMIT -->
     <section id="view-submit" class="view" hidden>
       <div class="section-head"><h2>Submit a Release</h2></div>
@@ -169,6 +210,15 @@
 
   <aside class="rail" id="rail">
     <div class="rail-box">
+      <h3>Index Race</h3>
+      <div id="scoreboardMini"></div>
+      <p><a href="#scoreboard" data-view="scoreboard">Scoreboard</a></p>
+    </div>
+    <div class="rail-box">
+      <h3>This Week on the Wire</h3>
+      <ul id="trendList" class="rail-list"></ul>
+    </div>
+    <div class="rail-box">
       <h3>Most Active Companies</h3>
       <ol id="mostActive" class="rail-list"></ol>
     </div>
@@ -199,6 +249,7 @@
     <p class="footer-label">RupeeWire &middot; Colombo Edition</p>
     <p class="footer-name">RupeeWire</p>
     <p>Corrections to <a href="mailto:news@rupeewire.com">news@rupeewire.com</a>. Press releases to <a href="mailto:press@rupeewire.com">press@rupeewire.com</a>.</p>
+    <p><a href="#methodology">Methodology</a> &middot; <a href="rss.xml">RSS</a></p>
     <p>Nothing here is investment advice.</p>
     <p>&copy; 2026 RupeeWire. Colombo, Sri Lanka.</p>
   </div>
