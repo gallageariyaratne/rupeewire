@@ -25,6 +25,8 @@ Usage:
 """
 
 import json
+import html as html_lib
+from email.utils import format_datetime
 import re
 import sys
 import time
@@ -636,6 +638,8 @@ def build():
     else:
         print("index data: none fetched, market.json not written")
 
+    update_index_history(indices, generated)
+    write_rss(items, generated)
     update_analytics(items, generated, from_raw)
     with_docs = sum(1 for i in items if i.get("documents"))
     print(f"full document embedded: {with_docs} of {len(items)}; "
@@ -644,6 +648,80 @@ def build():
     print(f"announcements: {len(items)}  companies: {len(companies)}")
     if dates:
         print(f"date range in feed: {dates[-1]} to {dates[0]} (newest first)")
+
+
+def update_index_history(indices, generated):
+    """Archive one ASPI/SL20 point per trading day, never deleted.
+    Latest run of the day updates that day. Tolerant of missing indices."""
+    by_name = {i.get("name"): i for i in indices}
+    aspi, sl20 = by_name.get("ASPI"), by_name.get("S&P SL20")
+    if not aspi or not sl20:
+        print("index history: missing index, skipped")
+        return
+    stamp = aspi.get("timestamp_iso") or sl20.get("timestamp_iso") or ""
+    date = stamp[:10]
+    if not date:
+        print("index history: no timestamp date, skipped")
+        return
+    path = PRICES_DIR / "index-history.json"
+    points = []
+    if path.exists():
+        try:
+            points = json.loads(path.read_text()).get("points", [])
+        except Exception:
+            points = []
+    point = {
+        "date": date,
+        "aspi": aspi.get("value"),
+        "aspi_change_percent": aspi.get("change_percent"),
+        "sl20": sl20.get("value"),
+        "sl20_change_percent": sl20.get("change_percent"),
+    }
+    points = [pt for pt in points if pt.get("date") != date] + [point]
+    points.sort(key=lambda pt: pt["date"])
+    PRICES_DIR.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps({
+        "generated_colombo": generated,
+        "source": "Colombo Stock Exchange (cse.lk), unofficial public API, read-only",
+        "points": points,
+    }, indent=1, ensure_ascii=False))
+    print(f"index history: {len(points)} day(s), latest {date}")
+
+
+def write_rss(items, generated):
+    """rss.xml at site root from latest announcements, newest first."""
+    def esc_text(value):
+        return html_lib.escape(str(value or "").replace("\u2013", "-").replace("\u2014", "-"), quote=True)
+    entries = []
+    for item in items[:50]:
+        link = f"https://rupeewire.com/#announcement/{item['id']}"
+        pub = ""
+        iso = item.get("published_iso")
+        if iso:
+            try:
+                pub = format_datetime(datetime.fromisoformat(iso))
+            except Exception:
+                pub = ""
+        entries.append(
+            "  <item>\n"
+            f"    <title>{esc_text(item.get('headline'))}</title>\n"
+            f"    <link>{esc_text(link)}</link>\n"
+            f"    <guid isPermaLink=\"false\">{esc_text(item['id'])}</guid>\n"
+            + (f"    <pubDate>{pub}</pubDate>\n" if pub else "")
+            + f"    <description>{esc_text(item.get('summary'))}</description>\n"
+            "  </item>")
+    rss = (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<rss version="2.0">\n<channel>\n'
+        "  <title>RupeeWire</title>\n"
+        "  <link>https://rupeewire.com/</link>\n"
+        "  <description>Sri Lankan listed company announcements in plain English.</description>\n"
+        "  <language>en-lk</language>\n"
+        + "\n".join(entries)
+        + "\n</channel>\n</rss>\n")
+    (SITE_DIR / "rss.xml").write_text(rss)
+    print(f"rss: {min(len(items), 50)} items")
+
 
 # --- Ticker analytics: trade summary, beta, price history archive ---
 PRICES_DIR = DATA_DIR / "prices"
