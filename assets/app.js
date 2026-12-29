@@ -3,7 +3,8 @@ const state = { announcements: [], companies: [], type: "All", query: "",
   archiveIndex: null, archiveCache: new Map(), archiveYear: "all",
   archiveMonth: "all", archiveQuery: "", archiveItems: [],
   analytics: null, aspiPct: null, priceIndex: null,
-  priceMonths: new Map(), intraday: null };
+  priceMonths: new Map(), intraday: null, indexHistory: null,
+  allArchive: null, disclosureSort: { key: 'beforeOpen', dir: -1 } };
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) =>
   ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -29,9 +30,25 @@ function route() {
     window.scrollTo({ top: 0 });
     return;
   }
-  const view = ["wire", "companies", "archive", "submit", "about"].includes(name) ? name : "wire";
+  if (name.startsWith("company/")) {
+    showView("company");
+    renderCompany(decodeURIComponent(name.slice("company/".length)));
+    window.scrollTo({ top: 0 });
+    return;
+  }
+  if (name === "daily" || name.startsWith("daily/")) {
+    showView("daily");
+    renderDaily(name.startsWith("daily/") ? decodeURIComponent(name.slice(6)) : null);
+    window.scrollTo({ top: 0 });
+    return;
+  }
+  const view = ["wire", "companies", "archive", "submit", "about",
+    "disclosure", "scoreboard", "methodology"].includes(name) ? name : "wire";
   showView(view);
   if (view === "archive") loadArchive();
+  if (view === "disclosure") renderDisclosure();
+  if (view === "scoreboard") renderScoreboard();
+  window.scrollTo({ top: 0 });
 }
 window.addEventListener("hashchange", route);
 
@@ -113,11 +130,11 @@ function renderWire() {
     <article class="story${i === 0 ? " lead" : ""}${i > 0 && i < 8 && !panel ? " has-thumb" : ""}${panel ? " has-panel" : ""}">
       <div class="story-main">
       ${i > 0 ? figure : ""}
-      <div class="kicker">${esc(a.type)}${a.paid ? ' <span class="paid-label">Press Release</span>' : ""}</div>
+      <div class="kicker">${esc(a.type)}${ruleTagHTML(a)}${a.paid ? ' <span class="paid-label">Press Release</span>' : ""}</div>
       <h3><a href="#announcement/${encodeURIComponent(a.id)}">${esc(a.headline)}</a></h3>
       ${i === 0 ? figure : ""}
       <p class="byline">${esc(a.published_colombo || a.date || "")}
-        ${a.ticker ? `&middot; <a href="#wire" class="ticker-link" data-ticker="${esc(a.ticker)}">${esc(a.ticker)}</a>` : ""}
+        ${a.ticker ? `&middot; <a href="#company/${encodeURIComponent(baseTicker(a.ticker))}" class="ticker-link">${esc(a.ticker)}</a>` : ""}
         ${a.company ? `&middot; ${esc(a.company)}` : ""}</p>
       <p class="summary">${esc(a.summary)}</p>
       <p class="read-full"><a href="#announcement/${encodeURIComponent(a.id)}">Read the full announcement</a></p>
@@ -137,8 +154,6 @@ function renderWire() {
       <a href="#announcement/${encodeURIComponent(a.id)}">${esc(a.headline)}</a>
     </li>`;
   }).join("");
-  document.querySelectorAll(".ticker-link").forEach((b) =>
-    b.addEventListener("click", (e) => { e.preventDefault(); setTickerQuery(b.dataset.ticker); }));
 }
 
 /* Reader: the full announcement, on RupeeWire. Documents are the
@@ -178,11 +193,11 @@ async function renderReader(id) {
     ? [{ name: "Announcement document", url: a.document_url }] : []);
   const details = (a.details || []).filter((d) => d.label && d.value);
   body.innerHTML = `
-    <div class="kicker">${esc(a.type)}${a.paid ? ' <span class="paid-label">Press Release</span>' : ""}</div>
+    <div class="kicker">${esc(a.type)}${ruleTagHTML(a)}${a.paid ? ' <span class="paid-label">Press Release</span>' : ""}</div>
     <h2 class="reader-headline">${esc(a.headline)}</h2>
     <p class="byline">${a.logo_url ? `<img class="reader-logo" src="${esc(a.logo_url)}" alt="" loading="lazy" onerror="this.remove()">` : ""}
       ${esc(a.published_colombo || a.date || "")}
-      ${a.ticker ? `&middot; <a href="#wire" class="ticker-link" data-ticker="${esc(a.ticker)}">${esc(a.ticker)}</a>` : ""}
+      ${a.ticker ? `&middot; <a href="#company/${encodeURIComponent(baseTicker(a.ticker))}" class="ticker-link">${esc(a.ticker)}</a>` : ""}
       ${a.company ? `&middot; ${esc(a.company)}` : ""}</p>
     <p class="lede">${esc(a.summary)}</p>
     ${analyticsPanelHTML(a) ? `<div class="reader-panel">${analyticsPanelHTML(a)}</div>` : ""}
@@ -195,8 +210,6 @@ async function renderReader(id) {
     <ul class="doc-list">
       ${docs.map((d) => `<li><a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.name)}</a>${esc(fmtSize(d.size))}</li>`).join("")}
     </ul>` : ""}`;
-  body.querySelectorAll(".ticker-link").forEach((b) =>
-    b.addEventListener("click", (e) => { e.preventDefault(); setTickerQuery(b.dataset.ticker); }));
 }
 
 
@@ -264,10 +277,10 @@ function renderArchiveList() {
     `${list.length} announcement${list.length === 1 ? "" : "s"}`;
   $("#archiveList").innerHTML = list.map((a) => `
     <article class="archive-story">
-      <div class="kicker">${esc(a.type)}</div>
+      <div class="kicker">${esc(a.type)}${ruleTagHTML(a)}</div>
       <h3><a href="#announcement/${encodeURIComponent(a.id)}">${esc(a.headline)}</a></h3>
       <p class="byline">${esc(a.published_colombo || a.date || "")}
-        ${a.ticker ? `&middot; ${esc(a.ticker)}` : ""}
+        ${a.ticker ? `&middot; <a href="#company/${encodeURIComponent(baseTicker(a.ticker))}">${esc(a.ticker)}</a>` : ""}
         ${a.company ? `&middot; ${esc(a.company)}` : ""}</p>
       <p class="summary">${esc(a.summary)}</p>
     </article>`).join("");
@@ -336,7 +349,7 @@ function renderCompanies() {
       <span class="c">${counts[c.ticker] ? counts[c.ticker] + " on wire" : ""}</span>
     </button>`).join("");
   document.querySelectorAll(".company").forEach((b) =>
-    b.addEventListener("click", () => setTickerQuery(b.dataset.ticker)));
+    b.addEventListener("click", () => { location.hash = "#company/" + encodeURIComponent(b.dataset.ticker); }));
 }
 
 /* Market strip: live index values from data/market.json when present */
@@ -534,11 +547,15 @@ function chartBlockHTML(symbol, range, filingDate) {
   return rangeChangeLine(points, range, since) +
     chartSVG(points, range, filingDate);
 }
+function median(values) {
+  const sorted = [...values].sort((x, y) => x - y);
+  return sorted.length ? sorted[Math.floor(sorted.length / 2)] : null;
+}
 function volumeMultiple(symbol, row) {
   const daily = dailySeries(symbol).filter((p) => p.vol);
   const prior = daily.slice(0, -1).slice(-20);
   if (prior.length < 5 || !row.volume) return null;
-  const avg = prior.reduce((s, p) => s + p.vol, 0) / prior.length;
+  const avg = median(prior.map((p) => p.vol));
   return avg ? row.volume / avg : null;
 }
 function reactionLine(a, symbol, row) {
@@ -606,7 +623,7 @@ function analyticsPanelHTML(a) {
   if (row.market_cap) rows.push(["Market cap", fmtLkr(row.market_cap)]);
   if (row.beta !== undefined && row.beta !== null) rows.push(["Beta", Number(row.beta).toFixed(2)]);
   return `<aside class="analytics-panel" data-symbol="${esc(found.symbol)}" data-filing="${esc(filingDate)}">
-    <div class="analytics-tick">${esc(displayTicker)}${found.parent ? ' <span class="analytics-parent">parent</span>' : ""}</div>
+    <div class="analytics-tick"><a href="#company/${encodeURIComponent(baseTicker(found.symbol))}">${esc(displayTicker)}</a>${found.parent ? ' <span class="analytics-parent">parent</span>' : ""}</div>
     <div class="analytics-price">${fmtPrice(row.price)} <span class="${pctCls}">${fmtPct(row.pct)}</span></div>
     <div class="analytics-chart">${chartBlockHTML(found.symbol, "1M", filingDate)}</div>
     <div class="analytics-ranges">${RANGES.map((r) =>
@@ -647,11 +664,13 @@ document.addEventListener("click", async (e) => {
 });
 async function loadAnalytics() {
   try {
-    const [analytics, index, intraday] = await Promise.all([
+    const [analytics, index, intraday, indexHistory] = await Promise.all([
       fetch("data/analytics.json").then((r) => (r.ok ? r.json() : null)),
       fetch("data/prices/index.json").then((r) => (r.ok ? r.json() : null)),
       fetch("data/prices/intraday.json").then((r) => (r.ok ? r.json() : null)),
+      fetch("data/prices/index-history.json").then((r) => (r.ok ? r.json() : null)),
     ]);
+    state.indexHistory = indexHistory;
     state.analytics = analytics;
     state.priceIndex = index;
     state.intraday = intraday;
@@ -659,6 +678,324 @@ async function loadAnalytics() {
     await Promise.all(months.slice(-2).map(loadPriceMonth));
   } catch (e) { /* panels simply do not render */ }
 }
+
+
+/* Race features: scoreboard, company pages, daily update, disclosure
+   scoreboard, trend cards. Statistics only, from archive and market data. */
+function baseTicker(ticker) {
+  return String(ticker || "").split(".")[0].toUpperCase();
+}
+function ruleTag(a) {
+  const text = `${a.category_raw || ""} ${a.headline || ""} ${a.remarks || ""}`;
+  if (/correction|amended|revised|erratum/i.test(text)) return "Correction";
+  if (/trading halt|trading suspended|halt/i.test(text) || a.type === "Trading Halts") return "Trading halt";
+  const time = (a.published_iso || "").slice(11, 16);
+  if (time && time > "14:30") return "After close";
+  if (time && time < "09:30") return "Before open";
+  return "";
+}
+function ruleTagHTML(a) {
+  const tag = ruleTag(a);
+  return tag ? ` <span class="rule-tag">${esc(tag)}</span>` : "";
+}
+async function loadAllArchive() {
+  if (state.allArchive) return state.allArchive;
+  const index = await loadArchiveIndex();
+  const months = ((index && index.months) || []).map((m) => m.month);
+  const groups = await Promise.all(months.map(loadArchiveMonth));
+  const byId = new Map();
+  groups.flat().forEach((a) => byId.set(a.id, a));
+  state.announcements.forEach((a) => byId.set(a.id, a));
+  state.allArchive = [...byId.values()].sort((a, b) =>
+    String(b.published_iso || "").localeCompare(String(a.published_iso || "")));
+  return state.allArchive;
+}
+function filingMinutes(a) {
+  const time = (a.published_iso || "").slice(11, 16);
+  if (!/^\d{2}:\d{2}$/.test(time)) return null;
+  return Number(time.slice(0, 2)) * 60 + Number(time.slice(3, 5));
+}
+function disclosureStats(items) {
+  const timed = items.filter((a) => filingMinutes(a) !== null);
+  const n = timed.length;
+  const pct = (count) => (n ? (count / n) * 100 : 0);
+  const minutes = timed.map(filingMinutes).sort((x, y) => x - y);
+  const median = n ? minutes[Math.floor(n / 2)] : null;
+  return {
+    count: items.length,
+    beforeOpen: pct(timed.filter((a) => filingMinutes(a) < 570).length),
+    afterClose: pct(timed.filter((a) => filingMinutes(a) > 870).length),
+    fridayAfterClose: pct(timed.filter((a) => {
+      const d = new Date((a.published_iso || "").slice(0, 10) + "T00:00:00Z");
+      return d.getUTCDay() === 5 && filingMinutes(a) > 870;
+    }).length),
+    corrections: items.filter((a) => ruleTag(a) === "Correction").length,
+    medianTime: median === null ? "" :
+      `${String(Math.floor(median / 60)).padStart(2, "0")}:${String(median % 60).padStart(2, "0")}`,
+  };
+}
+function statsRowsHTML(rows) {
+  return `<div class="analytics-rows">${rows.filter((r) => r[1] !== "" && r[1] !== null && r[1] !== undefined)
+    .map(([k, v]) => `<div class="analytics-row"><span>${esc(k)}</span><strong>${esc(v)}</strong></div>`).join("")}</div>`;
+}
+
+/* Company page */
+async function renderCompany(tickerRaw) {
+  const ticker = baseTicker(tickerRaw);
+  const body = $("#companyBody");
+  body.innerHTML = `<p class="lede">Loading ${esc(ticker)}...</p>`;
+  const all = await loadAllArchive();
+  if ((location.hash || "") !== `#company/${encodeURIComponent(tickerRaw)}` &&
+      (location.hash || "") !== `#company/${ticker}`) return;
+  const filings = all.filter((a) => baseTicker(a.ticker) === ticker);
+  const companyRows = state.companies.filter((c) => c.ticker === ticker);
+  const found = symbolForAnnouncement({ ticker });
+  const row = found && state.analytics ? state.analytics.symbols[found.symbol] : null;
+  const name = (filings[0] && filings[0].company) ||
+    (companyRows[0] && companyRows[0].name) || (row && row.name) || ticker;
+  const logo = filings.find((a) => a.logo_url);
+  document.title = `${ticker} ${name} | RupeeWire`;
+  const stats = disclosureStats(filings);
+  const extraRows = row ? [
+    ["Open", fmtPrice(row.open)], ["High", fmtPrice(row.high)],
+    ["Low", fmtPrice(row.low)], ["Previous close", fmtPrice(row.previous_close)],
+    ["Trades", fmtInt(row.trades)],
+  ] : [];
+  body.innerHTML = `
+    <div class="kicker">${esc(ticker)}${companyRows.length > 1 ? ` &middot; ${companyRows.length} security codes` : ""}</div>
+    <h2 class="reader-headline">${logo ? `<img class="reader-logo" src="${esc(logo.logo_url)}" alt="" loading="lazy" onerror="this.remove()">` : ""}${esc(name)}</h2>
+    ${row ? `<div class="company-grid-2"><div class="reader-panel">${analyticsPanelHTML({ ticker, type: "", published_iso: "" })}</div>
+      <div><h3>Today</h3>${statsRowsHTML(extraRows)}
+      <h3>Disclosure timing</h3>${statsRowsHTML([
+        ["Filings in archive", String(stats.count)],
+        ["Before 9:30am", stats.count ? stats.beforeOpen.toFixed(0) + "%" : ""],
+        ["After 2:30pm", stats.count ? stats.afterClose.toFixed(0) + "%" : ""],
+        ["Median filing time", stats.medianTime],
+        ["Corrections", String(stats.corrections)],
+      ])}</div></div>` : `<p class="lede">No market data for ${esc(ticker)}.</p>`}
+    <h3>Filings</h3>
+    ${filings.length ? filings.map((a) => `
+      <article class="archive-story">
+        <div class="kicker">${esc(a.type)}${ruleTagHTML(a)}</div>
+        <h3><a href="#announcement/${encodeURIComponent(a.id)}">${esc(a.headline)}</a></h3>
+        <p class="byline">${esc(a.published_colombo || a.date || "")}</p>
+        <p class="summary">${esc(a.summary)}</p>
+      </article>`).join("") : `<p class="empty">No filings in the archive yet.</p>`}`;
+}
+
+/* Daily update */
+function dailyMovers(date, items) {
+  const tickers = [...new Set(items.map((a) => baseTicker(a.ticker)).filter(Boolean))];
+  const movers = [];
+  tickers.forEach((ticker) => {
+    const found = symbolForAnnouncement({ ticker });
+    if (!found) return;
+    const daily = dailySeries(found.symbol);
+    const idx = daily.findIndex((p) => p.date === date);
+    if (idx < 1 || !daily[idx - 1].close) return;
+    const pct = ((daily[idx].close - daily[idx - 1].close) / daily[idx - 1].close) * 100;
+    const prior = daily.slice(Math.max(0, idx - 20), idx).filter((p) => p.vol);
+    const avg = prior.length >= 5 ? median(prior.map((p) => p.vol)) : null;
+    movers.push({ ticker, pct, close: daily[idx].close,
+      volMult: avg && daily[idx].vol ? daily[idx].vol / avg : null });
+  });
+  return movers.sort((x, y) => Math.abs(y.pct) - Math.abs(x.pct));
+}
+async function renderDaily(dateParam) {
+  const body = $("#dailyBody");
+  body.innerHTML = `<p class="lede">Loading...</p>`;
+  const all = await loadAllArchive();
+  const dates = [...new Set(all.map((a) => (a.published_iso || "").slice(0, 10)).filter(Boolean))].sort().reverse();
+  const date = dateParam && dates.includes(dateParam) ? dateParam : dates[0];
+  if (!date) { body.innerHTML = `<p class="empty">No filings yet.</p>`; return; }
+  await ensureMonthsForRange("3M");
+  const items = all.filter((a) => (a.published_iso || "").slice(0, 10) === date);
+  const byType = {};
+  items.forEach((a) => { byType[a.type] = (byType[a.type] || 0) + 1; });
+  const typeLine = Object.entries(byType).sort((x, y) => y[1] - x[1])
+    .map(([t, c]) => `${c} ${t.toLowerCase()}`).join(", ");
+  const point = ((state.indexHistory && state.indexHistory.points) || [])
+    .find((p) => p.date === date);
+  const aspiLine = point && point.aspi_change_percent !== undefined && point.aspi_change_percent !== null
+    ? `, ASPI ${fmtPct(point.aspi_change_percent)}` : "";
+  const pretty = new Date(date + "T00:00:00Z").toLocaleDateString("en-GB",
+    { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+  $("#dailyHeading").textContent = `Daily update, ${pretty}`;
+  document.title = `Daily update ${date} | RupeeWire`;
+  const movers = dailyMovers(date, items).slice(0, 8);
+  const spikes = dailyMovers(date, items).filter((m) => m.volMult)
+    .sort((x, y) => y.volMult - x.volMult).slice(0, 8);
+  const nav = dates.slice(0, 10).map((d) =>
+    `<a href="#daily/${d}"${d === date ? ' class="active-day"' : ""}>${d}</a>`).join(" &middot; ");
+  body.innerHTML = `
+    <p class="lede">${items.length} filings${typeLine ? `: ${esc(typeLine)}` : ""}${esc(aspiLine)}.</p>
+    <p class="note">${nav}</p>
+    ${movers.length ? `<h3>Filing tickers, price move that day</h3>${statsRowsHTML(
+      movers.map((m) => [m.ticker, `${fmtPrice(m.close)}  ${fmtPct(m.pct)}`]))}` : ""}
+    ${spikes.length ? `<h3>Volume vs 20 day median</h3>${statsRowsHTML(
+      spikes.map((m) => [m.ticker, `${m.volMult.toFixed(1)}x`]))}` : ""}
+    <h3>Filings</h3>
+    ${items.map((a) => `
+      <article class="archive-story">
+        <div class="kicker">${esc(a.type)}${ruleTagHTML(a)}</div>
+        <h3><a href="#announcement/${encodeURIComponent(a.id)}">${esc(a.headline)}</a></h3>
+        <p class="byline">${esc(a.published_colombo || a.date || "")}
+          ${a.ticker ? `&middot; <a href="#company/${encodeURIComponent(baseTicker(a.ticker))}">${esc(a.ticker)}</a>` : ""}
+          ${a.company ? `&middot; ${esc(a.company)}` : ""}</p>
+      </article>`).join("")}`;
+}
+
+/* Disclosure scoreboard */
+function disclosureRows(all) {
+  const byTicker = new Map();
+  all.forEach((a) => {
+    const ticker = baseTicker(a.ticker);
+    if (!ticker) return;
+    if (!byTicker.has(ticker)) byTicker.set(ticker, { ticker, company: a.company || "", items: [] });
+    byTicker.get(ticker).items.push(a);
+  });
+  return [...byTicker.values()]
+    .map((g) => ({ ticker: g.ticker, company: g.company, ...disclosureStats(g.items) }))
+    .filter((r) => r.count >= 3);
+}
+async function renderDisclosure() {
+  const body = $("#disclosureBody");
+  body.innerHTML = `<p class="lede">Loading...</p>`;
+  const all = await loadAllArchive();
+  const first = all.length ? (all[all.length - 1].published_iso || "").slice(0, 10) : "";
+  $("#disclosureNote").textContent =
+    `Archive from ${first}. Minimum 3 filings shown. Market hours 9:30am to 2:30pm Colombo time.`;
+  const rows = disclosureRows(all);
+  const { key, dir } = state.disclosureSort;
+  rows.sort((x, y) => (typeof x[key] === "string"
+    ? x[key].localeCompare(y[key]) : x[key] - y[key]) * dir);
+  const cols = [["ticker", "Ticker"], ["count", "Filings"],
+    ["beforeOpen", "Before open %"], ["afterClose", "After close %"],
+    ["fridayAfterClose", "Friday after close %"], ["medianTime", "Median time"],
+    ["corrections", "Corrections"]];
+  body.innerHTML = `<table class="score-table"><thead><tr>${cols.map(([k, label]) =>
+    `<th><button type="button" class="sort-btn" data-key="${k}">${label}${key === k ? (dir < 0 ? " &#9660;" : " &#9650;") : ""}</button></th>`).join("")}
+    </tr></thead><tbody>
+    ${rows.map((r) => `<tr>
+      <td><a href="#company/${encodeURIComponent(r.ticker)}"><strong>${esc(r.ticker)}</strong></a>
+        <span class="co-name">${esc(r.company)}</span></td>
+      <td>${r.count}</td><td>${r.beforeOpen.toFixed(0)}%</td>
+      <td>${r.afterClose.toFixed(0)}%</td><td>${r.fridayAfterClose.toFixed(0)}%</td>
+      <td>${esc(r.medianTime)}</td><td>${r.corrections}</td></tr>`).join("")}
+    </tbody></table>`;
+  body.querySelectorAll(".sort-btn").forEach((b) =>
+    b.addEventListener("click", () => {
+      const k = b.dataset.key;
+      if (state.disclosureSort.key === k) state.disclosureSort.dir *= -1;
+      else state.disclosureSort = { key: k, dir: k === "ticker" || k === "medianTime" ? 1 : -1 };
+      renderDisclosure();
+    }));
+}
+
+/* Scoreboard: ASPI vs S&P SL20, normalized to % since first stored day */
+function scoreboardSeries() {
+  const points = ((state.indexHistory && state.indexHistory.points) || [])
+    .filter((p) => p.aspi && p.sl20)
+    .sort((x, y) => x.date.localeCompare(y.date));
+  if (!points.length) return { points, aspi: [], sl20: [] };
+  const base = points[0];
+  return {
+    points,
+    aspi: points.map((p) => ({ label: p.date, date: p.date, value: ((p.aspi / base.aspi) - 1) * 100 })),
+    sl20: points.map((p) => ({ label: p.date, date: p.date, value: ((p.sl20 / base.sl20) - 1) * 100 })),
+  };
+}
+function raceChartSVG(aspi, sl20) {
+  if (aspi.length < 2) return "";
+  const W = 640, H = 240, L = 44, R = 630, T = 14, B = 200;
+  const values = [...aspi, ...sl20].map((p) => p.value);
+  let lo = Math.min(0, ...values), hi = Math.max(0, ...values);
+  const pad = (hi - lo) * 0.12 || 1; lo -= pad; hi += pad;
+  const xy = (series) => series.map((p, i) => [
+    L + i * ((R - L) / (series.length - 1)),
+    B - ((p.value - lo) / (hi - lo)) * (B - T)]);
+  const zeroY = B - ((0 - lo) / (hi - lo)) * (B - T);
+  const mid = aspi[Math.floor((aspi.length - 1) / 2)];
+  return `<svg class="race-chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="ASPI versus S and P SL20 percent change">
+    <line x1="${L}" y1="${T}" x2="${L}" y2="${B}" stroke="#e5e5e5"/>
+    <line x1="${L}" y1="${B}" x2="${R}" y2="${B}" stroke="#e5e5e5"/>
+    <line x1="${L}" y1="${zeroY.toFixed(1)}" x2="${R}" y2="${zeroY.toFixed(1)}" stroke="#e5e5e5" stroke-dasharray="2 3"/>
+    <text x="${L - 5}" y="${T + 4}" text-anchor="end">${hi.toFixed(1)}%</text>
+    <text x="${L - 5}" y="${zeroY.toFixed(1)}" text-anchor="end">0%</text>
+    <text x="${L - 5}" y="${B + 4}" text-anchor="end">${lo.toFixed(1)}%</text>
+    <text x="${L}" y="${H - 10}">${esc(axisDate(aspi[0].label, "1Y"))}</text>
+    <text x="${(L + R) / 2}" y="${H - 10}" text-anchor="middle">${esc(axisDate(mid.label, "1Y"))}</text>
+    <text x="${R}" y="${H - 10}" text-anchor="end">${esc(axisDate(aspi[aspi.length - 1].label, "1Y"))}</text>
+    <path d="${smoothPath(xy(aspi))}" fill="none" stroke="#000000" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="${smoothPath(xy(sl20))}" fill="none" stroke="#9e1b1b" stroke-width="2.5" stroke-linecap="round"/>
+  </svg>`;
+}
+function scoreboardHTML() {
+  const { points, aspi, sl20 } = scoreboardSeries();
+  if (!points.length) return `<p class="empty">Index history starts with the next market update.</p>`;
+  const last = points[points.length - 1];
+  const aPct = aspi[aspi.length - 1].value, sPct = sl20[sl20.length - 1].value;
+  const leader = aPct === sPct ? "Level" : aPct > sPct ? "ASPI ahead" : "S&P SL20 ahead";
+  return `
+    ${statsRowsHTML([
+      ["ASPI", `${fmtPrice(last.aspi)}  ${fmtPct(aPct)}`],
+      ["S&P SL20", `${fmtPrice(last.sl20)}  ${fmtPct(sPct)}`],
+      ["Since", points[0].date],
+      ["Leader", leader],
+    ])}
+    ${raceChartSVG(aspi, sl20)}
+    <p class="note"><span class="legend-black">ASPI</span> <span class="legend-red">S&amp;P SL20</span>. Percent change since ${esc(points[0].date)}, first day in the RupeeWire index archive.</p>`;
+}
+function renderScoreboard() {
+  $("#scoreboardBody").innerHTML = scoreboardHTML();
+}
+function renderScoreboardMini() {
+  const el = $("#scoreboardMini");
+  if (!el) return;
+  const { points, aspi, sl20 } = scoreboardSeries();
+  if (!points.length) { el.innerHTML = ""; return; }
+  const last = points[points.length - 1];
+  el.innerHTML = statsRowsHTML([
+    ["ASPI", `${fmtPrice(last.aspi)}  ${fmtPct(aspi[aspi.length - 1].value)}`],
+    ["S&P SL20", `${fmtPrice(last.sl20)}  ${fmtPct(sl20[sl20.length - 1].value)}`],
+    ["Since", points[0].date],
+  ]);
+}
+
+/* Trend cards: last 7 days of filings, clustered by type */
+function trendCounts(all, now) {
+  const cutoff = new Date(now.getTime() - 7 * 24 * 3600 * 1000);
+  const recent = all.filter((a) => {
+    const d = new Date(a.published_iso || "");
+    return !isNaN(d) && d >= cutoff;
+  });
+  const byType = new Map();
+  recent.forEach((a) => {
+    if (!byType.has(a.type)) byType.set(a.type, { type: a.type, count: 0, companies: new Set() });
+    const g = byType.get(a.type);
+    g.count += 1;
+    if (a.ticker) g.companies.add(baseTicker(a.ticker));
+  });
+  return [...byType.values()]
+    .map((g) => ({ type: g.type, count: g.count, companies: g.companies.size }))
+    .sort((x, y) => y.count - x.count);
+}
+async function renderTrends() {
+  const el = $("#trendList");
+  if (!el) return;
+  const all = await loadAllArchive();
+  const latest = all.length ? new Date(all[0].published_iso) : new Date();
+  const trends = trendCounts(all, latest).slice(0, 5);
+  el.innerHTML = trends.map((t) => `
+    <li><button data-type="${esc(t.type)}"><strong>${esc(t.type)}</strong></button>
+      <span class="count">${t.count} filings, ${t.companies} companies</span></li>`).join("");
+  el.querySelectorAll("button").forEach((b) =>
+    b.addEventListener("click", () => {
+      state.type = b.dataset.type; renderFilters(); renderWire(); showView("wire");
+      location.hash = "#wire"; window.scrollTo({ top: 0 });
+    }));
+}
+
 
 /* Load */
 async function load() {
@@ -675,6 +1012,7 @@ async function load() {
     $("#stripCount").textContent = `${ann.count} in current feed`;
     $("#stripCompanies").textContent = `${comp.companies.length} security codes`;
     renderFilters(); renderWire(); renderRail(); renderCompanies();
+    renderScoreboardMini(); renderTrends();
   } catch (e) {
     $("#wireList").innerHTML =
       "<p class=\"empty\">Could not load the wire. Please try again shortly.</p>";
