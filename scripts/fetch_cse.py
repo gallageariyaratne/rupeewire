@@ -636,6 +636,7 @@ def build():
     else:
         print("index data: none fetched, market.json not written")
 
+    update_analytics(items, generated, from_raw)
     with_docs = sum(1 for i in items if i.get("documents"))
     print(f"full document embedded: {with_docs} of {len(items)}; "
           f"structured details only: {len(items) - with_docs}")
@@ -643,6 +644,354 @@ def build():
     print(f"announcements: {len(items)}  companies: {len(companies)}")
     if dates:
         print(f"date range in feed: {dates[-1]} to {dates[0]} (newest first)")
+
+# --- Ticker analytics: trade summary, beta, price history archive ---
+PRICES_DIR = DATA_DIR / "prices"
+BETA_DIR = RAW_DIR / "beta"
+
+
+def post_form(endpoint, params, timeout=30):
+    body = urllib.parse.urlencode(params).encode()
+    req = urllib.request.Request(
+        f"{BASE}/{endpoint}", data=body,
+        headers={"User-Agent": USER_AGENT,
+                 "Content-Type": "application/x-www-form-urlencoded",
+                 "Accept": "application/json"})
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
+        return json.loads(resp.read())
+
+
+def fetch_trade_summary(from_raw):
+    """All-securities trade summary, tolerant: None keeps previous data."""
+    raw_path = RAW_DIR / "tradeSummary.json"
+    if from_raw:
+        if raw_path.exists():
+            try:
+                return json.loads(raw_path.read_text())
+            except Exception:
+                return None
+        return None
+    for attempt in range(3):
+        try:
+            req = urllib.request.Request(
+                f"{BASE}/tradeSummary", method="POST",
+                headers={"User-Agent": USER_AGENT, "Accept": "application/json"})
+            with urllib.request.urlopen(req, timeout=60) as resp:
+                body = resp.read()
+            parsed = json.loads(body)
+            RAW_DIR.mkdir(parents=True, exist_ok=True)
+            raw_path.write_bytes(body)
+            return parsed
+        except Exception as error:
+            print(f"tradeSummary: attempt {attempt + 1} failed: {error}")
+            if attempt < 2:
+                time.sleep(5)
+    return None
+
+
+def symbol_for_ticker(ticker, symbols):
+    """Announcement ticker (base, e.g. SEYB) -> trade summary symbol.
+
+    Prefers voting .N0000, then non-voting .X0000, then any other class
+    (debenture .D0000, rights .R0000). Exact full symbol wins first.
+    """
+    if not ticker:
+        return None
+    if ticker in symbols:
+        return ticker
+    base = ticker.split(".")[0]
+    for suffix in (".N0000", ".X0000"):
+        if base + suffix in symbols:
+            return base + suffix
+    matches = sorted(s for s in symbols if s.split(".")[0] == base)
+    return matches[0] if matches else None
+
+
+def fetch_beta(symbol, from_raw):
+    cache = BETA_DIR / f"{symbol}.json"
+    if from_raw:
+        if cache.exists():
+            try:
+                return json.loads(cache.read_text())
+            except Exception:
+                return None
+        return None
+    try:
+        parsed = post_form("companyInfoSummery", {"symbol": symbol})
+        BETA_DIR.mkdir(parents=True, exist_ok=True)
+        cache.write_text(json.dumps(parsed))
+        time.sleep(0.4)
+        return parsed
+    except Exception as error:
+        print(f"beta {symbol}: failed: {error}")
+        return None
+
+
+def beta_value(payload):
+    info = (payload or {}).get("reqSymbolBetaInfo") or {}
+    for key in ("betaValueSPSL", "triASIBetaValue"):
+        value = info.get(key)
+        if isinstance(value, (int, float)):
+            return round(value, 2)
+    return None
+
+
+def load_price_months():
+    months = {}
+    if PRICES_DIR.exists():
+        for path in sorted(PRICES_DIR.glob("[0-9][0-9][0-9][0-9]-[0-9][0-9].json")):
+            try:
+                payload = json.loads(path.read_text())
+            except Exception:
+                continue
+            months[payload.get("month") or path.stem] = payload
+    return months
+
+
+def price_points(months, symbol):
+    """{date: [close, volume]} for one symbol across month files."""
+    points = {}
+    for payload in months.values():
+        dates = payload.get("dates", [])
+        series = (payload.get("symbols") or {}).get(symbol) or []
+        for date, point in zip(dates, series):
+            if point:
+                points[date] = point
+    return points
+
+
+def merge_price_point(months, symbol, date, close, volume, overwrite=True):
+    month = date[:7]
+    payload = months.setdefault(month, {"month": month, "dates": [], "symbols": {}})
+    if date not in payload["dates"]:
+        payload["dates"].append(date)
+        payload["dates"].sort()
+        idx = payload["dates"].index(date)
+        for series in payload["symbols"].values():
+            series.insert(idx, None)
+    idx = payload["dates"].index(date)
+    series = payload["symbols"].setdefault(
+        symbol, [None] * len(payload["dates"]))
+    while len(series) < len(payload["dates"]):
+        series.append(None)
+    if overwrite or not series[idx]:
+        series[idx] = [close, volume]
+
+
+def write_price_months(months, generated):
+    PRICES_DIR.mkdir(parents=True, exist_ok=True)
+    index = []
+    for month in sorted(months):
+        payload = months[month]
+        if not payload["dates"]:
+            continue
+        path = PRICES_DIR / f"{month}.json"
+        old = None
+        if path.exists():
+            try:
+                old = json.loads(path.read_text())
+            except Exception:
+                pass
+        comparable = {k: payload[k] for k in ("month", "dates", "symbols")}
+        old_comparable = ({k: old.get(k) for k in ("month", "dates", "symbols")}
+                          if old else None)
+        if comparable != old_comparable:
+            path.write_text(json.dumps(
+                {**comparable, "generated_colombo": generated},
+                separators=(",", ":"), ensure_ascii=False))
+        index.append({"month": month, "file": f"data/prices/{month}.json",
+                      "dates": len(payload["dates"]),
+                      "symbols": len(payload["symbols"])})
+    (PRICES_DIR / "index.json").write_text(json.dumps(
+        {"generated_colombo": generated, "months": index},
+        indent=1, ensure_ascii=False))
+    return index
+
+
+def downsample(points, cap):
+    if len(points) <= cap:
+        return points
+    step = (len(points) - 1) / (cap - 1)
+    picked = [points[round(i * step)] for i in range(cap)]
+    seen, out = set(), []
+    for point in picked:
+        if point[0] not in seen:
+            seen.add(point[0])
+            out.append(point)
+    return out
+
+
+def update_analytics(items, generated, from_raw):
+    """Write data/analytics.json, data/prices/*.json. Tolerant throughout:
+    any CSE failure keeps the previous files untouched."""
+    summary = fetch_trade_summary(from_raw)
+    rows = (summary or {}).get("reqTradeSummery") or []
+    if not rows:
+        print("analytics: no trade summary, keeping previous analytics")
+        return
+    symbols = {}
+    trading_date = None
+    for row in rows:
+        symbol = row.get("symbol")
+        if not symbol or not row.get("price"):
+            continue
+        symbols[symbol] = {
+            "symbol": symbol,
+            "ticker": symbol.split(".")[0],
+            "name": title_company(row.get("name") or ""),
+            "id": row.get("id"),
+            "price": row.get("price"),
+            "previous_close": row.get("previousClose"),
+            "change": row.get("change"),
+            "pct": row.get("percentageChange"),
+            "open": row.get("open") or None,
+            "high": row.get("high") or None,
+            "low": row.get("low") or None,
+            "volume": row.get("sharevolume"),
+            "trades": row.get("tradevolume"),
+            "turnover": row.get("turnover"),
+            "market_cap": row.get("marketCap") or None,
+        }
+        if row.get("lastTradedTime"):
+            day = datetime.fromtimestamp(
+                row["lastTradedTime"] / 1000, tz=COLOMBO).strftime("%Y-%m-%d")
+            trading_date = max(trading_date or day, day)
+    if not trading_date:
+        trading_date = datetime.now(COLOMBO).strftime("%Y-%m-%d")
+
+    # Beta: only tickers on the current wire, cached, refreshed weekly.
+    needed = {}
+    for item in items:
+        symbol = symbol_for_ticker(item.get("ticker"), symbols)
+        if symbol:
+            needed[symbol] = True
+    previous = {}
+    analytics_path = DATA_DIR / "analytics.json"
+    if analytics_path.exists():
+        try:
+            previous = json.loads(analytics_path.read_text()).get("symbols", {})
+        except Exception:
+            previous = {}
+    today = datetime.now(COLOMBO).date()
+    for symbol in sorted(needed):
+        old = previous.get(symbol) or {}
+        beta, beta_asof = old.get("beta"), old.get("beta_asof")
+        stale = True
+        if beta is not None and beta_asof:
+            try:
+                stale = (today - datetime.strptime(
+                    beta_asof, "%Y-%m-%d").date()).days >= 7
+            except ValueError:
+                stale = True
+        if stale:
+            value = beta_value(fetch_beta(symbol, from_raw))
+            if value is not None:
+                beta, beta_asof = value, today.isoformat()
+        if beta is not None:
+            symbols[symbol]["beta"] = beta
+            symbols[symbol]["beta_asof"] = beta_asof
+
+    analytics_path.write_text(json.dumps({
+        "generated_colombo": generated,
+        "trading_date": trading_date,
+        "source": "Colombo Stock Exchange (cse.lk), unofficial public API, read-only",
+        "count": len(symbols),
+        "symbols": symbols,
+    }, separators=(",", ":"), ensure_ascii=False))
+
+    # Daily price archive: today for every symbol, never deleted.
+    months = load_price_months()
+    for symbol, row in symbols.items():
+        merge_price_point(months, symbol, trading_date,
+                          row["price"], row.get("volume"))
+
+    # Historical backfill for wire tickers via companyChartDataByStock
+    # period 5 (about 1 year of daily closes, verified 29 Dec 2026).
+    # Fills missing dates only; runs once per symbol until history is deep.
+    backfilled = 0
+    if not from_raw:
+        for symbol in sorted(needed):
+            if backfilled >= 40:
+                break
+            if len(price_points(months, symbol)) >= 200:
+                continue
+            stock_id = symbols[symbol].get("id")
+            if not stock_id:
+                continue
+            try:
+                payload = post_form("companyChartDataByStock",
+                                    {"stockId": stock_id, "period": 5})
+                time.sleep(0.4)
+            except Exception as error:
+                print(f"history {symbol}: failed: {error}")
+                continue
+            added = 0
+            for point in payload.get("chartData") or []:
+                if not point.get("t") or not point.get("p"):
+                    continue
+                date = datetime.fromtimestamp(
+                    point["t"] / 1000, tz=COLOMBO).strftime("%Y-%m-%d")
+                if date >= trading_date:
+                    continue
+                merge_price_point(months, symbol, date, point["p"],
+                                  point.get("q"), overwrite=False)
+                added += 1
+            if added:
+                backfilled += 1
+                print(f"history {symbol}: backfilled {added} daily points")
+    index = write_price_months(months, generated)
+
+    # Intraday snapshots for the 1D chart, current trading day only.
+    intraday_path = PRICES_DIR / "intraday.json"
+    intraday = {"date": trading_date, "symbols": {}}
+    if intraday_path.exists():
+        try:
+            old = json.loads(intraday_path.read_text())
+            if old.get("date") == trading_date:
+                intraday = old
+        except Exception:
+            pass
+    now_time = datetime.now(COLOMBO).strftime("%H:%M")
+    for symbol, row in symbols.items():
+        points = intraday["symbols"].setdefault(symbol, [])
+        if points and points[-1][0] == now_time:
+            points[-1][1] = row["price"]
+        elif not points or points[-1][1] != row["price"] or len(points) < 2:
+            points.append([now_time, row["price"]])
+        intraday["symbols"][symbol] = downsample(points, 60)
+    # Seed wire tickers from CSE intraday trades (period 1) when thin.
+    if not from_raw:
+        for symbol in sorted(needed):
+            if len(intraday["symbols"].get(symbol, [])) >= 5:
+                continue
+            stock_id = symbols[symbol].get("id")
+            if not stock_id:
+                continue
+            try:
+                payload = post_form("companyChartDataByStock",
+                                    {"stockId": stock_id, "period": 1})
+                time.sleep(0.4)
+            except Exception as error:
+                print(f"intraday {symbol}: failed: {error}")
+                continue
+            seeded = []
+            for point in payload.get("chartData") or []:
+                if not point.get("t") or not point.get("p"):
+                    continue
+                when = datetime.fromtimestamp(point["t"] / 1000, tz=COLOMBO)
+                if when.strftime("%Y-%m-%d") == trading_date:
+                    seeded.append([when.strftime("%H:%M"), point["p"]])
+            if seeded:
+                merged = {t: p for t, p in seeded}
+                for t, p in intraday["symbols"].get(symbol, []):
+                    merged[t] = p
+                intraday["symbols"][symbol] = downsample(
+                    sorted(merged.items()), 60)
+    intraday["generated_colombo"] = generated
+    intraday_path.write_text(json.dumps(
+        intraday, separators=(",", ":"), ensure_ascii=False))
+    print(f"analytics: {len(symbols)} symbols, trading date {trading_date}, "
+          f"price months {len(index)}, backfilled {backfilled}")
 
 
 if __name__ == "__main__":
