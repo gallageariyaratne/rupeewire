@@ -4,7 +4,7 @@ const state = { announcements: [], companies: [], type: "All", query: "",
   archiveMonth: "all", archiveQuery: "", archiveItems: [],
   analytics: null, aspiPct: null, priceIndex: null,
   priceMonths: new Map(), intraday: null, indexHistory: null,
-  allArchive: null, disclosureSort: { key: 'beforeOpen', dir: -1 } };
+  allArchive: null, advancedChart: null, disclosureSort: { key: 'beforeOpen', dir: -1 } };
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) =>
   ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -427,7 +427,7 @@ function dailySeries(symbol) {
   [...state.priceMonths.values()].forEach((payload) => {
     const series = (payload.symbols || {})[symbol] || [];
     (payload.dates || []).forEach((date, i) => {
-      if (series[i]) points.push({ date, close: series[i][0], vol: series[i][1] });
+      if (series[i]) points.push({ date, close: series[i][0], vol: series[i][1], high: series[i][2], low: series[i][3], open: series[i][4] });
     });
   });
   return points.sort((x, y) => x.date.localeCompare(y.date));
@@ -630,6 +630,7 @@ function analyticsPanelHTML(a) {
       `<button type="button" class="range-btn${r === "1M" ? " on" : ""}" data-range="${r}">${r}</button>`).join("")}</div>
     <div class="analytics-rows">${rows.map(([k, v]) =>
       `<div class="analytics-row"><span>${esc(k)}</span><strong>${esc(v)}</strong></div>`).join("")}</div>
+    <div class="analytics-advanced"><a href="#company/${encodeURIComponent(baseTicker(found.symbol))}">Advanced chart &rarr;</a></div>
     ${reactionLine(a, found.symbol, row)}
     ${fingerprintLine(a, found.symbol)}
   </aside>`;
@@ -773,6 +774,21 @@ async function renderCompany(tickerRaw) {
         ["Median filing time", stats.medianTime],
         ["Corrections", String(stats.corrections)],
       ])}</div></div>` : `<p class="lede">No market data for ${esc(ticker)}.</p>`}
+    ${row ? `<section class="advanced-chart-section" id="advancedChart">
+      <h3>Advanced chart</h3>
+      <div class="advanced-controls">
+        <span class="advanced-group"><button type="button" class="adv-btn on" data-adv-type="area">Area</button><button type="button" class="adv-btn" data-adv-type="bars">Bars</button></span>
+        <span class="advanced-group">${RANGES.filter((r) => r !== "1D").map((r) =>
+          `<button type="button" class="adv-btn adv-range${r === "1Y" ? " on" : ""}" data-adv-range="${r}">${r}</button>`).join("")}</span>
+        <label><input type="checkbox" id="advMA" checked> MA</label>
+        <label><input type="checkbox" id="advVolume" checked> Volume</label>
+        <label><input type="checkbox" id="advRSI"> RSI</label>
+      </div>
+      <div class="advanced-readout" id="advReadout">Loading chart...</div>
+      <div class="advanced-chart" id="advChart" aria-label="Advanced price chart for ${esc(ticker)}"></div>
+      <p class="note" id="advNote"></p>
+      <p class="note">Charts by <a href="https://www.tradingview.com/" target="_blank" rel="noopener">TradingView</a>. Statistics only, not investment advice.</p>
+    </section>` : ""}
     <h3>Filings</h3>
     ${filings.length ? filings.map((a) => `
       <article class="archive-story">
@@ -781,6 +797,175 @@ async function renderCompany(tickerRaw) {
         <p class="byline">${esc(a.published_colombo || a.date || "")}</p>
         <p class="summary">${esc(a.summary)}</p>
       </article>`).join("") : `<p class="empty">No filings in the archive yet.</p>`}`;
+  if (row) initAdvancedChart(found.symbol, filings);
+}
+
+/* Advanced chart: TradingView Lightweight Charts, loaded only on
+   company pages. Daily CSE high/low/close/volume, true open only
+   where our archive recorded it. Statistics only. */
+let lightweightChartsPromise = null;
+function loadLightweightCharts() {
+  if (window.LightweightCharts) return Promise.resolve(window.LightweightCharts);
+  if (!lightweightChartsPromise) {
+    lightweightChartsPromise = new Promise((resolve, reject) => {
+      const script = document.createElement("script");
+      script.src = "assets/vendor/lightweight-charts.standalone.production.js";
+      script.onload = () => resolve(window.LightweightCharts);
+      script.onerror = reject;
+      document.head.appendChild(script);
+    });
+  }
+  return lightweightChartsPromise;
+}
+function movingAverage(points, period) {
+  const out = []; let sum = 0;
+  points.forEach((pt, i) => {
+    sum += pt.close;
+    if (i >= period) sum -= points[i - period].close;
+    if (i >= period - 1) out.push({ time: pt.date, value: sum / period });
+  });
+  return out;
+}
+function rsiSeries(points, period) {
+  const out = []; let gain = 0, loss = 0;
+  for (let i = 1; i < points.length; i++) {
+    const diff = points[i].close - points[i - 1].close;
+    const g = Math.max(diff, 0), l = Math.max(-diff, 0);
+    if (i <= period) { gain += g / period; loss += l / period; }
+    else { gain = (gain * (period - 1) + g) / period; loss = (loss * (period - 1) + l) / period; }
+    if (i >= period) out.push({ time: points[i].date, value: loss === 0 ? 100 : 100 - 100 / (1 + gain / loss) });
+  }
+  return out;
+}
+async function initAdvancedChart(symbol, filings) {
+  const container = document.getElementById("advChart");
+  const readout = document.getElementById("advReadout");
+  const note = document.getElementById("advNote");
+  if (!container) return;
+  await ensureMonthsForRange("ALL");
+  let LC;
+  try { LC = await loadLightweightCharts(); }
+  catch (e) { readout.textContent = "Advanced chart could not load."; return; }
+  if (!document.body.contains(container)) return;
+  const all = dailySeries(symbol).filter((pt) => pt.close);
+  if (all.length < 2) { readout.textContent = "Not enough price history yet."; return; }
+  if (state.advancedChart) { try { state.advancedChart.remove(); } catch (e) {} }
+  const chart = LC.createChart(container, {
+    height: 460, autoSize: true,
+    layout: { background: { color: "#ffffff" }, textColor: "#333333",
+      fontFamily: "Arial, sans-serif", fontSize: 12, attributionLogo: true },
+    grid: { vertLines: { color: "#eeeeee" }, horzLines: { color: "#eeeeee" } },
+    rightPriceScale: { borderColor: "#dddddd" },
+    timeScale: { borderColor: "#dddddd", timeVisible: false },
+    crosshair: { mode: LC.CrosshairMode.Normal },
+  });
+  state.advancedChart = chart;
+  let type = "area", range = "1Y";
+  const byDate = new Map(all.map((pt) => [pt.date, pt]));
+  function filtered() {
+    if (range === "ALL") return all;
+    const latest = all[all.length - 1].date;
+    const cutoff = new Date(latest + "T00:00:00Z");
+    cutoff.setUTCDate(cutoff.getUTCDate() - RANGE_DAYS[range]);
+    const cutoffStr = cutoff.toISOString().slice(0, 10);
+    return all.filter((pt) => pt.date >= cutoffStr);
+  }
+  let liveSeries = [];
+  function draw() {
+    liveSeries.forEach((series) => { try { chart.removeSeries(series); } catch (e) {} });
+    liveSeries = [];
+    while (chart.panes && chart.panes().length > 1) {
+      try { chart.removePane(chart.panes().length - 1); } catch (e) { break; }
+    }
+    chart.timeScale().resetTimeScale();
+    const points = filtered();
+    let main;
+    if (type === "bars") {
+      main = chart.addSeries(LC.BarSeries, {
+        upColor: "#0a7d33", downColor: "#c0392b", thinBars: false });
+      main.setData(points.map((pt) => ({
+        time: pt.date, open: pt.open ?? pt.close,
+        high: pt.high ?? pt.close, low: pt.low ?? pt.close, close: pt.close })));
+    } else {
+      main = chart.addSeries(LC.AreaSeries, {
+        lineColor: "#111111", topColor: "rgba(17,17,17,0.12)",
+        bottomColor: "rgba(17,17,17,0.01)", lineWidth: 2 });
+      main.setData(points.map((pt) => ({ time: pt.date, value: pt.close })));
+    }
+    const markers = filings
+      .map((a) => ({ date: (a.published_iso || "").slice(0, 10), type: a.type }))
+      .filter((m) => byDate.has(m.date) && points.some((pt) => pt.date === m.date))
+      .map((m) => ({ time: m.date, position: "aboveBar", color: "#9e1b1b",
+        shape: "circle", text: "Filing" }));
+    if (markers.length && LC.createSeriesMarkers) {
+      const seen = new Set();
+      LC.createSeriesMarkers(main, markers.filter((m) =>
+        seen.has(m.time) ? false : seen.add(m.time)));
+    }
+    if (document.getElementById("advMA").checked) {
+      [[20, "#2456a6"], [50, "#b7791f"], [200, "#7a3b8f"]].forEach(([period, color]) => {
+        const data = movingAverage(all, period)
+          .filter((pt) => points.length && pt.time >= points[0].date);
+        if (data.length > 1) {
+          const line = chart.addSeries(LC.LineSeries, {
+            color, lineWidth: 1, priceLineVisible: false, lastValueVisible: false });
+          line.setData(data);
+        }
+      });
+    }
+    let pane = 1;
+    if (document.getElementById("advVolume").checked) {
+      const volume = chart.addSeries(LC.HistogramSeries, {
+        priceFormat: { type: "volume" }, priceLineVisible: false }, pane++);
+      volume.setData(points.filter((pt) => pt.vol).map((pt, i, arr) => ({
+        time: pt.date, value: pt.vol,
+        color: i && pt.close < arr[i - 1].close ? "rgba(192,57,43,0.45)" : "rgba(10,125,51,0.45)" })));
+    }
+    if (document.getElementById("advRSI").checked) {
+      const rsi = chart.addSeries(LC.LineSeries, {
+        color: "#2456a6", lineWidth: 1, priceLineVisible: false }, pane++);
+      rsi.setData(rsiSeries(all, 14)
+        .filter((pt) => points.length && pt.time >= points[0].date));
+    }
+    liveSeries = chart.panes ? chart.panes().flatMap((pane) => pane.getSeries()) : [main];
+    const last = points[points.length - 1];
+    readout.textContent = `${last.date}  Close ${fmtPrice(last.close)}` +
+      (last.high ? `  High ${fmtPrice(last.high)}  Low ${fmtPrice(last.low)}` : "") +
+      (last.open ? `  Open ${fmtPrice(last.open)}` : "") +
+      (last.vol ? `  Volume ${fmtInt(last.vol)}` : "");
+    note.textContent = `Daily CSE data since ${all[0].date}. ` +
+      (type === "bars"
+        ? "Bars show high, low and close. CSE does not publish open in its history series, open appears only where RupeeWire recorded it live."
+        : "Moving averages 20, 50 and 200 days where history allows. Red markers are filings.");
+    chart.timeScale().fitContent();
+    chart.subscribeCrosshairMove((param) => {
+      if (!param || !param.time) return;
+      const pt = byDate.get(String(param.time));
+      if (!pt) return;
+      readout.textContent = `${pt.date}  Close ${fmtPrice(pt.close)}` +
+        (pt.high ? `  High ${fmtPrice(pt.high)}  Low ${fmtPrice(pt.low)}` : "") +
+        (pt.open ? `  Open ${fmtPrice(pt.open)}` : "") +
+        (pt.vol ? `  Volume ${fmtInt(pt.vol)}` : "");
+    });
+  }
+  const redraw = draw;
+  document.querySelectorAll("[data-adv-type]").forEach((btn) =>
+    btn.addEventListener("click", () => {
+      type = btn.dataset.advType;
+      document.querySelectorAll("[data-adv-type]").forEach((b) =>
+        b.classList.toggle("on", b === btn));
+      redraw();
+    }));
+  document.querySelectorAll("[data-adv-range]").forEach((btn) =>
+    btn.addEventListener("click", () => {
+      range = btn.dataset.advRange;
+      document.querySelectorAll("[data-adv-range]").forEach((b) =>
+        b.classList.toggle("on", b === btn));
+      redraw();
+    }));
+  ["advMA", "advVolume", "advRSI"].forEach((id) =>
+    document.getElementById(id).addEventListener("change", redraw));
+  redraw();
 }
 
 /* Daily update */

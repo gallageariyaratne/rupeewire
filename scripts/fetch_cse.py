@@ -638,7 +638,7 @@ def build():
     else:
         print("index data: none fetched, market.json not written")
 
-    update_index_history(indices, generated)
+    update_index_history(indices, generated, from_raw)
     write_rss(items, generated)
     update_analytics(items, generated, from_raw)
     with_docs = sum(1 for i in items if i.get("documents"))
@@ -650,7 +650,7 @@ def build():
         print(f"date range in feed: {dates[-1]} to {dates[0]} (newest first)")
 
 
-def update_index_history(indices, generated):
+def update_index_history(indices, generated, from_raw):
     """Archive one ASPI/SL20 point per trading day, never deleted.
     Latest run of the day updates that day. Tolerant of missing indices."""
     by_name = {i.get("name"): i for i in indices}
@@ -677,11 +677,50 @@ def update_index_history(indices, generated):
         "sl20": sl20.get("value"),
         "sl20_change_percent": sl20.get("change_percent"),
     }
-    points = [pt for pt in points if pt.get("date") != date] + [point]
-    points.sort(key=lambda pt: pt["date"])
+    by_date = {pt.get("date"): pt for pt in points if pt.get("date")}
+    backfilled = None
+    if path.exists():
+        try:
+            backfilled = json.loads(path.read_text()).get("backfilled_colombo")
+        except Exception:
+            backfilled = None
+    # Backfill one year of ASPI (chartId 1) and S&P SL20 (chartId 40)
+    # from CSE chartData, verified 29 Dec 2026. Refresh weekly.
+    stale = True
+    if backfilled:
+        try:
+            stale = (datetime.now(COLOMBO).date() - datetime.strptime(
+                backfilled[:10], "%Y-%m-%d").date()).days >= 7
+        except ValueError:
+            stale = True
+    if not from_raw and (len(by_date) < 200 or stale):
+        try:
+            series = {}
+            for chart_id, key in ((1, "aspi"), (40, "sl20")):
+                payload = post_form("chartData", {"chartId": chart_id, "period": 5})
+                time.sleep(0.4)
+                for item in payload or []:
+                    if not item.get("d") or item.get("v") is None:
+                        continue
+                    day = datetime.fromtimestamp(item["d"] / 1000, tz=COLOMBO).strftime("%Y-%m-%d")
+                    series.setdefault(day, {})[key] = item["v"]
+                    series[day][key + "_change_percent"] = item.get("pc")
+            for day, values in series.items():
+                if day >= date:
+                    continue
+                merged = {**values, **{k: v for k, v in by_date.get(day, {}).items() if v is not None}}
+                merged["date"] = day
+                by_date[day] = merged
+            backfilled = generated
+            print(f"index history: backfilled {len(series)} day(s) from CSE chartData")
+        except Exception as error:
+            print(f"index history backfill failed: {error}")
+    by_date[date] = point
+    points = [by_date[day] for day in sorted(by_date)]
     PRICES_DIR.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps({
         "generated_colombo": generated,
+        "backfilled_colombo": backfilled,
         "source": "Colombo Stock Exchange (cse.lk), unofficial public API, read-only",
         "points": points,
     }, indent=1, ensure_ascii=False))
@@ -838,7 +877,8 @@ def price_points(months, symbol):
     return points
 
 
-def merge_price_point(months, symbol, date, close, volume, overwrite=True):
+def merge_price_point(months, symbol, date, close, volume, overwrite=True,
+                      high=None, low=None, open_price=None):
     month = date[:7]
     payload = months.setdefault(month, {"month": month, "dates": [], "symbols": {}})
     if date not in payload["dates"]:
@@ -852,8 +892,17 @@ def merge_price_point(months, symbol, date, close, volume, overwrite=True):
         symbol, [None] * len(payload["dates"]))
     while len(series) < len(payload["dates"]):
         series.append(None)
-    if overwrite or not series[idx]:
-        series[idx] = [close, volume]
+    # Point format: [close, volume, high, low, open]. Older files may
+    # hold only [close, volume]; missing fields stay null, never invented.
+    existing = series[idx] or []
+    merged = [close, volume, high, low, open_price]
+    for i in range(5):
+        if merged[i] is None and i < len(existing):
+            merged[i] = existing[i]
+    if overwrite or not series[idx] or any(
+            merged[i] is not None and (i >= len(existing) or existing[i] is None)
+            for i in range(5)):
+        series[idx] = merged
 
 
 def write_price_months(months, generated):
@@ -981,21 +1030,40 @@ def update_analytics(items, generated, from_raw):
     months = load_price_months()
     for symbol, row in symbols.items():
         merge_price_point(months, symbol, trading_date,
-                          row["price"], row.get("volume"))
+                          row["price"], row.get("volume"),
+                          high=row.get("high"), low=row.get("low"),
+                          open_price=row.get("open"))
 
-    # Historical backfill for wire tickers via companyChartDataByStock
-    # period 5 (about 1 year of daily closes, verified 29 Dec 2026).
-    # Fills missing dates only; runs once per symbol until history is deep.
+    # Historical backfill via companyChartDataByStock period 5: about
+    # 1 year of daily high/low/close/volume, verified 29 Dec 2026.
+    # CSE publishes no open in this series, so open stays null for
+    # backfilled days. Wire tickers first, then every symbol, max 40
+    # per run. Attempts recorded so illiquid symbols retry weekly.
     backfilled = 0
     if not from_raw:
-        for symbol in sorted(needed):
+        state_path = PRICES_DIR / "backfill.json"
+        attempts = {}
+        if state_path.exists():
+            try:
+                attempts = json.loads(state_path.read_text()).get("attempts", {})
+            except Exception:
+                attempts = {}
+        today_date = datetime.now(COLOMBO).date()
+        queue = sorted(needed) + [sym for sym in sorted(symbols) if sym not in needed]
+        for symbol in queue:
             if backfilled >= 40:
                 break
-            if len(price_points(months, symbol)) >= 200:
-                continue
+            last_try = attempts.get(symbol)
+            if last_try:
+                try:
+                    if (today_date - datetime.strptime(last_try, "%Y-%m-%d").date()).days < 7:
+                        continue
+                except ValueError:
+                    pass
             stock_id = symbols[symbol].get("id")
             if not stock_id:
                 continue
+            attempts[symbol] = today_date.isoformat()
             try:
                 payload = post_form("companyChartDataByStock",
                                     {"stockId": stock_id, "period": 5})
@@ -1012,11 +1080,18 @@ def update_analytics(items, generated, from_raw):
                 if date >= trading_date:
                     continue
                 merge_price_point(months, symbol, date, point["p"],
-                                  point.get("q"), overwrite=False)
+                                  point.get("q"), overwrite=False,
+                                  high=point.get("h"), low=point.get("l"),
+                                  open_price=point.get("o"))
                 added += 1
+            backfilled += 1
             if added:
-                backfilled += 1
                 print(f"history {symbol}: backfilled {added} daily points")
+        PRICES_DIR.mkdir(parents=True, exist_ok=True)
+        state_path.write_text(json.dumps({
+            "generated_colombo": generated,
+            "attempts": attempts,
+        }, indent=1, ensure_ascii=False))
     index = write_price_months(months, generated)
 
     # Intraday snapshots for the 1D chart, current trading day only.
