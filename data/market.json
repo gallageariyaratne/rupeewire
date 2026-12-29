@@ -1,30 +1,30 @@
 {
- "generated_colombo": "29 Dec 2026, 02:41 PM Colombo time",
+ "generated_colombo": "29 Dec 2026, 05:18 PM Colombo time",
  "source": "Colombo Stock Exchange (cse.lk), unofficial public API, read-only",
  "indices": [
   {
    "name": "ASPI",
    "full_name": "All Share Price Index",
-   "value": 20695.65,
-   "change": 16.84,
-   "change_percent": 0.08143602073813726,
-   "low": 20676.09,
+   "value": 20642.84,
+   "change": -35.97,
+   "change_percent": -0.1739461796882896,
+   "low": 20642.84,
    "high": 20718.26,
-   "timestamp_colombo": "29 Dec 2026, 12:13 PM Colombo time",
-   "timestamp_iso": "2026-12-29T12:13:24.949000+05:30",
+   "timestamp_colombo": "29 Dec 2026, 02:57 PM Colombo time",
+   "timestamp_iso": "2026-12-29T14:57:00.328000+05:30",
    "source": "Colombo Stock Exchange (cse.lk)",
    "source_endpoint": "https://www.cse.lk/api/aspiData"
   },
   {
    "name": "S&P SL20",
    "full_name": "S&P Sri Lanka 20 Index",
-   "value": 5962.04,
-   "change": -3.42,
-   "change_percent": -0.05733002987196293,
-   "low": 5956.29,
+   "value": 5946.61,
+   "change": -18.85,
+   "change_percent": -0.32,
+   "low": 5947.76,
    "high": 5975.72,
-   "timestamp_colombo": "29 Dec 2026, 12:13 PM Colombo time",
-   "timestamp_iso": "2026-12-29T12:13:15.333000+05:30",
+   "timestamp_colombo": "29 Dec 2026, 02:30 PM Colombo time",
+   "timestamp_iso": "2026-12-29T14:30:32.333000+05:30",
    "source": "Colombo Stock Exchange (cse.lk)",
    "source_endpoint": "https://www.cse.lk/api/snpData"
   }

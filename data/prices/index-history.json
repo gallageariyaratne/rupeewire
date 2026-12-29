@@ -1,13 +1,13 @@
 {
- "generated_colombo": "29 Dec 2026, 02:41 PM Colombo time",
+ "generated_colombo": "29 Dec 2026, 05:18 PM Colombo time",
  "source": "Colombo Stock Exchange (cse.lk), unofficial public API, read-only",
  "points": [
   {
    "date": "2026-12-29",
-   "aspi": 20695.65,
-   "aspi_change_percent": 0.08143602073813726,
-   "sl20": 5962.04,
-   "sl20_change_percent": -0.05733002987196293
+   "aspi": 20642.84,
+   "aspi_change_percent": -0.1739461796882896,
+   "sl20": 5946.61,
+   "sl20_change_percent": -0.32
   }
  ]
 }
