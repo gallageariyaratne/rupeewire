@@ -269,3 +269,33 @@ footer a{color:var(--link)}
 .archive-story h3 a:visited{color:var(--ink)}
 .archive-story h3 a:hover{color:var(--link);text-decoration:none}
 .archive-story p.summary{margin:0;font-size:15px;line-height:1.6;color:#333333}
+
+/* Ticker analytics panel beside each announcement */
+.story.has-panel{display:grid;grid-template-columns:minmax(0,1fr) 230px;
+  column-gap:28px;align-items:start}
+.story-main{min-width:0}
+.analytics-panel{background:var(--panel);padding:14px 14px 10px;
+  font-family:var(--sans);font-size:12px}
+.analytics-tick{font-weight:800;font-size:13px;letter-spacing:.04em;color:var(--ink)}
+.analytics-parent{font-weight:400;color:var(--muted);font-size:11px}
+.analytics-price{font-size:24px;font-weight:700;color:var(--ink);margin:3px 0 0}
+.analytics-price span{font-size:13px}
+.analytics-change{font-size:12px;font-weight:700;margin:2px 0 4px}
+.analytics-chart-svg{display:block;width:100%;height:auto}
+.analytics-chart-svg text{font-family:var(--sans);font-size:9px;fill:var(--muted)}
+.analytics-ranges{display:flex;gap:2px;margin:6px 0 8px}
+.range-btn{flex:1;padding:6px 0;border:0;background:none;border-radius:999px;
+  font-family:var(--sans);font-size:11px;font-weight:700;color:var(--muted);
+  cursor:pointer}
+.range-btn:hover{color:var(--ink)}
+.range-btn.on{background:#000000;color:#ffffff}
+.analytics-row{display:flex;justify-content:space-between;gap:10px;
+  padding:3px 0;color:var(--muted)}
+.analytics-row strong{color:var(--ink);font-weight:700;text-align:right}
+.analytics-react{margin-top:8px;padding-top:8px;border-top:1px solid var(--line);
+  font-size:11px;line-height:1.5;color:var(--body)}
+.reader-panel{max-width:430px;margin:26px 0}
+@media(max-width:900px){
+  .story.has-panel{grid-template-columns:minmax(0,1fr);row-gap:18px}
+  .analytics-panel{max-width:430px}
+}

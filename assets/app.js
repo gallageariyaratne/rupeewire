@@ -1,7 +1,9 @@
 "use strict";
 const state = { announcements: [], companies: [], type: "All", query: "",
   archiveIndex: null, archiveCache: new Map(), archiveYear: "all",
-  archiveMonth: "all", archiveQuery: "", archiveItems: [] };
+  archiveMonth: "all", archiveQuery: "", archiveItems: [],
+  analytics: null, aspiPct: null, priceIndex: null,
+  priceMonths: new Map(), intraday: null };
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) =>
   ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -98,16 +100,18 @@ function renderWire() {
     ? "Latest CSE announcements" : state.type;
   $("#wireList").innerHTML = list.map((a, i) => {
     const img = i === 0 ? FALLBACK_IMAGE : storyImage(a);
+    const panel = i < 20 ? analyticsPanelHTML(a) : "";
     const figure = i === 0
       ? `<figure class="lead-figure">
            <img src="${img.src}" alt="${esc(img.alt)}" width="1200" height="675" fetchpriority="high">
            <figcaption>Colombo's financial district. RupeeWire illustration.</figcaption>
          </figure>`
-      : i < 8
+      : i < 8 && !panel
         ? `<img class="story-thumb" src="${img.src}" alt="${esc(img.alt)}" width="1200" height="675" loading="lazy">`
         : "";
     return `
-    <article class="story${i === 0 ? " lead" : ""}${i > 0 && i < 8 ? " has-thumb" : ""}">
+    <article class="story${i === 0 ? " lead" : ""}${i > 0 && i < 8 && !panel ? " has-thumb" : ""}${panel ? " has-panel" : ""}">
+      <div class="story-main">
       ${i > 0 ? figure : ""}
       <div class="kicker">${esc(a.type)}${a.paid ? ' <span class="paid-label">Press Release</span>' : ""}</div>
       <h3><a href="#announcement/${encodeURIComponent(a.id)}">${esc(a.headline)}</a></h3>
@@ -117,6 +121,8 @@ function renderWire() {
         ${a.company ? `&middot; ${esc(a.company)}` : ""}</p>
       <p class="summary">${esc(a.summary)}</p>
       <p class="read-full"><a href="#announcement/${encodeURIComponent(a.id)}">Read the full announcement</a></p>
+      </div>
+      ${panel}
     </article>`;
   }).join("");
   $("#wireEmpty").hidden = list.length > 0;
@@ -179,6 +185,7 @@ async function renderReader(id) {
       ${a.ticker ? `&middot; <a href="#wire" class="ticker-link" data-ticker="${esc(a.ticker)}">${esc(a.ticker)}</a>` : ""}
       ${a.company ? `&middot; ${esc(a.company)}` : ""}</p>
     <p class="lede">${esc(a.summary)}</p>
+    ${analyticsPanelHTML(a) ? `<div class="reader-panel">${analyticsPanelHTML(a)}</div>` : ""}
     ${details.length ? `<h3>Announcement details</h3>
     <table class="details-table"><tbody>
       ${details.map((d) => `<tr><th scope="row">${esc(d.label)}</th><td>${esc(d.value)}</td></tr>`).join("")}
@@ -351,6 +358,7 @@ async function loadMarket() {
     const byName = {};
     (market.indices || []).forEach((i) => { byName[i.name] = i; });
     if (byName["ASPI"]) {
+      state.aspiPct = byName["ASPI"].change_percent;
       $("#aspiValue").innerHTML = fmtIndex(byName["ASPI"]);
       $("#aspiValue").classList.remove("strip-note");
       $("#aspiValue").title = `ASPI at ${byName["ASPI"].timestamp_colombo}, source Colombo Stock Exchange`;
@@ -364,6 +372,294 @@ async function loadMarket() {
 }
 
 
+/* Ticker analytics: stats panel beside each announcement.
+   Data: data/analytics.json (trade summary), data/prices/ (daily archive
+   plus intraday). Numbers only, no commentary. */
+const RANGES = ["1D", "1W", "1M", "3M", "1Y", "5Y", "ALL"];
+const RANGE_DAYS = { "1W": 7, "1M": 31, "3M": 92, "1Y": 366, "5Y": 1827 };
+function fmtPct(v, digits) {
+  if (v === null || v === undefined || isNaN(v)) return "";
+  return `${v > 0 ? "+" : ""}${Number(v).toFixed(digits === undefined ? 2 : digits)}%`;
+}
+function fmtPrice(v) {
+  return Number(v).toLocaleString("en-US",
+    { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+}
+function fmtInt(v) {
+  return v === null || v === undefined ? "" : Math.round(v).toLocaleString("en-US");
+}
+function fmtLkr(v) {
+  if (!v) return "";
+  if (v >= 1e9) return `LKR ${(v / 1e9).toFixed(1)}bn`;
+  if (v >= 1e6) return `LKR ${(v / 1e6).toFixed(1)}m`;
+  return `LKR ${fmtInt(v)}`;
+}
+function symbolForAnnouncement(a) {
+  const symbols = (state.analytics && state.analytics.symbols) || {};
+  if (!a.ticker) return null;
+  if (symbols[a.ticker]) return { symbol: a.ticker, parent: false };
+  const base = a.ticker.split(".")[0];
+  const isClass = a.ticker.includes(".");
+  for (const suffix of [".N0000", ".X0000"]) {
+    if (symbols[base + suffix]) {
+      return { symbol: base + suffix, parent: isClass };
+    }
+  }
+  const matches = Object.keys(symbols)
+    .filter((s) => s.split(".")[0] === base).sort();
+  return matches.length ? { symbol: matches[0], parent: isClass } : null;
+}
+function dailySeries(symbol) {
+  const points = [];
+  [...state.priceMonths.values()].forEach((payload) => {
+    const series = (payload.symbols || {})[symbol] || [];
+    (payload.dates || []).forEach((date, i) => {
+      if (series[i]) points.push({ date, close: series[i][0], vol: series[i][1] });
+    });
+  });
+  return points.sort((x, y) => x.date.localeCompare(y.date));
+}
+function seriesForRange(symbol, range) {
+  if (range === "1D") {
+    const intra = state.intraday && state.intraday.symbols
+      ? state.intraday.symbols[symbol] || [] : [];
+    let points = intra.map(([time, price]) => ({ label: time, value: price, date: state.intraday.date }));
+    if (points.length < 2) {
+      const row = state.analytics.symbols[symbol];
+      points = [];
+      if (row.previous_close) points.push({ label: "Prev close", value: row.previous_close });
+      points.push({ label: "Now", value: row.price });
+    }
+    return { points, since: null };
+  }
+  const daily = dailySeries(symbol);
+  if (!daily.length) return { points: [], since: null };
+  const latest = daily[daily.length - 1].date;
+  let filtered = daily;
+  let since = null;
+  if (range !== "ALL") {
+    const cutoff = new Date(latest + "T00:00:00Z");
+    cutoff.setUTCDate(cutoff.getUTCDate() - RANGE_DAYS[range]);
+    const cutoffStr = cutoff.toISOString().slice(0, 10);
+    filtered = daily.filter((p) => p.date >= cutoffStr);
+    if (daily[0].date > cutoffStr) since = daily[0].date;
+  } else if (daily.length) {
+    since = daily[0].date;
+  }
+  return {
+    points: filtered.map((p) => ({ label: p.date, value: p.close, date: p.date })),
+    since,
+  };
+}
+function smoothPath(xy) {
+  if (xy.length < 2) return "";
+  let d = `M${xy[0][0].toFixed(1)},${xy[0][1].toFixed(1)}`;
+  for (let i = 0; i < xy.length - 1; i++) {
+    const a = xy[Math.max(0, i - 1)], b = xy[i], c = xy[i + 1],
+      e = xy[Math.min(xy.length - 1, i + 2)];
+    d += ` C${(b[0] + (c[0] - a[0]) / 6).toFixed(1)},${(b[1] + (c[1] - a[1]) / 6).toFixed(1)}` +
+      ` ${(c[0] - (e[0] - b[0]) / 6).toFixed(1)},${(c[1] - (e[1] - b[1]) / 6).toFixed(1)}` +
+      ` ${c[0].toFixed(1)},${c[1].toFixed(1)}`;
+  }
+  return d;
+}
+function axisDate(label, range) {
+  if (range === "1D" || !/^\d{4}-\d{2}-\d{2}$/.test(label)) return label;
+  const d = new Date(label + "T00:00:00Z");
+  if (range === "5Y" || range === "ALL") return String(d.getUTCFullYear());
+  return d.toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: "UTC" });
+}
+function chartSVG(points, range, filingDate) {
+  if (points.length < 2) return "";
+  const W = 320, H = 150, L = 38, R = 314, T = 12, B = 122;
+  const values = points.map((p) => p.value);
+  let lo = Math.min(...values), hi = Math.max(...values);
+  const pad = (hi - lo) * 0.12 || hi * 0.02 || 1;
+  lo -= pad; hi += pad;
+  const xy = points.map((p, i) => [
+    L + i * ((R - L) / (points.length - 1)),
+    B - ((p.value - lo) / (hi - lo)) * (B - T),
+  ]);
+  const up = values[values.length - 1] >= values[0];
+  const color = up ? "#0a7d33" : "#c0392b";
+  const path = smoothPath(xy);
+  let dot = "";
+  if (filingDate) {
+    let best = -1, bestDiff = Infinity;
+    points.forEach((p, i) => {
+      if (!p.date) return;
+      const diff = Math.abs(new Date(p.date) - new Date(filingDate));
+      if (diff < bestDiff) { bestDiff = diff; best = i; }
+    });
+    const inRange = best >= 0 && points[0].date && points[points.length - 1].date &&
+      filingDate >= points[0].date && filingDate <= points[points.length - 1].date;
+    if (inRange) {
+      dot = `<circle cx="${xy[best][0].toFixed(1)}" cy="${xy[best][1].toFixed(1)}" r="4" fill="#9e1b1b"><title>Filing ${esc(filingDate)}</title></circle>`;
+    }
+  }
+  const mid = points[Math.floor((points.length - 1) / 2)];
+  const fmtAxis = (v) => v >= 100 ? Math.round(v).toLocaleString("en-US") : v.toFixed(1);
+  return `<svg class="analytics-chart-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="Price chart ${esc(range)}">
+    <line x1="${L}" y1="${T}" x2="${L}" y2="${B}" stroke="#e5e5e5"/>
+    <line x1="${L}" y1="${B}" x2="${R}" y2="${B}" stroke="#e5e5e5"/>
+    <line x1="${L}" y1="${(T + B) / 2}" x2="${R}" y2="${(T + B) / 2}" stroke="#e5e5e5" stroke-dasharray="2 3"/>
+    <text x="${L - 4}" y="${T + 4}" text-anchor="end">${fmtAxis(hi)}</text>
+    <text x="${L - 4}" y="${(T + B) / 2 + 4}" text-anchor="end">${fmtAxis((hi + lo) / 2)}</text>
+    <text x="${L - 4}" y="${B + 4}" text-anchor="end">${fmtAxis(lo)}</text>
+    <text x="${L}" y="${H - 8}">${esc(axisDate(points[0].label, range))}</text>
+    <text x="${(L + R) / 2}" y="${H - 8}" text-anchor="middle">${esc(axisDate(mid.label, range))}</text>
+    <text x="${R}" y="${H - 8}" text-anchor="end">${esc(axisDate(points[points.length - 1].label, range))}</text>
+    <path d="${path} L${R},${B} L${L},${B} Z" fill="${color}" opacity="0.10"/>
+    <path d="${path}" fill="none" stroke="${color}" stroke-width="2.5" stroke-linecap="round"/>
+    ${dot}
+  </svg>`;
+}
+function rangeChangeLine(points, range, since) {
+  if (points.length < 2) return "";
+  const first = points[0].value, last = points[points.length - 1].value;
+  const diff = last - first;
+  const pct = first ? (diff / first) * 100 : 0;
+  const cls = diff > 0 ? "up" : diff < 0 ? "down" : "";
+  const label = { "1D": "today", "1W": "past week", "1M": "past month",
+    "3M": "past 3 months", "1Y": "past year", "5Y": "past 5 years",
+    "ALL": "all time" }[range];
+  const sinceText = since
+    ? `, since ${new Date(since + "T00:00:00Z").toLocaleDateString("en-GB",
+        { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" })}`
+    : "";
+  return `<div class="analytics-change ${cls}">${diff > 0 ? "+" : ""}${fmtPrice(diff)} (${fmtPct(pct)}) ${label}${sinceText}</div>`;
+}
+function chartBlockHTML(symbol, range, filingDate) {
+  const { points, since } = seriesForRange(symbol, range);
+  return rangeChangeLine(points, range, since) +
+    chartSVG(points, range, filingDate);
+}
+function volumeMultiple(symbol, row) {
+  const daily = dailySeries(symbol).filter((p) => p.vol);
+  const prior = daily.slice(0, -1).slice(-20);
+  if (prior.length < 5 || !row.volume) return null;
+  const avg = prior.reduce((s, p) => s + p.vol, 0) / prior.length;
+  return avg ? row.volume / avg : null;
+}
+function reactionLine(a, symbol, row) {
+  const filingDate = (a.published_iso || "").slice(0, 10);
+  if (!filingDate) return "";
+  const daily = dailySeries(symbol);
+  if (!daily.length) return "";
+  const latestDate = daily[daily.length - 1].date;
+  let base = null;
+  if (filingDate < latestDate) {
+    const before = daily.filter((p) => p.date <= filingDate);
+    if (before.length) base = before[before.length - 1].close;
+  } else if (filingDate === latestDate && state.intraday &&
+             state.intraday.date === filingDate) {
+    const filingTime = (a.published_iso || "").slice(11, 16);
+    const points = (state.intraday.symbols || {})[symbol] || [];
+    const at = points.find(([time]) => time >= filingTime);
+    if (at) base = at[1];
+  }
+  if (!base) return "";
+  const pct = ((row.price - base) / base) * 100;
+  const cls = pct > 0 ? "up" : pct < 0 ? "down" : "";
+  return `<div class="analytics-react"><strong>Since filing:</strong> <span class="${cls}">${fmtPct(pct)}</span></div>`;
+}
+function fingerprintLine(a, symbol) {
+  const daily = dailySeries(symbol);
+  if (daily.length < 6) return "";
+  const byDate = new Map(daily.map((p, i) => [p.date, i]));
+  const moves = [];
+  state.announcements.forEach((other) => {
+    if (other.ticker !== a.ticker || other.type !== a.type) return;
+    const date = (other.published_iso || "").slice(0, 10);
+    let idx = byDate.get(date);
+    if (idx === undefined) {
+      const before = daily.filter((p) => p.date <= date);
+      if (!before.length) return;
+      idx = daily.indexOf(before[before.length - 1]);
+    }
+    if (idx + 5 < daily.length && daily[idx].close) {
+      moves.push(((daily[idx + 5].close - daily[idx].close) / daily[idx].close) * 100);
+    }
+  });
+  if (moves.length < 3) return "";
+  moves.sort((x, y) => x - y);
+  const median = moves[Math.floor(moves.length / 2)];
+  const cls = median > 0 ? "up" : median < 0 ? "down" : "";
+  return `<div class="analytics-react"><strong>Last ${moves.length} ${esc(a.type.toLowerCase())}:</strong> median <span class="${cls}">${fmtPct(median)}</span> in 5 trading days</div>`;
+}
+function analyticsPanelHTML(a) {
+  const found = symbolForAnnouncement(a);
+  if (!found || !state.analytics) return "";
+  const row = state.analytics.symbols[found.symbol];
+  if (!row) return "";
+  const filingDate = (a.published_iso || "").slice(0, 10);
+  const displayTicker = found.symbol.replace(/\.N0000$/, ".N").replace(/\.X0000$/, ".X");
+  const pctCls = row.pct > 0 ? "up" : row.pct < 0 ? "down" : "";
+  const mult = volumeMultiple(found.symbol, row);
+  const rows = [];
+  if (state.aspiPct !== null && state.aspiPct !== undefined && row.pct !== null) {
+    const rel = row.pct - state.aspiPct;
+    rows.push(["vs ASPI", `${rel > 0 ? "+" : ""}${rel.toFixed(1)} pts`]);
+  }
+  if (row.volume) rows.push(["Volume", fmtInt(row.volume) + (mult ? `, ${mult.toFixed(1)}x avg` : "")]);
+  if (row.turnover) rows.push(["Turnover", fmtLkr(row.turnover)]);
+  if (row.market_cap) rows.push(["Market cap", fmtLkr(row.market_cap)]);
+  if (row.beta !== undefined && row.beta !== null) rows.push(["Beta", Number(row.beta).toFixed(2)]);
+  return `<aside class="analytics-panel" data-symbol="${esc(found.symbol)}" data-filing="${esc(filingDate)}">
+    <div class="analytics-tick">${esc(displayTicker)}${found.parent ? ' <span class="analytics-parent">parent</span>' : ""}</div>
+    <div class="analytics-price">${fmtPrice(row.price)} <span class="${pctCls}">${fmtPct(row.pct)}</span></div>
+    <div class="analytics-chart">${chartBlockHTML(found.symbol, "1M", filingDate)}</div>
+    <div class="analytics-ranges">${RANGES.map((r) =>
+      `<button type="button" class="range-btn${r === "1M" ? " on" : ""}" data-range="${r}">${r}</button>`).join("")}</div>
+    <div class="analytics-rows">${rows.map(([k, v]) =>
+      `<div class="analytics-row"><span>${esc(k)}</span><strong>${esc(v)}</strong></div>`).join("")}</div>
+    ${reactionLine(a, found.symbol, row)}
+    ${fingerprintLine(a, found.symbol)}
+  </aside>`;
+}
+async function loadPriceMonth(month) {
+  if (state.priceMonths.has(month)) return;
+  try {
+    const r = await fetch(`data/prices/${month}.json`);
+    if (r.ok) state.priceMonths.set(month, await r.json());
+  } catch (e) { /* chart shows what is loaded */ }
+}
+async function ensureMonthsForRange(range) {
+  if (!state.priceIndex || range === "1D") return;
+  const months = (state.priceIndex.months || []).map((m) => m.month).sort();
+  let wanted = months;
+  if (range !== "ALL" && range !== "5Y") {
+    const count = { "1W": 1, "1M": 2, "3M": 4, "1Y": 13 }[range] || 2;
+    wanted = months.slice(-count);
+  }
+  await Promise.all(wanted.map(loadPriceMonth));
+}
+document.addEventListener("click", async (e) => {
+  const btn = e.target.closest(".range-btn");
+  if (!btn) return;
+  const panel = btn.closest(".analytics-panel");
+  if (!panel) return;
+  panel.querySelectorAll(".range-btn").forEach((b) =>
+    b.classList.toggle("on", b === btn));
+  await ensureMonthsForRange(btn.dataset.range);
+  panel.querySelector(".analytics-chart").innerHTML =
+    chartBlockHTML(panel.dataset.symbol, btn.dataset.range, panel.dataset.filing);
+});
+async function loadAnalytics() {
+  try {
+    const [analytics, index, intraday] = await Promise.all([
+      fetch("data/analytics.json").then((r) => (r.ok ? r.json() : null)),
+      fetch("data/prices/index.json").then((r) => (r.ok ? r.json() : null)),
+      fetch("data/prices/intraday.json").then((r) => (r.ok ? r.json() : null)),
+    ]);
+    state.analytics = analytics;
+    state.priceIndex = index;
+    state.intraday = intraday;
+    const months = ((index && index.months) || []).map((m) => m.month).sort();
+    await Promise.all(months.slice(-2).map(loadPriceMonth));
+  } catch (e) { /* panels simply do not render */ }
+}
+
 /* Load */
 async function load() {
   $("#todayLine").textContent = new Date().toLocaleDateString("en-GB",
@@ -373,6 +669,7 @@ async function load() {
       fetch("data/announcements.json").then((r) => r.json()),
       fetch("data/companies.json").then((r) => r.json()),
     ]);
+    await Promise.all([loadAnalytics(), loadMarket()]);
     state.announcements = ann.announcements;
     state.companies = comp.companies;
     $("#stripCount").textContent = `${ann.count} in current feed`;
@@ -407,5 +704,4 @@ $("#archiveSearch").addEventListener("input", (e) => {
   state.archiveQuery = e.target.value;
   renderArchiveList();
 });
-loadMarket();
 load();
