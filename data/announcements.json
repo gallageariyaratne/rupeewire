@@ -1,8 +1,160 @@
 {
- "generated_colombo": "28 Dec 2026, 06:07 PM Colombo time",
+ "generated_colombo": "29 Dec 2026, 12:15 PM Colombo time",
  "source": "Colombo Stock Exchange (cse.lk), unofficial public API, read-only",
- "count": 33,
+ "count": 27,
  "announcements": [
+  {
+   "id": "cse-40585",
+   "ticker": "MBSL",
+   "company": "Merchant Bank of Sri Lanka & Finance PLC",
+   "company_raw": "MERCHANT BANK OF SRI LANKA & FINANCE PLC",
+   "type": "Rights and Debentures",
+   "category_raw": "DEBENTURE ISSUE",
+   "headline": "Merchant Bank of Sri Lanka & Finance PLC announces a debenture issue",
+   "summary": "Merchant Bank of Sri Lanka & Finance PLC filed an announcement with the Colombo Stock Exchange on 29 Dec 2026: Debenture Issue.",
+   "remarks": "Merchant Bank of Sri Lanka & Finance PLC – Debenture Issue 2026",
+   "details": [
+    {
+     "label": "Announcement",
+     "value": "Merchant Bank of Sri Lanka & Finance PLC – Debenture Issue 2026"
+    },
+    {
+     "label": "Title",
+     "value": "DEBENTURE ISSUE"
+    },
+    {
+     "label": "Date of announcement",
+     "value": "29 Dec 2026"
+    },
+    {
+     "label": "Ticker",
+     "value": "MBSL"
+    },
+    {
+     "label": "Company",
+     "value": "MERCHANT BANK OF SRI LANKA & FINANCE PLC"
+    }
+   ],
+   "documents": [
+    {
+     "name": "Debenture Subscription Doc.pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Debenture%20Subscription%20Doc_21389894351155351.pdf",
+     "size": 233134
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Debenture%20Subscription%20Doc_21389894351155351.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/380_1601462338.jpeg",
+   "date": "29 Dec 2026",
+   "published_colombo": "29 Dec 2026, 10:22 AM Colombo time",
+   "published_iso": "2026-12-29T10:22:51+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40585",
+   "paid": false
+  },
+  {
+   "id": "cse-40583",
+   "ticker": "UBC",
+   "company": "Union Bank of Colombo PLC",
+   "company_raw": "UNION BANK OF COLOMBO PLC",
+   "type": "Board Changes",
+   "category_raw": "CORPORATE DISCLOSURE",
+   "headline": "Union Bank of Colombo PLC: Changes in the composition of Board Subcommittees",
+   "summary": "Union Bank of Colombo PLC filed an announcement with the Colombo Stock Exchange on 28 Dec 2026: Corporate Disclosure. Changes in the composition of Board Subcommittees.",
+   "remarks": "Changes in the composition of Board Subcommittees",
+   "details": [
+    {
+     "label": "Announcement",
+     "value": "Changes in the composition of Board Subcommittees"
+    },
+    {
+     "label": "Title",
+     "value": "CORPORATE DISCLOSURE"
+    },
+    {
+     "label": "Date of announcement",
+     "value": "28 Dec 2026"
+    },
+    {
+     "label": "Ticker",
+     "value": "UBC"
+    },
+    {
+     "label": "Company",
+     "value": "UNION BANK OF COLOMBO PLC"
+    }
+   ],
+   "documents": [
+    {
+     "name": "28.12.2026 - Reconstitution of Board Subcommittees.pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/28.12.2026%20-%20Reconstitution%20of%20Board%20Subcommittees_21333382918574965.pdf",
+     "size": 182945
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/28.12.2026%20-%20Reconstitution%20of%20Board%20Subcommittees_21333382918574965.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/rr4Ed6HnT90HuQz6_30May2024035232GMT_1717041152037.jpeg",
+   "date": "28 Dec 2026",
+   "published_colombo": "29 Dec 2026, 10:19 AM Colombo time",
+   "published_iso": "2026-12-29T10:19:54+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40583",
+   "paid": false
+  },
+  {
+   "id": "cse-40584",
+   "ticker": "UBC",
+   "company": "Union Bank of Colombo PLC",
+   "company_raw": "UNION BANK OF COLOMBO PLC",
+   "type": "AGMs and EGMs",
+   "category_raw": "ANNUAL GENERAL MEETING - INITIAL",
+   "headline": "Union Bank of Colombo PLC files an announcement",
+   "summary": "Union Bank of Colombo PLC filed an announcement with the Colombo Stock Exchange on 28 Dec 2026: Annual General Meeting - Initial.",
+   "remarks": "ANNUAL GENERAL MEETING - INITIAL",
+   "details": [
+    {
+     "label": "Date of announcement",
+     "value": "28 Dec 2026"
+    },
+    {
+     "label": "Announcement",
+     "value": "ANNUAL GENERAL MEETING - INITIAL"
+    },
+    {
+     "label": "Ticker",
+     "value": "UBC"
+    },
+    {
+     "label": "Company",
+     "value": "UNION BANK OF COLOMBO PLC"
+    },
+    {
+     "label": "EGM date",
+     "value": "31 Mar 2027"
+    },
+    {
+     "label": "Time",
+     "value": "10:00 am"
+    },
+    {
+     "label": "Venue",
+     "value": "To be notified"
+    }
+   ],
+   "documents": [
+    {
+     "name": "28.12.2026 - AGM 2027- Initial.pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/28.12.2026%20-%20AGM%202027-%20Initial_21334096489852055.pdf",
+     "size": 117712
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/28.12.2026%20-%20AGM%202027-%20Initial_21334096489852055.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/rr4Ed6HnT90HuQz6_30May2024035232GMT_1717041152037.jpeg",
+   "date": "28 Dec 2026",
+   "published_colombo": "29 Dec 2026, 10:15 AM Colombo time",
+   "published_iso": "2026-12-29T10:15:36+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40584",
+   "paid": false
+  },
   {
    "id": "cse-40581",
    "ticker": "LFIN",
@@ -1284,512 +1436,6 @@
    "published_iso": "2026-12-22T08:58:31+05:30",
    "source_name": "Colombo Stock Exchange",
    "source_url": "https://www.cse.lk/general-announcements?id=40553",
-   "paid": false
-  },
-  {
-   "id": "cse-40547",
-   "ticker": "AFS",
-   "company": "Alpha Fire Services PLC",
-   "company_raw": "ALPHA FIRE SERVICES PLC",
-   "type": "Corporate Disclosures",
-   "category_raw": "CIRCULAR TO SHAREHOLDERS",
-   "headline": "Alpha Fire Services PLC sends a circular to shareholders",
-   "summary": "Alpha Fire Services PLC filed an announcement with the Colombo Stock Exchange on 21 Dec 2026: Circular To Shareholders.",
-   "remarks": "CIRCULAR TO SHAREHOLDERS",
-   "details": [
-    {
-     "label": "Announcement",
-     "value": "CIRCULAR TO SHAREHOLDERS"
-    },
-    {
-     "label": "Title",
-     "value": "CIRCULAR TO SHAREHOLDERS"
-    },
-    {
-     "label": "Date of announcement",
-     "value": "21 Dec 2026"
-    },
-    {
-     "label": "Ticker",
-     "value": "AFS"
-    },
-    {
-     "label": "Company",
-     "value": "ALPHA FIRE SERVICES PLC"
-    }
-   ],
-   "documents": [
-    {
-     "name": "Alpha - Circular_20713841099474879 (1).pdf",
-     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Alpha%20-%20Circular_20713841099474879%20%281%29_20725476668886168.pdf",
-     "size": 4008727
-    }
-   ],
-   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Alpha%20-%20Circular_20713841099474879%20%281%29_20725476668886168.pdf",
-   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/v6y3L37xQx5YEfFo_30Jan2026074838GMT_1769759318307.jpeg",
-   "date": "21 Dec 2026",
-   "published_colombo": "21 Dec 2026, 05:07 PM Colombo time",
-   "published_iso": "2026-12-21T17:07:18+05:30",
-   "source_name": "Colombo Stock Exchange",
-   "source_url": "https://www.cse.lk/general-announcements?id=40547",
-   "paid": false
-  },
-  {
-   "id": "cse-40544",
-   "ticker": "BERU",
-   "company": "Beruwala Resorts PLC",
-   "company_raw": "BERUWALA RESORTS PLC",
-   "type": "Deals and Acquisitions",
-   "category_raw": "CORPORATE DISCLOSURE",
-   "headline": "Beruwala Resorts PLC: Corporate Disclosure by CM Holdings PLC under Rule 36 of the Takeovers & Mergers Code of 1995 (As Amended in 2003).",
-   "summary": "Beruwala Resorts PLC filed an announcement with the Colombo Stock Exchange on 21 Dec 2026: Corporate Disclosure. Corporate Disclosure by CM Holdings PLC under Rule 36 of the Takeovers & Mergers Code of 1995 (As Amended in 2003)..",
-   "remarks": "Corporate Disclosure by CM Holdings PLC under Rule 36 of the Takeovers & Mergers Code of 1995 (As Amended in 2003).",
-   "details": [
-    {
-     "label": "Announcement",
-     "value": "Corporate Disclosure by CM Holdings PLC under Rule 36 of the Takeovers & Mergers Code of 1995 (As Amended in 2003)."
-    },
-    {
-     "label": "Title",
-     "value": "CORPORATE DISCLOSURE"
-    },
-    {
-     "label": "Date of announcement",
-     "value": "21 Dec 2026"
-    },
-    {
-     "label": "Ticker",
-     "value": "BERU"
-    },
-    {
-     "label": "Company",
-     "value": "BERUWALA RESORTS PLC"
-    }
-   ],
-   "documents": [
-    {
-     "name": "CSE Dis by CMH on acqui Beruwala shares..pdf",
-     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/CSE%20Dis%20by%20CMH%20on%20acqui%20Beruwala%20shares._20718171850282926.pdf",
-     "size": 292427
-    }
-   ],
-   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/CSE%20Dis%20by%20CMH%20on%20acqui%20Beruwala%20shares._20718171850282926.pdf",
-   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/1201_1346313886.jpeg",
-   "date": "21 Dec 2026",
-   "published_colombo": "21 Dec 2026, 05:05 PM Colombo time",
-   "published_iso": "2026-12-21T17:05:53+05:30",
-   "source_name": "Colombo Stock Exchange",
-   "source_url": "https://www.cse.lk/general-announcements?id=40544",
-   "paid": false
-  },
-  {
-   "id": "cse-40540",
-   "ticker": "AFS",
-   "company": "Alpha Fire Services PLC",
-   "company_raw": "ALPHA FIRE SERVICES PLC",
-   "type": "AGMs and EGMs",
-   "category_raw": "EXTRAORDINARY GENERAL MEETING (INITIAL)",
-   "headline": "Alpha Fire Services PLC calls an extraordinary general meeting",
-   "summary": "Alpha Fire Services PLC filed an announcement with the Colombo Stock Exchange on 21 Dec 2026: Extraordinary General Meeting (Initial).",
-   "remarks": "(1)\tthe acquisition by the Company of Ten Thousand (10,000) shares in Icon Engineering Enterprises (Private) Limited\r\n\r\n(2)\tthe Company to issue Nine Million One Hundred and Twenty Two Thousand Eight Hundred and Seven (9,122,807) ordinary voting shares of the Company, by way of a share swap through a private placement",
-   "details": [
-    {
-     "label": "Date of announcement",
-     "value": "21 Dec 2026"
-    },
-    {
-     "label": "Announcement",
-     "value": "(1) the acquisition by the Company of Ten Thousand (10,000) shares in Icon Engineering Enterprises (Private) Limited (2) the Company to issue Nine Million One Hundred and Twenty Two Thousand Eight Hundred and Seven (9,122,807) ordinary voting shares of the Company, by way of a share swap through a private placement"
-    },
-    {
-     "label": "Ticker",
-     "value": "AFS"
-    },
-    {
-     "label": "Company",
-     "value": "ALPHA FIRE SERVICES PLC"
-    },
-    {
-     "label": "EGM date",
-     "value": "14 Jan 2027"
-    },
-    {
-     "label": "Time",
-     "value": "03:30 pm"
-    },
-    {
-     "label": "Venue",
-     "value": "Online Meeting"
-    },
-    {
-     "label": "Resolutions to be passed",
-     "value": "1. The acquisition by the Company of Ten Thousand (10,000) shares in Icon Engineering Enterprises (Private) Limited 2.Nine Million One Hundred and Twenty Two Thousand Eight Hundred and Seven (9,122,807) ordinary voting shares of the Company, by way of a share swap through a private placement"
-    }
-   ],
-   "documents": [
-    {
-     "name": "Cover LetteFinal to CSE_Alpha Fire_Notice of EGM.pdf",
-     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Cover%20LetteFinal%20to%20CSE_Alpha%20Fire_Notice%20of%20EGM_20713840766232224.pdf",
-     "size": 276914
-    },
-    {
-     "name": "Alpha Notice of meeting.pdf",
-     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Alpha%20Notice%20of%20meeting_20713841014196158.pdf",
-     "size": 852540
-    },
-    {
-     "name": "Alpha - Circular.pdf",
-     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Alpha%20-%20Circular_20713841099474879.pdf",
-     "size": 4008727
-    },
-    {
-     "name": "Project ICON Final Valuation Memorandum.pdf",
-     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Project%20ICON%20Final%20Valuation%20Memorandum_20713841315589725.pdf",
-     "size": 574091
-    },
-    {
-     "name": "Annexure 1 - Audited Financial Statements_ FY 31st March 2026.pdf",
-     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Annexure%201%20-%20Audited%20Financial%20Statements_%20FY%2031st%20March%202026_20713841366957801.pdf",
-     "size": 4654879
-    },
-    {
-     "name": "Annexure 2 - Valuation Report_Extract.pdf",
-     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Annexure%202%20-%20Valuation%20Report_Extract_20713841477445147.pdf",
-     "size": 1073773
-    },
-    {
-     "name": "Alpha-ShareholderForm -EGM 2027.pdf",
-     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Alpha-ShareholderForm%20-EGM%202027_20713841522996921.pdf",
-     "size": 316166
-    }
-   ],
-   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Cover%20LetteFinal%20to%20CSE_Alpha%20Fire_Notice%20of%20EGM_20713840766232224.pdf",
-   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/v6y3L37xQx5YEfFo_30Jan2026074838GMT_1769759318307.jpeg",
-   "date": "21 Dec 2026",
-   "published_colombo": "21 Dec 2026, 05:02 PM Colombo time",
-   "published_iso": "2026-12-21T17:02:49+05:30",
-   "source_name": "Colombo Stock Exchange",
-   "source_url": "https://www.cse.lk/general-announcements?id=40540",
-   "paid": false
-  },
-  {
-   "id": "cse-40542",
-   "ticker": "HAYL",
-   "company": "Hayleys PLC",
-   "company_raw": "HAYLEYS PLC",
-   "type": "AGMs and EGMs",
-   "category_raw": "EXTRAORDINARY GENERAL MEETING",
-   "headline": "Hayleys PLC calls an extraordinary general meeting",
-   "summary": "Hayleys PLC filed an announcement with the Colombo Stock Exchange on 21 Dec 2026: Extraordinary General Meeting.",
-   "remarks": null,
-   "details": [
-    {
-     "label": "Date of announcement",
-     "value": "21 Dec 2026"
-    },
-    {
-     "label": "Ticker",
-     "value": "HAYL"
-    },
-    {
-     "label": "Company",
-     "value": "HAYLEYS PLC"
-    },
-    {
-     "label": "EGM date",
-     "value": "21 Dec 2026"
-    },
-    {
-     "label": "Resolutions approved",
-     "value": "AMENDMENT TO THE ARTICLES OF ASSOCIATION"
-    }
-   ],
-   "documents": [
-    {
-     "name": "Hayleys PLC - Announcement approval of Resolutions - 21.12.2026.pdf",
-     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Hayleys%20PLC%20-%20Announcement%20approval%20of%20Resolutions%20-%2021.12.2026_20715794331526746.pdf",
-     "size": 206741
-    }
-   ],
-   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Hayleys%20PLC%20-%20Announcement%20approval%20of%20Resolutions%20-%2021.12.2026_20715794331526746.pdf",
-   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/505_1600924002.jpeg",
-   "date": "21 Dec 2026",
-   "published_colombo": "21 Dec 2026, 04:57 PM Colombo time",
-   "published_iso": "2026-12-21T16:57:17+05:30",
-   "source_name": "Colombo Stock Exchange",
-   "source_url": "https://www.cse.lk/general-announcements?id=40542",
-   "paid": false
-  },
-  {
-   "id": "cse-40539",
-   "ticker": "CWM",
-   "company": "C. W. Mackie PLC",
-   "company_raw": "C. W. MACKIE PLC",
-   "type": "Director Dealings",
-   "category_raw": "DEALINGS BY DIRECTORS",
-   "headline": "C. W. Mackie PLC discloses share dealings by a director",
-   "summary": "C. W. Mackie PLC filed an announcement with the Colombo Stock Exchange on 21 Dec 2026: Dealings By Directors.",
-   "remarks": "C. W. Mackie PLC – Disclosure of Dealings by Director",
-   "details": [
-    {
-     "label": "Date of announcement",
-     "value": "21 Dec 2026"
-    },
-    {
-     "label": "Announcement",
-     "value": "C. W. Mackie PLC – Disclosure of Dealings by Director"
-    },
-    {
-     "label": "Ticker",
-     "value": "CWM"
-    },
-    {
-     "label": "Company",
-     "value": "C. W. MACKIE PLC"
-    },
-    {
-     "label": "Acc Type Rel Interest",
-     "value": "Yes"
-    },
-    {
-     "label": "Acc Type Own Acc",
-     "value": "No"
-    },
-    {
-     "label": "Director",
-     "value": "Dr. Thirugnanasambandar Senthilverl"
-    },
-    {
-     "label": "Related interest account",
-     "value": "Sampath Bank PLC/Senthilverl Holdings (Pvt) Ltd"
-    },
-    {
-     "label": "Date of notification",
-     "value": "21 Dec 2026"
-    },
-    {
-     "label": "Nature of directorship",
-     "value": "Non-Executive Director of C. W. Mackie PLC"
-    },
-    {
-     "label": "Director transactions 1",
-     "value": "Trans Type: Disposal; Transaction Date: 16 Dec 2026; Quantity: 17,425; Price: 33"
-    },
-    {
-     "label": "Director transactions 2",
-     "value": "Trans Type: Disposal; Transaction Date: 16 Dec 2026; Quantity: 203; Price: 33.1"
-    },
-    {
-     "label": "Director transactions 3",
-     "value": "Trans Type: Disposal; Transaction Date: 16 Dec 2026; Quantity: 223; Price: 33.2"
-    },
-    {
-     "label": "Director transactions 4",
-     "value": "Trans Type: Disposal; Transaction Date: 16 Dec 2026; Quantity: 72; Price: 33.8"
-    },
-    {
-     "label": "Director transactions 5",
-     "value": "Trans Type: Disposal; Transaction Date: 17 Dec 2026; Quantity: 13,755; Price: 33"
-    },
-    {
-     "label": "Director transactions 6",
-     "value": "Trans Type: Disposal; Transaction Date: 17 Dec 2026; Quantity: 50; Price: 33.2"
-    },
-    {
-     "label": "Director transactions 7",
-     "value": "Trans Type: Disposal; Transaction Date: 18 Dec 2026; Quantity: 32,120; Price: 33"
-    }
-   ],
-   "documents": [
-    {
-     "name": "Letter to CSE.pdf",
-     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Letter%20to%20CSE_20712148524064606.pdf",
-     "size": 33579
-    }
-   ],
-   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Letter%20to%20CSE_20712148524064606.pdf",
-   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/765_1601449476.jpeg",
-   "date": "21 Dec 2026",
-   "published_colombo": "21 Dec 2026, 04:34 PM Colombo time",
-   "published_iso": "2026-12-21T16:34:55+05:30",
-   "source_name": "Colombo Stock Exchange",
-   "source_url": "https://www.cse.lk/general-announcements?id=40539",
-   "paid": false
-  },
-  {
-   "id": "cse-fin-54044",
-   "ticker": "AAF",
-   "company": "Asia Asset Finance PLC",
-   "company_raw": "ASIA ASSET FINANCE PLC",
-   "type": "Financial Reports",
-   "category_raw": "FINANCIAL ANNOUNCEMENT",
-   "headline": "Asia Asset Finance PLC files: Accountant's Report and 5 Year Summary",
-   "summary": "Asia Asset Finance PLC filed \"Accountant's Report and 5 Year Summary\" with the Colombo Stock Exchange on 21 Dec 2026 10:45:56 AM.",
-   "remarks": "Accountant's Report and 5 Year Summary",
-   "details": [
-    {
-     "label": "Document",
-     "value": "Accountant's Report and 5 Year Summary"
-    },
-    {
-     "label": "Uploaded Date",
-     "value": "21 Dec 2026 10:45:56 AM"
-    },
-    {
-     "label": "Authorized Date",
-     "value": "21 Dec 2026 03:15:36 PM"
-    },
-    {
-     "label": "Ticker",
-     "value": "AAF"
-    }
-   ],
-   "documents": [
-    {
-     "name": "Accountant's Report and 5 Year Summary",
-     "url": "https://cdn.cse.lk/cmt/upload_report_file/1108_1797830156240.pdf",
-     "size": null
-    }
-   ],
-   "document_url": "https://cdn.cse.lk/cmt/upload_report_file/1108_1797830156240.pdf",
-   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/1108_1608702562.jpeg",
-   "date": "21 Dec 2026",
-   "published_colombo": "21 Dec 2026 03:15:36 PM Colombo time",
-   "published_iso": "2026-12-21T15:15:36+05:30",
-   "source_name": "Colombo Stock Exchange (PDF)",
-   "source_url": "https://cdn.cse.lk/cmt/upload_report_file/1108_1797830156240.pdf",
-   "paid": false
-  },
-  {
-   "id": "cse-fin-54043",
-   "ticker": "AAF",
-   "company": "Asia Asset Finance PLC",
-   "company_raw": "ASIA ASSET FINANCE PLC",
-   "type": "Financial Reports",
-   "category_raw": "FINANCIAL ANNOUNCEMENT",
-   "headline": "Asia Asset Finance PLC files: Trust Deed",
-   "summary": "Asia Asset Finance PLC filed \"Trust Deed\" with the Colombo Stock Exchange on 21 Dec 2026 10:42:27 AM.",
-   "remarks": "Trust Deed",
-   "details": [
-    {
-     "label": "Document",
-     "value": "Trust Deed"
-    },
-    {
-     "label": "Uploaded Date",
-     "value": "21 Dec 2026 10:42:27 AM"
-    },
-    {
-     "label": "Authorized Date",
-     "value": "21 Dec 2026 03:13:10 PM"
-    },
-    {
-     "label": "Ticker",
-     "value": "AAF"
-    }
-   ],
-   "documents": [
-    {
-     "name": "Trust Deed",
-     "url": "https://cdn.cse.lk/cmt/upload_report_file/1108_1797829947117.pdf",
-     "size": null
-    }
-   ],
-   "document_url": "https://cdn.cse.lk/cmt/upload_report_file/1108_1797829947117.pdf",
-   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/1108_1608702562.jpeg",
-   "date": "21 Dec 2026",
-   "published_colombo": "21 Dec 2026 03:13:10 PM Colombo time",
-   "published_iso": "2026-12-21T15:13:10+05:30",
-   "source_name": "Colombo Stock Exchange (PDF)",
-   "source_url": "https://cdn.cse.lk/cmt/upload_report_file/1108_1797829947117.pdf",
-   "paid": false
-  },
-  {
-   "id": "cse-fin-54042",
-   "ticker": "AAF",
-   "company": "Asia Asset Finance PLC",
-   "company_raw": "ASIA ASSET FINANCE PLC",
-   "type": "Financial Reports",
-   "category_raw": "FINANCIAL ANNOUNCEMENT",
-   "headline": "Asia Asset Finance PLC files: Prospectus",
-   "summary": "Asia Asset Finance PLC filed \"Prospectus\" with the Colombo Stock Exchange on 21 Dec 2026 10:40:58 AM.",
-   "remarks": "Prospectus",
-   "details": [
-    {
-     "label": "Document",
-     "value": "Prospectus"
-    },
-    {
-     "label": "Uploaded Date",
-     "value": "21 Dec 2026 10:40:58 AM"
-    },
-    {
-     "label": "Authorized Date",
-     "value": "21 Dec 2026 03:09:39 PM"
-    },
-    {
-     "label": "Ticker",
-     "value": "AAF"
-    }
-   ],
-   "documents": [
-    {
-     "name": "Prospectus",
-     "url": "https://cdn.cse.lk/cmt/upload_report_file/1108_1797829858175.pdf",
-     "size": null
-    }
-   ],
-   "document_url": "https://cdn.cse.lk/cmt/upload_report_file/1108_1797829858175.pdf",
-   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/1108_1608702562.jpeg",
-   "date": "21 Dec 2026",
-   "published_colombo": "21 Dec 2026 03:09:39 PM Colombo time",
-   "published_iso": "2026-12-21T15:09:39+05:30",
-   "source_name": "Colombo Stock Exchange (PDF)",
-   "source_url": "https://cdn.cse.lk/cmt/upload_report_file/1108_1797829858175.pdf",
-   "paid": false
-  },
-  {
-   "id": "cse-fin-54041",
-   "ticker": "AAF",
-   "company": "Asia Asset Finance PLC",
-   "company_raw": "ASIA ASSET FINANCE PLC",
-   "type": "Financial Reports",
-   "category_raw": "FINANCIAL ANNOUNCEMENT",
-   "headline": "Asia Asset Finance PLC files: Articles of Association",
-   "summary": "Asia Asset Finance PLC filed \"Articles of Association\" with the Colombo Stock Exchange on 21 Dec 2026 10:40:06 AM.",
-   "remarks": "Articles of Association",
-   "details": [
-    {
-     "label": "Document",
-     "value": "Articles of Association"
-    },
-    {
-     "label": "Uploaded Date",
-     "value": "21 Dec 2026 10:40:06 AM"
-    },
-    {
-     "label": "Authorized Date",
-     "value": "21 Dec 2026 02:55:05 PM"
-    },
-    {
-     "label": "Ticker",
-     "value": "AAF"
-    }
-   ],
-   "documents": [
-    {
-     "name": "Articles of Association",
-     "url": "https://cdn.cse.lk/cmt/upload_report_file/1108_1797829806674.pdf",
-     "size": null
-    }
-   ],
-   "document_url": "https://cdn.cse.lk/cmt/upload_report_file/1108_1797829806674.pdf",
-   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/1108_1608702562.jpeg",
-   "date": "21 Dec 2026",
-   "published_colombo": "21 Dec 2026 02:55:05 PM Colombo time",
-   "published_iso": "2026-12-21T14:55:05+05:30",
-   "source_name": "Colombo Stock Exchange (PDF)",
-   "source_url": "https://cdn.cse.lk/cmt/upload_report_file/1108_1797829806674.pdf",
    "paid": false
   }
  ]
