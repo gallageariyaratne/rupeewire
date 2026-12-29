@@ -1,9 +1,161 @@
 {
  "month": "2026-12",
  "label": "December 2026",
- "generated_colombo": "28 Dec 2026, 06:07 PM Colombo time",
- "count": 71,
+ "generated_colombo": "29 Dec 2026, 12:13 PM Colombo time",
+ "count": 74,
  "announcements": [
+  {
+   "id": "cse-40585",
+   "ticker": "MBSL",
+   "company": "Merchant Bank of Sri Lanka & Finance PLC",
+   "company_raw": "MERCHANT BANK OF SRI LANKA & FINANCE PLC",
+   "type": "Rights and Debentures",
+   "category_raw": "DEBENTURE ISSUE",
+   "headline": "Merchant Bank of Sri Lanka & Finance PLC announces a debenture issue",
+   "summary": "Merchant Bank of Sri Lanka & Finance PLC filed an announcement with the Colombo Stock Exchange on 29 Dec 2026: Debenture Issue.",
+   "remarks": "Merchant Bank of Sri Lanka & Finance PLC – Debenture Issue 2026",
+   "details": [
+    {
+     "label": "Announcement",
+     "value": "Merchant Bank of Sri Lanka & Finance PLC – Debenture Issue 2026"
+    },
+    {
+     "label": "Title",
+     "value": "DEBENTURE ISSUE"
+    },
+    {
+     "label": "Date of announcement",
+     "value": "29 Dec 2026"
+    },
+    {
+     "label": "Ticker",
+     "value": "MBSL"
+    },
+    {
+     "label": "Company",
+     "value": "MERCHANT BANK OF SRI LANKA & FINANCE PLC"
+    }
+   ],
+   "documents": [
+    {
+     "name": "Debenture Subscription Doc.pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Debenture%20Subscription%20Doc_21389894351155351.pdf",
+     "size": 233134
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Debenture%20Subscription%20Doc_21389894351155351.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/380_1601462338.jpeg",
+   "date": "29 Dec 2026",
+   "published_colombo": "29 Dec 2026, 10:22 AM Colombo time",
+   "published_iso": "2026-12-29T10:22:51+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40585",
+   "paid": false
+  },
+  {
+   "id": "cse-40583",
+   "ticker": "UBC",
+   "company": "Union Bank of Colombo PLC",
+   "company_raw": "UNION BANK OF COLOMBO PLC",
+   "type": "Board Changes",
+   "category_raw": "CORPORATE DISCLOSURE",
+   "headline": "Union Bank of Colombo PLC: Changes in the composition of Board Subcommittees",
+   "summary": "Union Bank of Colombo PLC filed an announcement with the Colombo Stock Exchange on 28 Dec 2026: Corporate Disclosure. Changes in the composition of Board Subcommittees.",
+   "remarks": "Changes in the composition of Board Subcommittees",
+   "details": [
+    {
+     "label": "Announcement",
+     "value": "Changes in the composition of Board Subcommittees"
+    },
+    {
+     "label": "Title",
+     "value": "CORPORATE DISCLOSURE"
+    },
+    {
+     "label": "Date of announcement",
+     "value": "28 Dec 2026"
+    },
+    {
+     "label": "Ticker",
+     "value": "UBC"
+    },
+    {
+     "label": "Company",
+     "value": "UNION BANK OF COLOMBO PLC"
+    }
+   ],
+   "documents": [
+    {
+     "name": "28.12.2026 - Reconstitution of Board Subcommittees.pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/28.12.2026%20-%20Reconstitution%20of%20Board%20Subcommittees_21333382918574965.pdf",
+     "size": 182945
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/28.12.2026%20-%20Reconstitution%20of%20Board%20Subcommittees_21333382918574965.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/rr4Ed6HnT90HuQz6_30May2024035232GMT_1717041152037.jpeg",
+   "date": "28 Dec 2026",
+   "published_colombo": "29 Dec 2026, 10:19 AM Colombo time",
+   "published_iso": "2026-12-29T10:19:54+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40583",
+   "paid": false
+  },
+  {
+   "id": "cse-40584",
+   "ticker": "UBC",
+   "company": "Union Bank of Colombo PLC",
+   "company_raw": "UNION BANK OF COLOMBO PLC",
+   "type": "AGMs and EGMs",
+   "category_raw": "ANNUAL GENERAL MEETING - INITIAL",
+   "headline": "Union Bank of Colombo PLC files an announcement",
+   "summary": "Union Bank of Colombo PLC filed an announcement with the Colombo Stock Exchange on 28 Dec 2026: Annual General Meeting - Initial.",
+   "remarks": "ANNUAL GENERAL MEETING - INITIAL",
+   "details": [
+    {
+     "label": "Date of announcement",
+     "value": "28 Dec 2026"
+    },
+    {
+     "label": "Announcement",
+     "value": "ANNUAL GENERAL MEETING - INITIAL"
+    },
+    {
+     "label": "Ticker",
+     "value": "UBC"
+    },
+    {
+     "label": "Company",
+     "value": "UNION BANK OF COLOMBO PLC"
+    },
+    {
+     "label": "EGM date",
+     "value": "31 Mar 2027"
+    },
+    {
+     "label": "Time",
+     "value": "10:00 am"
+    },
+    {
+     "label": "Venue",
+     "value": "To be notified"
+    }
+   ],
+   "documents": [
+    {
+     "name": "28.12.2026 - AGM 2027- Initial.pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/28.12.2026%20-%20AGM%202027-%20Initial_21334096489852055.pdf",
+     "size": 117712
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/28.12.2026%20-%20AGM%202027-%20Initial_21334096489852055.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/rr4Ed6HnT90HuQz6_30May2024035232GMT_1717041152037.jpeg",
+   "date": "28 Dec 2026",
+   "published_colombo": "29 Dec 2026, 10:15 AM Colombo time",
+   "published_iso": "2026-12-29T10:15:36+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40584",
+   "paid": false
+  },
   {
    "id": "cse-40581",
    "ticker": "LFIN",
@@ -1976,7 +2128,7 @@
    "logo_url": "https://cdn.cse.lk/cmt/upload_logo/UGbddDeEclenRaXJ_10Dec2025111611GMT_1765365371179.png",
    "date": "18 Dec 2026",
    "published_colombo": "21 Dec 2026 08:57:50 AM Colombo time",
-   "published_iso": null,
+   "published_iso": "2026-12-21T08:57:50+05:30",
    "source_name": "Colombo Stock Exchange (PDF)",
    "source_url": "https://cdn.cse.lk/cmt/upload_report_file/3439_1797578639933.pdf",
    "paid": false
@@ -2020,7 +2172,7 @@
    "logo_url": "https://cdn.cse.lk/cmt/upload_logo/UGbddDeEclenRaXJ_10Dec2025111611GMT_1765365371179.png",
    "date": "18 Dec 2026",
    "published_colombo": "21 Dec 2026 08:54:45 AM Colombo time",
-   "published_iso": null,
+   "published_iso": "2026-12-21T08:54:45+05:30",
    "source_name": "Colombo Stock Exchange (PDF)",
    "source_url": "https://cdn.cse.lk/cmt/upload_report_file/3439_1797578591511.pdf",
    "paid": false
@@ -2064,7 +2216,7 @@
    "logo_url": "https://cdn.cse.lk/cmt/upload_logo/UGbddDeEclenRaXJ_10Dec2025111611GMT_1765365371179.png",
    "date": "18 Dec 2026",
    "published_colombo": "21 Dec 2026 08:53:07 AM Colombo time",
-   "published_iso": null,
+   "published_iso": "2026-12-21T08:53:07+05:30",
    "source_name": "Colombo Stock Exchange (PDF)",
    "source_url": "https://cdn.cse.lk/cmt/upload_report_file/3439_1797578508166.pdf",
    "paid": false
@@ -2108,7 +2260,7 @@
    "logo_url": "https://cdn.cse.lk/cmt/upload_logo/UGbddDeEclenRaXJ_10Dec2025111611GMT_1765365371179.png",
    "date": "18 Dec 2026",
    "published_colombo": "21 Dec 2026 08:51:34 AM Colombo time",
-   "published_iso": null,
+   "published_iso": "2026-12-21T08:51:34+05:30",
    "source_name": "Colombo Stock Exchange (PDF)",
    "source_url": "https://cdn.cse.lk/cmt/upload_report_file/3439_1797578551712.pdf",
    "paid": false
