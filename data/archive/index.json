@@ -1,10 +1,10 @@
 {
- "generated_colombo": "29 Dec 2026, 12:13 PM Colombo time",
- "total": 74,
+ "generated_colombo": "30 Dec 2026, 04:55 PM Colombo time",
+ "total": 93,
  "years": [
   {
    "year": 2026,
-   "count": 74
+   "count": 93
   }
  ],
  "months": [
@@ -13,9 +13,28 @@
    "year": 2026,
    "month_number": 12,
    "label": "December 2026",
-   "count": 74,
+   "count": 93,
    "file": "data/archive/2026-12.json",
    "ids": [
+    "cse-40607",
+    "cse-40606",
+    "cse-40605",
+    "cse-40608",
+    "cse-40603",
+    "cse-40604",
+    "cse-40599",
+    "cse-40598",
+    "cse-40587",
+    "cse-40590",
+    "cse-40597",
+    "cse-40596",
+    "cse-40595",
+    "cse-40593",
+    "cse-40592",
+    "cse-40588",
+    "cse-40589",
+    "cse-40591",
+    "cse-40586",
     "cse-40585",
     "cse-40583",
     "cse-40584",

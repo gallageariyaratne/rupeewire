@@ -1,83 +1,83 @@
 {
- "generated_colombo": "29 Dec 2026, 09:41 PM Colombo time",
+ "generated_colombo": "30 Dec 2026, 04:55 PM Colombo time",
  "months": [
   {
    "month": "2025-12",
    "file": "data/prices/2025-12.json",
    "dates": 2,
-   "symbols": 275
+   "symbols": 281
   },
   {
    "month": "2026-01",
    "file": "data/prices/2026-01.json",
    "dates": 19,
-   "symbols": 279
+   "symbols": 285
   },
   {
    "month": "2026-02",
    "file": "data/prices/2026-02.json",
    "dates": 19,
-   "symbols": 280
+   "symbols": 286
   },
   {
    "month": "2026-03",
    "file": "data/prices/2026-03.json",
    "dates": 21,
-   "symbols": 280
+   "symbols": 286
   },
   {
    "month": "2026-04",
    "file": "data/prices/2026-04.json",
    "dates": 18,
-   "symbols": 281
+   "symbols": 287
   },
   {
    "month": "2026-05",
    "file": "data/prices/2026-05.json",
    "dates": 19,
-   "symbols": 281
+   "symbols": 287
   },
   {
    "month": "2026-06",
    "file": "data/prices/2026-06.json",
    "dates": 21,
-   "symbols": 281
+   "symbols": 287
   },
   {
    "month": "2026-07",
    "file": "data/prices/2026-07.json",
    "dates": 22,
-   "symbols": 282
+   "symbols": 288
   },
   {
    "month": "2026-08",
    "file": "data/prices/2026-08.json",
    "dates": 19,
-   "symbols": 282
+   "symbols": 288
   },
   {
    "month": "2026-09",
    "file": "data/prices/2026-09.json",
    "dates": 22,
-   "symbols": 282
+   "symbols": 288
   },
   {
    "month": "2026-10",
    "file": "data/prices/2026-10.json",
    "dates": 22,
-   "symbols": 282
+   "symbols": 288
   },
   {
    "month": "2026-11",
    "file": "data/prices/2026-11.json",
    "dates": 20,
-   "symbols": 282
+   "symbols": 288
   },
   {
    "month": "2026-12",
    "file": "data/prices/2026-12.json",
-   "dates": 19,
-   "symbols": 283
+   "dates": 20,
+   "symbols": 289
   }
  ]
 }

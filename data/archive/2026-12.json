@@ -1,9 +1,1130 @@
 {
  "month": "2026-12",
  "label": "December 2026",
- "generated_colombo": "29 Dec 2026, 12:13 PM Colombo time",
- "count": 74,
+ "generated_colombo": "30 Dec 2026, 04:55 PM Colombo time",
+ "count": 93,
  "announcements": [
+  {
+   "id": "cse-40607",
+   "ticker": "CARE",
+   "company": "Printcare  PLC",
+   "company_raw": "PRINTCARE  PLC",
+   "type": "Director Dealings",
+   "category_raw": "DEALINGS BY DIRECTORS",
+   "headline": "Printcare  PLC discloses share dealings by a director",
+   "summary": "Printcare  PLC filed an announcement with the Colombo Stock Exchange on 30 Dec 2026: Dealings By Directors.",
+   "remarks": "Allotment of Shares from the Rights Issue - Relevant Interest",
+   "details": [
+    {
+     "label": "Date of announcement",
+     "value": "30 Dec 2026"
+    },
+    {
+     "label": "Announcement",
+     "value": "Allotment of Shares from the Rights Issue - Relevant Interest"
+    },
+    {
+     "label": "Ticker",
+     "value": "CARE"
+    },
+    {
+     "label": "Company",
+     "value": "PRINTCARE PLC"
+    },
+    {
+     "label": "Acc Type Rel Interest",
+     "value": "Yes"
+    },
+    {
+     "label": "Acc Type Own Acc",
+     "value": "No"
+    },
+    {
+     "label": "Director",
+     "value": "Mr. Ejaz Chatoor and Mr. Malik Fernando"
+    },
+    {
+     "label": "Related interest account",
+     "value": "Please refer attachment"
+    },
+    {
+     "label": "Date of notification",
+     "value": "30 Dec 2026"
+    }
+   ],
+   "documents": [
+    {
+     "name": "Rights Issue - Relevant Interest - 1_20261230_0001.pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Rights%20Issue%20-%20Relevant%20Interest%20-%201_20261230_0001_21501559992711640.pdf",
+     "size": 562842
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Rights%20Issue%20-%20Relevant%20Interest%20-%201_20261230_0001_21501559992711640.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/681_1259581320.jpeg",
+   "date": "30 Dec 2026",
+   "published_colombo": "30 Dec 2026, 04:47 PM Colombo time",
+   "published_iso": "2026-12-30T16:47:04+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40607",
+   "paid": false
+  },
+  {
+   "id": "cse-40606",
+   "ticker": "CARE",
+   "company": "Printcare  PLC",
+   "company_raw": "PRINTCARE  PLC",
+   "type": "Director Dealings",
+   "category_raw": "DEALINGS BY DIRECTORS",
+   "headline": "Printcare  PLC discloses share dealings by a director",
+   "summary": "Printcare  PLC filed an announcement with the Colombo Stock Exchange on 30 Dec 2026: Dealings By Directors.",
+   "remarks": "Allotment of Shares from the Rights Issue - Close Family Members",
+   "details": [
+    {
+     "label": "Date of announcement",
+     "value": "30 Dec 2026"
+    },
+    {
+     "label": "Announcement",
+     "value": "Allotment of Shares from the Rights Issue - Close Family Members"
+    },
+    {
+     "label": "Ticker",
+     "value": "CARE"
+    },
+    {
+     "label": "Company",
+     "value": "PRINTCARE PLC"
+    },
+    {
+     "label": "Acc Type Rel Interest",
+     "value": "Yes"
+    },
+    {
+     "label": "Acc Type Own Acc",
+     "value": "No"
+    },
+    {
+     "label": "Director",
+     "value": "Mr. Krishnamoorthi Ratnam Ravindran and Mr. Krishnamoorthi Rajabather Ravindran"
+    },
+    {
+     "label": "Related interest account",
+     "value": "Please refer attachment"
+    },
+    {
+     "label": "Date of notification",
+     "value": "30 Dec 2026"
+    },
+    {
+     "label": "Nature of directorship",
+     "value": "Please refer attachment"
+    }
+   ],
+   "documents": [
+    {
+     "name": "Rights Issue - Close Family Member Disclosure_20261230_0001.pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Rights%20Issue%20-%20Close%20Family%20Member%20Disclosure_20261230_0001_21498253006409060.pdf",
+     "size": 549072
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Rights%20Issue%20-%20Close%20Family%20Member%20Disclosure_20261230_0001_21498253006409060.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/681_1259581320.jpeg",
+   "date": "30 Dec 2026",
+   "published_colombo": "30 Dec 2026, 04:43 PM Colombo time",
+   "published_iso": "2026-12-30T16:43:26+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40606",
+   "paid": false
+  },
+  {
+   "id": "cse-40605",
+   "ticker": "CARE",
+   "company": "Printcare  PLC",
+   "company_raw": "PRINTCARE  PLC",
+   "type": "Director Dealings",
+   "category_raw": "DEALINGS BY DIRECTORS",
+   "headline": "Printcare  PLC discloses share dealings by a director",
+   "summary": "Printcare  PLC filed an announcement with the Colombo Stock Exchange on 30 Dec 2026: Dealings By Directors.",
+   "remarks": "Allotment of Shares from the Rights Issue - Hatton National Bank PLC/ Krishnamoorthi Rajabather Ravindran",
+   "details": [
+    {
+     "label": "Date of announcement",
+     "value": "30 Dec 2026"
+    },
+    {
+     "label": "Announcement",
+     "value": "Allotment of Shares from the Rights Issue - Hatton National Bank PLC/ Krishnamoorthi Rajabather Ravindran"
+    },
+    {
+     "label": "Ticker",
+     "value": "CARE"
+    },
+    {
+     "label": "Company",
+     "value": "PRINTCARE PLC"
+    },
+    {
+     "label": "Acc Type Rel Interest",
+     "value": "No"
+    },
+    {
+     "label": "Acc Type Own Acc",
+     "value": "Yes"
+    },
+    {
+     "label": "Director",
+     "value": "Mr. Krishnamoorthi Rajabather Ravindran"
+    },
+    {
+     "label": "Date of notification",
+     "value": "30 Dec 2026"
+    },
+    {
+     "label": "Nature of directorship",
+     "value": "Executive Director"
+    }
+   ],
+   "documents": [
+    {
+     "name": "Rights Issue - HNB Mr. Krishna Ravindran_20261230_0001.pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Rights%20Issue%20-%20HNB%20Mr.%20Krishna%20Ravindran_20261230_0001_21498021589962977.pdf",
+     "size": 487257
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Rights%20Issue%20-%20HNB%20Mr.%20Krishna%20Ravindran_20261230_0001_21498021589962977.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/681_1259581320.jpeg",
+   "date": "30 Dec 2026",
+   "published_colombo": "30 Dec 2026, 04:40 PM Colombo time",
+   "published_iso": "2026-12-30T16:40:31+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40605",
+   "paid": false
+  },
+  {
+   "id": "cse-40608",
+   "ticker": "EXT",
+   "company": "Exterminators PLC",
+   "company_raw": "EXTERMINATORS PLC",
+   "type": "Corporate Disclosures",
+   "category_raw": "OTHER",
+   "headline": "Exterminators PLC files an announcement",
+   "summary": "Exterminators PLC filed an announcement with the Colombo Stock Exchange on 30 Dec 2026: Other. Enforcement action in terms of the cse listing rules.",
+   "remarks": "ENFORCEMENT ACTION IN TERMS OF THE CSE LISTING RULES",
+   "details": [
+    {
+     "label": "Announcement",
+     "value": "ENFORCEMENT ACTION IN TERMS OF THE CSE LISTING RULES"
+    },
+    {
+     "label": "Title",
+     "value": "ENFORCEMENT ACTION IN TERMS OF THE CSE LISTING RULES"
+    },
+    {
+     "label": "Date of announcement",
+     "value": "30 Dec 2026"
+    },
+    {
+     "label": "Ticker",
+     "value": "EXT"
+    },
+    {
+     "label": "Company",
+     "value": "EXTERMINATORS PLC"
+    }
+   ],
+   "documents": [
+    {
+     "name": "Market Announcement - Exterminators PLC.pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Market%20Announcement%20-%20Exterminators%20PLC_21501967529163296.pdf",
+     "size": 218265
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Market%20Announcement%20-%20Exterminators%20PLC_21501967529163296.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/2741_1648550242.jpeg",
+   "date": "30 Dec 2026",
+   "published_colombo": "30 Dec 2026, 04:39 PM Colombo time",
+   "published_iso": "2026-12-30T16:39:13+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40608",
+   "paid": false
+  },
+  {
+   "id": "cse-40603",
+   "ticker": "CWM",
+   "company": "C. W. Mackie PLC",
+   "company_raw": "C. W. MACKIE PLC",
+   "type": "Director Dealings",
+   "category_raw": "DEALINGS BY DIRECTORS",
+   "headline": "C. W. Mackie PLC discloses share dealings by a director",
+   "summary": "C. W. Mackie PLC filed an announcement with the Colombo Stock Exchange on 30 Dec 2026: Dealings By Directors.",
+   "remarks": "C. W. Mackie PLC – Disclosure of Dealings by Director",
+   "details": [
+    {
+     "label": "Date of announcement",
+     "value": "30 Dec 2026"
+    },
+    {
+     "label": "Announcement",
+     "value": "C. W. Mackie PLC – Disclosure of Dealings by Director"
+    },
+    {
+     "label": "Ticker",
+     "value": "CWM"
+    },
+    {
+     "label": "Company",
+     "value": "C. W. MACKIE PLC"
+    },
+    {
+     "label": "Acc Type Rel Interest",
+     "value": "Yes"
+    },
+    {
+     "label": "Acc Type Own Acc",
+     "value": "No"
+    },
+    {
+     "label": "Director",
+     "value": "Dr. Thirugnanasambandar Senthilverl"
+    },
+    {
+     "label": "Related interest account",
+     "value": "Sampath Bank PLC/Senthilverl Holdings (Pvt) Ltd"
+    },
+    {
+     "label": "Date of notification",
+     "value": "30 Dec 2026"
+    },
+    {
+     "label": "Nature of directorship",
+     "value": "Non-Executive Director of C. W. Mackie PLC"
+    },
+    {
+     "label": "Director transactions 1",
+     "value": "Trans Type: Disposal; Transaction Date: 29 Dec 2026; Quantity: 23,268; Price: 32"
+    },
+    {
+     "label": "Director transactions 2",
+     "value": "Trans Type: Disposal; Transaction Date: 29 Dec 2026; Quantity: 1,681; Price: 32.1"
+    },
+    {
+     "label": "Director transactions 3",
+     "value": "Trans Type: Disposal; Transaction Date: 29 Dec 2026; Quantity: 5,725; Price: 32.2"
+    },
+    {
+     "label": "Director transactions 4",
+     "value": "Trans Type: Disposal; Transaction Date: 29 Dec 2026; Quantity: 4,230; Price: 32.3"
+    },
+    {
+     "label": "Director transactions 5",
+     "value": "Trans Type: Disposal; Transaction Date: 29 Dec 2026; Quantity: 2,921; Price: 32.4"
+    },
+    {
+     "label": "Director transactions 6",
+     "value": "Trans Type: Disposal; Transaction Date: 29 Dec 2026; Quantity: 610; Price: 32.5"
+    },
+    {
+     "label": "Director transactions 7",
+     "value": "Trans Type: Disposal; Transaction Date: 29 Dec 2026; Quantity: 500; Price: 32.6"
+    }
+   ],
+   "documents": [
+    {
+     "name": "Letter to CSE.pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Letter%20to%20CSE_21491196884551445.pdf",
+     "size": 33579
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Letter%20to%20CSE_21491196884551445.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/765_1601449476.jpeg",
+   "date": "30 Dec 2026",
+   "published_colombo": "30 Dec 2026, 04:01 PM Colombo time",
+   "published_iso": "2026-12-30T16:01:46+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40603",
+   "paid": false
+  },
+  {
+   "id": "cse-40604",
+   "ticker": "CARE",
+   "company": "Printcare  PLC",
+   "company_raw": "PRINTCARE  PLC",
+   "type": "Director Dealings",
+   "category_raw": "DEALINGS BY DIRECTORS",
+   "headline": "Printcare  PLC discloses share dealings by a director",
+   "summary": "Printcare  PLC filed an announcement with the Colombo Stock Exchange on 30 Dec 2026: Dealings By Directors.",
+   "remarks": "Allotment of shares from the Rights Issue - Mr. A. N. Esufally (Joint Account)",
+   "details": [
+    {
+     "label": "Date of announcement",
+     "value": "30 Dec 2026"
+    },
+    {
+     "label": "Announcement",
+     "value": "Allotment of shares from the Rights Issue - Mr. A. N. Esufally (Joint Account)"
+    },
+    {
+     "label": "Ticker",
+     "value": "CARE"
+    },
+    {
+     "label": "Company",
+     "value": "PRINTCARE PLC"
+    },
+    {
+     "label": "Acc Type Rel Interest",
+     "value": "No"
+    },
+    {
+     "label": "Acc Type Own Acc",
+     "value": "Yes"
+    },
+    {
+     "label": "Director",
+     "value": "Mr. Abbasally Nuruddin Esufally"
+    },
+    {
+     "label": "Date of notification",
+     "value": "30 Dec 2026"
+    },
+    {
+     "label": "Nature of directorship",
+     "value": "Chairman"
+    }
+   ],
+   "documents": [
+    {
+     "name": "Rights Issue - Mr. Esufally joint_20261230_0001.pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Rights%20Issue%20-%20Mr.%20Esufally%20joint_20261230_0001_21497863328976724.pdf",
+     "size": 473182
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Rights%20Issue%20-%20Mr.%20Esufally%20joint_20261230_0001_21497863328976724.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/681_1259581320.jpeg",
+   "date": "30 Dec 2026",
+   "published_colombo": "30 Dec 2026, 03:44 PM Colombo time",
+   "published_iso": "2026-12-30T15:44:45+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40604",
+   "paid": false
+  },
+  {
+   "id": "cse-40599",
+   "ticker": "CARE",
+   "company": "Printcare  PLC",
+   "company_raw": "PRINTCARE  PLC",
+   "type": "Director Dealings",
+   "category_raw": "DEALINGS BY DIRECTORS",
+   "headline": "Printcare  PLC discloses share dealings by a director",
+   "summary": "Printcare  PLC filed an announcement with the Colombo Stock Exchange on 30 Dec 2026: Dealings By Directors.",
+   "remarks": "Allotment of Shares from the Rights Issue 2026",
+   "details": [
+    {
+     "label": "Date of announcement",
+     "value": "30 Dec 2026"
+    },
+    {
+     "label": "Announcement",
+     "value": "Allotment of Shares from the Rights Issue 2026"
+    },
+    {
+     "label": "Ticker",
+     "value": "CARE"
+    },
+    {
+     "label": "Company",
+     "value": "PRINTCARE PLC"
+    },
+    {
+     "label": "Acc Type Rel Interest",
+     "value": "No"
+    },
+    {
+     "label": "Acc Type Own Acc",
+     "value": "Yes"
+    },
+    {
+     "label": "Director",
+     "value": "Mr. Krishnamoorthi Ratnam Ravindran, Mr. Dayasiri Warnakulasooriya , Mr. Ejaz Chatoor & Mr. Krishnamoorthi Rajabather Ravindran"
+    },
+    {
+     "label": "Date of notification",
+     "value": "30 Dec 2026"
+    },
+    {
+     "label": "Nature of directorship",
+     "value": "Please refer attachment"
+    }
+   ],
+   "documents": [
+    {
+     "name": "Allotment of Shares to Directors - Rights Issue 2026.pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Allotment%20of%20Shares%20to%20Directors%20-%20Rights%20Issue%202026_21486545819819576.pdf",
+     "size": 496607
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Allotment%20of%20Shares%20to%20Directors%20-%20Rights%20Issue%202026_21486545819819576.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/681_1259581320.jpeg",
+   "date": "30 Dec 2026",
+   "published_colombo": "30 Dec 2026, 02:06 PM Colombo time",
+   "published_iso": "2026-12-30T14:06:15+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40599",
+   "paid": false
+  },
+  {
+   "id": "cse-40598",
+   "ticker": "PABC",
+   "company": "Pan Asia Banking Corporation PLC",
+   "company_raw": "PAN ASIA BANKING CORPORATION PLC",
+   "type": "Rights and Debentures",
+   "category_raw": "DEBENTURE ISSUE(BASIS OF ALLOTMENT)",
+   "headline": "Pan Asia Banking Corporation PLC files an announcement",
+   "summary": "Pan Asia Banking Corporation PLC filed an announcement with the Colombo Stock Exchange on 30 Dec 2026: Debenture Issue(Basis Of Allotment).",
+   "remarks": "Pan Asia Banking Corporation PLC - Debenture Issue 2026 Basis of Allotment ",
+   "details": [
+    {
+     "label": "Announcement",
+     "value": "Pan Asia Banking Corporation PLC - Debenture Issue 2026 Basis of Allotment"
+    },
+    {
+     "label": "Title",
+     "value": "DEBENTURE ISSUE(BASIS OF ALLOTMENT)"
+    },
+    {
+     "label": "Date of announcement",
+     "value": "30 Dec 2026"
+    },
+    {
+     "label": "Ticker",
+     "value": "PABC"
+    },
+    {
+     "label": "Company",
+     "value": "PAN ASIA BANKING CORPORATION PLC"
+    }
+   ],
+   "documents": [
+    {
+     "name": "Basis of Allotment Letter.pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Basis%20of%20Allotment%20Letter_21484099990134540.pdf",
+     "size": 743402
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Basis%20of%20Allotment%20Letter_21484099990134540.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/388_1601462524.jpeg",
+   "date": "30 Dec 2026",
+   "published_colombo": "30 Dec 2026, 01:11 PM Colombo time",
+   "published_iso": "2026-12-30T13:11:56+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40598",
+   "paid": false
+  },
+  {
+   "id": "cse-40587",
+   "ticker": "BERU",
+   "company": "Beruwala Resorts PLC",
+   "company_raw": "BERUWALA RESORTS PLC",
+   "type": "Deals and Acquisitions",
+   "category_raw": "RELATED PARTY TRANSACTION",
+   "headline": "Beruwala Resorts PLC discloses a related party transaction",
+   "summary": "Beruwala Resorts PLC filed an announcement with the Colombo Stock Exchange on 29 Dec 2026: Related Party Transaction.",
+   "remarks": "Related Party Transaction",
+   "details": [
+    {
+     "label": "Announcement",
+     "value": "Related Party Transaction"
+    },
+    {
+     "label": "Title",
+     "value": "RELATED PARTY TRANSACTION"
+    },
+    {
+     "label": "Date of announcement",
+     "value": "29 Dec 2026"
+    },
+    {
+     "label": "Ticker",
+     "value": "BERU"
+    },
+    {
+     "label": "Company",
+     "value": "BERUWALA RESORTS PLC"
+    }
+   ],
+   "documents": [
+    {
+     "name": "29.12.2026 - Related Party Transactions.pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/29.12.2026%20-%20Related%20Party%20Transactions_21413012394513933.pdf",
+     "size": 351667
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/29.12.2026%20-%20Related%20Party%20Transactions_21413012394513933.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/1201_1346313886.jpeg",
+   "date": "29 Dec 2026",
+   "published_colombo": "30 Dec 2026, 12:08 PM Colombo time",
+   "published_iso": "2026-12-30T12:08:25+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40587",
+   "paid": false
+  },
+  {
+   "id": "cse-40590",
+   "ticker": "FVH",
+   "company": "Falcon Valley Hydro Limited",
+   "company_raw": "FALCON VALLEY HYDRO LIMITED",
+   "type": "Corporate Disclosures",
+   "category_raw": "CHANGE OF COMPANY NAME",
+   "headline": "Falcon Valley Hydro Limited files an announcement",
+   "summary": "Falcon Valley Hydro Limited filed an announcement with the Colombo Stock Exchange on 30 Dec 2026: Change Of Company Name.",
+   "remarks": "Change of name",
+   "details": [
+    {
+     "label": "Date of announcement",
+     "value": "30 Dec 2026"
+    },
+    {
+     "label": "Announcement",
+     "value": "Change of name"
+    },
+    {
+     "label": "Ticker",
+     "value": "FVH"
+    },
+    {
+     "label": "Company",
+     "value": "FALCON VALLEY HYDRO LIMITED"
+    },
+    {
+     "label": "Current Name",
+     "value": "Falcon Valley Hydro Limited"
+    },
+    {
+     "label": "New Name",
+     "value": "Falcon Valley Hydro PLC"
+    },
+    {
+     "label": "Effective Date",
+     "value": "22 Dec 2026"
+    }
+   ],
+   "documents": [
+    {
+     "name": "Falcon status chng to CSE Dec 26.pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Falcon%20status%20chng%20to%20CSE%20Dec%2026_21475973915958768.pdf",
+     "size": 308827
+    },
+    {
+     "name": "Falcon F4 status chnge Dec 26.pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Falcon%20F4%20status%20chnge%20Dec%2026_21475974002062346.pdf",
+     "size": 875368
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Falcon%20status%20chng%20to%20CSE%20Dec%2026_21475973915958768.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/W9wYQwWDTUdRtCkX_13Nov2026101920GMT_1794565160471.jpeg",
+   "date": "30 Dec 2026",
+   "published_colombo": "30 Dec 2026, 12:00 PM Colombo time",
+   "published_iso": "2026-12-30T12:00:01+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40590",
+   "paid": false
+  },
+  {
+   "id": "cse-40597",
+   "ticker": "COOP",
+   "company": "Co-operative Insurance Company PLC",
+   "company_raw": "CO-OPERATIVE INSURANCE COMPANY PLC",
+   "type": "Trading Halts",
+   "category_raw": "TRADING HALT LIFTED",
+   "headline": "Co-operative Insurance Company PLC trading halt is lifted",
+   "summary": "Co-operative Insurance Company PLC filed an announcement with the Colombo Stock Exchange on 30 Dec 2026: Trading Halt Lifted.",
+   "remarks": "The disclosure has been published on the CSE website. Please note the below trading sessions for COOP.N0000. Auction session will be from 11.20 a.m to 11.35 a.m. Regular Trading session will commence at 11.35 a.m.",
+   "details": [
+    {
+     "label": "Announcement",
+     "value": "The disclosure has been published on the CSE website. Please note the below trading sessions for COOP.N0000. Auction session will be from 11.20 a.m to 11.35 a.m. Regular Trading session will commence at 11.35 a.m."
+    },
+    {
+     "label": "Title",
+     "value": "TRADING HALT LIFTED"
+    },
+    {
+     "label": "Date of announcement",
+     "value": "30 Dec 2026"
+    },
+    {
+     "label": "Ticker",
+     "value": "COOP"
+    },
+    {
+     "label": "Company",
+     "value": "CO-OPERATIVE INSURANCE COMPANY PLC"
+    }
+   ],
+   "documents": [],
+   "document_url": null,
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/2692_1640837641.jpeg",
+   "date": "30 Dec 2026",
+   "published_colombo": "30 Dec 2026, 11:12 AM Colombo time",
+   "published_iso": "2026-12-30T11:12:53+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40597",
+   "paid": false
+  },
+  {
+   "id": "cse-40596",
+   "ticker": "COOP",
+   "company": "Co-operative Insurance Company PLC",
+   "company_raw": "CO-OPERATIVE INSURANCE COMPANY PLC",
+   "type": "Dividends",
+   "category_raw": "CASH DIVIDEND",
+   "headline": "Co-operative Insurance Company PLC declares a cash dividend",
+   "summary": "Co-operative Insurance Company PLC filed an announcement with the Colombo Stock Exchange on 30 Dec 2026: Cash Dividend.",
+   "remarks": "Receipt of IRCSL Approval and Board decision on the proposed final dividend for the financial year ended 31st December 2024",
+   "details": [
+    {
+     "label": "Date of announcement",
+     "value": "30 Dec 2026"
+    },
+    {
+     "label": "Announcement",
+     "value": "Receipt of IRCSL Approval and Board decision on the proposed final dividend for the financial year ended 31st December 2024"
+    },
+    {
+     "label": "Ticker",
+     "value": "COOP"
+    },
+    {
+     "label": "Company",
+     "value": "CO-OPERATIVE INSURANCE COMPANY PLC"
+    },
+    {
+     "label": "Date Of Initial Announcement",
+     "value": "05 Jun 2025"
+    },
+    {
+     "label": "Voting Share",
+     "value": "Yes"
+    },
+    {
+     "label": "None Voting Share",
+     "value": "No"
+    },
+    {
+     "label": "Voting Div Per Share",
+     "value": "0.05"
+    },
+    {
+     "label": "Non Voting Div Per Share",
+     "value": "0"
+    },
+    {
+     "label": "Type First Int",
+     "value": "No"
+    },
+    {
+     "label": "Type Second Int",
+     "value": "No"
+    },
+    {
+     "label": "Type Third Int",
+     "value": "No"
+    },
+    {
+     "label": "Type Fourth Int",
+     "value": "No"
+    },
+    {
+     "label": "Type Final Int",
+     "value": "No"
+    },
+    {
+     "label": "First And Final",
+     "value": "No"
+    },
+    {
+     "label": "Final Dividend",
+     "value": "Yes"
+    },
+    {
+     "label": "Type Other",
+     "value": "No"
+    },
+    {
+     "label": "Financial Year",
+     "value": "31st December 2024"
+    },
+    {
+     "label": "Shr Holder Approval",
+     "value": "R"
+    },
+    {
+     "label": "Agm",
+     "value": "30 Jan 2027"
+    },
+    {
+     "label": "XD date",
+     "value": "01 Feb 2027"
+    },
+    {
+     "label": "Payment",
+     "value": "08 Feb 2027"
+    },
+    {
+     "label": "Share Transfer Book",
+     "value": "O"
+    },
+    {
+     "label": "Record date",
+     "value": "1,801,506,600,000"
+    }
+   ],
+   "documents": [
+    {
+     "name": "Disclousure_0001.pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Disclousure_0001_21480933440540321.pdf",
+     "size": 432851
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Disclousure_0001_21480933440540321.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/2692_1640837641.jpeg",
+   "date": "30 Dec 2026",
+   "published_colombo": "30 Dec 2026, 11:04 AM Colombo time",
+   "published_iso": "2026-12-30T11:04:50+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40596",
+   "paid": false
+  },
+  {
+   "id": "cse-40595",
+   "ticker": "COOP",
+   "company": "Co-operative Insurance Company PLC",
+   "company_raw": "CO-OPERATIVE INSURANCE COMPANY PLC",
+   "type": "Trading Halts",
+   "category_raw": "TRADING HALTED",
+   "headline": "Co-operative Insurance Company PLC trading is halted",
+   "summary": "Co-operative Insurance Company PLC filed an announcement with the Colombo Stock Exchange on 30 Dec 2026: Trading Halted.",
+   "remarks": "Please note that the trading of COOP.N0000 has been halted pending disclosure.",
+   "details": [
+    {
+     "label": "Announcement",
+     "value": "Please note that the trading of COOP.N0000 has been halted pending disclosure."
+    },
+    {
+     "label": "Title",
+     "value": "TRADING HALTED"
+    },
+    {
+     "label": "Date of announcement",
+     "value": "30 Dec 2026"
+    },
+    {
+     "label": "Ticker",
+     "value": "COOP"
+    },
+    {
+     "label": "Company",
+     "value": "CO-OPERATIVE INSURANCE COMPANY PLC"
+    }
+   ],
+   "documents": [],
+   "document_url": null,
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/2692_1640837641.jpeg",
+   "date": "30 Dec 2026",
+   "published_colombo": "30 Dec 2026, 10:06 AM Colombo time",
+   "published_iso": "2026-12-30T10:06:55+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40595",
+   "paid": false
+  },
+  {
+   "id": "cse-40593",
+   "ticker": "CRL",
+   "company": "Softlogic Finance PLC",
+   "company_raw": "SOFTLOGIC FINANCE PLC",
+   "type": "Corporate Disclosures",
+   "category_raw": "NOTIFICATION ON THE LISTING OF SHARES",
+   "headline": "Softlogic Finance PLC files an announcement",
+   "summary": "Softlogic Finance PLC filed an announcement with the Colombo Stock Exchange on 30 Dec 2026: Notification On The Listing Of Shares.",
+   "remarks": "Softlogic Finance PLC (“COMPANY”) – RIGHTS ISSUE 2026",
+   "details": [
+    {
+     "label": "Announcement",
+     "value": "Softlogic Finance PLC (“COMPANY”) – RIGHTS ISSUE 2026"
+    },
+    {
+     "label": "Title",
+     "value": "NOTIFICATION ON THE LISTING OF SHARES"
+    },
+    {
+     "label": "Date of announcement",
+     "value": "30 Dec 2026"
+    },
+    {
+     "label": "Ticker",
+     "value": "CRL"
+    },
+    {
+     "label": "Company",
+     "value": "SOFTLOGIC FINANCE PLC"
+    }
+   ],
+   "documents": [
+    {
+     "name": "Listing Notification.pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Listing%20Notification_21476839071323057.pdf",
+     "size": 309391
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Listing%20Notification_21476839071323057.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/0WEOnw7dF6Ge7OLA_21Jul2026055520GMT_1784613320628.png",
+   "date": "30 Dec 2026",
+   "published_colombo": "30 Dec 2026, 09:43 AM Colombo time",
+   "published_iso": "2026-12-30T09:43:26+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40593",
+   "paid": false
+  },
+  {
+   "id": "cse-40592",
+   "ticker": "MBSL",
+   "company": "Merchant Bank of Sri Lanka & Finance PLC",
+   "company_raw": "MERCHANT BANK OF SRI LANKA & FINANCE PLC",
+   "type": "Rights and Debentures",
+   "category_raw": "DEBENTURE ISSUE",
+   "headline": "Merchant Bank of Sri Lanka & Finance PLC announces a debenture issue",
+   "summary": "Merchant Bank of Sri Lanka & Finance PLC filed an announcement with the Colombo Stock Exchange on 30 Dec 2026: Debenture Issue.",
+   "remarks": "Merchant Bank of Sri Lanka & Finance PLC – Debenture Issue 2026",
+   "details": [
+    {
+     "label": "Announcement",
+     "value": "Merchant Bank of Sri Lanka & Finance PLC – Debenture Issue 2026"
+    },
+    {
+     "label": "Title",
+     "value": "DEBENTURE ISSUE"
+    },
+    {
+     "label": "Date of announcement",
+     "value": "30 Dec 2026"
+    },
+    {
+     "label": "Ticker",
+     "value": "MBSL"
+    },
+    {
+     "label": "Company",
+     "value": "MERCHANT BANK OF SRI LANKA & FINANCE PLC"
+    }
+   ],
+   "documents": [
+    {
+     "name": "2026.12.30 - Debenture Subscription Doc.pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/2026.12.30%20-%20Debenture%20Subscription%20Doc_21474202171263183.pdf",
+     "size": 236265
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/2026.12.30%20-%20Debenture%20Subscription%20Doc_21474202171263183.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/380_1601462338.jpeg",
+   "date": "30 Dec 2026",
+   "published_colombo": "30 Dec 2026, 09:13 AM Colombo time",
+   "published_iso": "2026-12-30T09:13:45+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40592",
+   "paid": false
+  },
+  {
+   "id": "cse-40588",
+   "ticker": "TSML",
+   "company": "Tea Smallholder Factories PLC",
+   "company_raw": "TEA SMALLHOLDER FACTORIES PLC",
+   "type": "Deals and Acquisitions",
+   "category_raw": "CORPORATE DISCLOSURE",
+   "headline": "Tea Smallholder Factories PLC: Acquisition of 1,971,082 ordinary voting shares of tea smallholder factories plc by udapussellawa plantations plc",
+   "summary": "Tea Smallholder Factories PLC filed an announcement with the Colombo Stock Exchange on 29 Dec 2026: Corporate Disclosure. Acquisition of 1,971,082 ordinary voting shares of tea smallholder factories plc by udapussellawa plantations plc.",
+   "remarks": "ACQUISITION OF 1,971,082 ORDINARY VOTING SHARES OF TEA SMALLHOLDER FACTORIES PLC BY UDAPUSSELLAWA PLANTATIONS PLC",
+   "details": [
+    {
+     "label": "Announcement",
+     "value": "ACQUISITION OF 1,971,082 ORDINARY VOTING SHARES OF TEA SMALLHOLDER FACTORIES PLC BY UDAPUSSELLAWA PLANTATIONS PLC"
+    },
+    {
+     "label": "Title",
+     "value": "CORPORATE DISCLOSURE"
+    },
+    {
+     "label": "Date of announcement",
+     "value": "29 Dec 2026"
+    },
+    {
+     "label": "Ticker",
+     "value": "TSML"
+    },
+    {
+     "label": "Company",
+     "value": "TEA SMALLHOLDER FACTORIES PLC"
+    }
+   ],
+   "documents": [
+    {
+     "name": "8. CSE Corp Disclosure UPL Purchase of TSML Shares.pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/8.%20CSE%20Corp%20Disclosure%20UPL%20Purchase%20of%20TSML%20Shares_21421746286248709.pdf",
+     "size": 239949
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/8.%20CSE%20Corp%20Disclosure%20UPL%20Purchase%20of%20TSML%20Shares_21421746286248709.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/490_1192178811.gif",
+   "date": "29 Dec 2026",
+   "published_colombo": "30 Dec 2026, 09:03 AM Colombo time",
+   "published_iso": "2026-12-30T09:03:17+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40588",
+   "paid": false
+  },
+  {
+   "id": "cse-40589",
+   "ticker": "TESS",
+   "company": "Tess Agro PLC",
+   "company_raw": "TESS AGRO PLC",
+   "type": "Corporate Disclosures",
+   "category_raw": "CORPORATE DISCLOSURE",
+   "headline": "Tess Agro PLC: Unusual Trading Activity in the securities of Tess Agro PLC (TESS.N0000 & TESS.X0000)",
+   "summary": "Tess Agro PLC filed an announcement with the Colombo Stock Exchange on 30 Dec 2026: Corporate Disclosure. Unusual Trading Activity in the securities of Tess Agro PLC (TESS.N0000 & TESS.X0000).",
+   "remarks": "Unusual Trading Activity in the securities of Tess Agro PLC (TESS.N0000 & TESS.X0000)",
+   "details": [
+    {
+     "label": "Announcement",
+     "value": "Unusual Trading Activity in the securities of Tess Agro PLC (TESS.N0000 & TESS.X0000)"
+    },
+    {
+     "label": "Title",
+     "value": "CORPORATE DISCLOSURE"
+    },
+    {
+     "label": "Date of announcement",
+     "value": "30 Dec 2026"
+    },
+    {
+     "label": "Ticker",
+     "value": "TESS"
+    },
+    {
+     "label": "Company",
+     "value": "TESS AGRO PLC"
+    }
+   ],
+   "documents": [
+    {
+     "name": "cse disclosure 30th Dec.pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/cse%20disclosure%2030th%20Dec_21473683952976448.pdf",
+     "size": 388967
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/cse%20disclosure%2030th%20Dec_21473683952976448.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/781_1601463701.jpeg",
+   "date": "30 Dec 2026",
+   "published_colombo": "30 Dec 2026, 08:59 AM Colombo time",
+   "published_iso": "2026-12-30T08:59:20+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40589",
+   "paid": false
+  },
+  {
+   "id": "cse-40591",
+   "ticker": "CARE",
+   "company": "Printcare  PLC",
+   "company_raw": "PRINTCARE  PLC",
+   "type": "Corporate Disclosures",
+   "category_raw": "NOTIFICATION ON THE LISTING OF SHARES",
+   "headline": "Printcare  PLC files an announcement",
+   "summary": "Printcare  PLC filed an announcement with the Colombo Stock Exchange on 30 Dec 2026: Notification On The Listing Of Shares.",
+   "remarks": "PRINTCARE PLC (“COMPANY”) – RIGHTS ISSUE 2026",
+   "details": [
+    {
+     "label": "Announcement",
+     "value": "PRINTCARE PLC (“COMPANY”) – RIGHTS ISSUE 2026"
+    },
+    {
+     "label": "Title",
+     "value": "NOTIFICATION ON THE LISTING OF SHARES"
+    },
+    {
+     "label": "Date of announcement",
+     "value": "30 Dec 2026"
+    },
+    {
+     "label": "Ticker",
+     "value": "CARE"
+    },
+    {
+     "label": "Company",
+     "value": "PRINTCARE PLC"
+    }
+   ],
+   "documents": [
+    {
+     "name": "Listing Notification - PrintCare PLC.pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Listing%20Notification%20-%20PrintCare%20PLC_21473883499294601.pdf",
+     "size": 305669
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Listing%20Notification%20-%20PrintCare%20PLC_21473883499294601.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/681_1259581320.jpeg",
+   "date": "30 Dec 2026",
+   "published_colombo": "30 Dec 2026, 08:57 AM Colombo time",
+   "published_iso": "2026-12-30T08:57:08+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40591",
+   "paid": false
+  },
+  {
+   "id": "cse-40586",
+   "ticker": "PABC",
+   "company": "Pan Asia Banking Corporation PLC",
+   "company_raw": "PAN ASIA BANKING CORPORATION PLC",
+   "type": "Rights and Debentures",
+   "category_raw": "DEBENTURE ISSUE",
+   "headline": "Pan Asia Banking Corporation PLC announces a debenture issue",
+   "summary": "Pan Asia Banking Corporation PLC filed an announcement with the Colombo Stock Exchange on 29 Dec 2026: Debenture Issue.",
+   "remarks": "Pan Asia Banking Corporation PLC - Debenture Issue 2026 Final Figures ",
+   "details": [
+    {
+     "label": "Announcement",
+     "value": "Pan Asia Banking Corporation PLC - Debenture Issue 2026 Final Figures"
+    },
+    {
+     "label": "Title",
+     "value": "DEBENTURE ISSUE"
+    },
+    {
+     "label": "Date of announcement",
+     "value": "29 Dec 2026"
+    },
+    {
+     "label": "Ticker",
+     "value": "PABC"
+    },
+    {
+     "label": "Company",
+     "value": "PAN ASIA BANKING CORPORATION PLC"
+    }
+   ],
+   "documents": [
+    {
+     "name": "Final Figures Letter.pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Final%20Figures%20Letter_21411226139457466.pdf",
+     "size": 679970
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Final%20Figures%20Letter_21411226139457466.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/388_1601462524.jpeg",
+   "date": "29 Dec 2026",
+   "published_colombo": "30 Dec 2026, 08:54 AM Colombo time",
+   "published_iso": "2026-12-30T08:54:51+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40586",
+   "paid": false
+  },
   {
    "id": "cse-40585",
    "ticker": "MBSL",
