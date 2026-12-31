@@ -1,9 +1,1861 @@
 {
  "month": "2026-12",
  "label": "December 2026",
- "generated_colombo": "30 Dec 2026, 04:55 PM Colombo time",
- "count": 93,
+ "generated_colombo": "31 Dec 2026, 05:14 PM Colombo time",
+ "count": 121,
  "announcements": [
+  {
+   "id": "cse-40642",
+   "ticker": "BREW",
+   "company": "Ceylon Beverage Holdings PLC",
+   "company_raw": "CEYLON BEVERAGE HOLDINGS PLC",
+   "type": "Board Changes",
+   "category_raw": "RESIGNATION OF DIRECTORS",
+   "headline": "Ceylon Beverage Holdings PLC announces a director resignation",
+   "summary": "Ceylon Beverage Holdings PLC filed an announcement with the Colombo Stock Exchange on 31 Dec 2026: Resignation Of Directors.",
+   "remarks": "CEYLON BEVERAGE HOLDINGS PLC - RESIGNATION OF MR. AMITHA SAKTHA AMARATUNGA – INDEPENDENT NON-EXECUTIVE DIRECTOR",
+   "details": [
+    {
+     "label": "Date of announcement",
+     "value": "31 Dec 2026"
+    },
+    {
+     "label": "Announcement",
+     "value": "CEYLON BEVERAGE HOLDINGS PLC - RESIGNATION OF MR. AMITHA SAKTHA AMARATUNGA – INDEPENDENT NON-EXECUTIVE DIRECTOR"
+    },
+    {
+     "label": "Ticker",
+     "value": "BREW"
+    },
+    {
+     "label": "Company",
+     "value": "CEYLON BEVERAGE HOLDINGS PLC"
+    },
+    {
+     "label": "Director resigned",
+     "value": "Dir Name: MR. AMITHA SAKTHA AMARATUNGA; Nature of directorship: INDEPENDENT NON-EXECUTIVE DIRECTOR; Effective Date: 31 Dec 2026"
+    }
+   ],
+   "documents": [
+    {
+     "name": "CBH -  CSE Announcement - Resignation of Mr. A. S. Amaratunga.pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/CBH%20-%20%20CSE%20Announcement%20-%20Resignation%20of%20Mr.%20A.%20S.%20Amaratunga_21589429128377179.pdf",
+     "size": 470722
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/CBH%20-%20%20CSE%20Announcement%20-%20Resignation%20of%20Mr.%20A.%20S.%20Amaratunga_21589429128377179.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/bM7G579aV6bWSW5j_8Jul2026050307GMT_1783486987761.png",
+   "date": "31 Dec 2026",
+   "published_colombo": "31 Dec 2026, 05:08 PM Colombo time",
+   "published_iso": "2026-12-31T17:08:18+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40642",
+   "paid": false
+  },
+  {
+   "id": "cse-40635",
+   "ticker": "PEG",
+   "company": "Pegasus Hotels of Ceylon PLC",
+   "company_raw": "PEGASUS HOTELS OF CEYLON PLC",
+   "type": "Corporate Disclosures",
+   "category_raw": "CORPORATE DISCLOSURE",
+   "headline": "Pegasus Hotels of Ceylon PLC: Pegasus hotels of ceylon plc - reclassification of mr. a. s. amaratunga as a non-executive director",
+   "summary": "Pegasus Hotels of Ceylon PLC filed an announcement with the Colombo Stock Exchange on 31 Dec 2026: Corporate Disclosure. Pegasus hotels of ceylon plc - reclassification of mr. a. s. amaratunga as a non-executive director.",
+   "remarks": "PEGASUS HOTELS OF CEYLON PLC - RECLASSIFICATION OF MR. A. S. AMARATUNGA AS A NON-EXECUTIVE DIRECTOR",
+   "details": [
+    {
+     "label": "Announcement",
+     "value": "PEGASUS HOTELS OF CEYLON PLC - RECLASSIFICATION OF MR. A. S. AMARATUNGA AS A NON-EXECUTIVE DIRECTOR"
+    },
+    {
+     "label": "Title",
+     "value": "CORPORATE DISCLOSURE"
+    },
+    {
+     "label": "Date of announcement",
+     "value": "31 Dec 2026"
+    },
+    {
+     "label": "Ticker",
+     "value": "PEG"
+    },
+    {
+     "label": "Company",
+     "value": "PEGASUS HOTELS OF CEYLON PLC"
+    }
+   ],
+   "documents": [
+    {
+     "name": "PEG -  CSE Announcement - Reclassification of Mr. A. S. Amaratunga.pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/PEG%20-%20%20CSE%20Announcement%20-%20Reclassification%20of%20Mr.%20A.%20S.%20Amaratunga_21587288526192300.pdf",
+     "size": 403542
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/PEG%20-%20%20CSE%20Announcement%20-%20Reclassification%20of%20Mr.%20A.%20S.%20Amaratunga_21587288526192300.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/H0UKYIp7DUCwkuxJ_13Mar2026060036GMT_1773381636463.png",
+   "date": "31 Dec 2026",
+   "published_colombo": "31 Dec 2026, 05:04 PM Colombo time",
+   "published_iso": "2026-12-31T17:04:06+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40635",
+   "paid": false
+  },
+  {
+   "id": "cse-40634",
+   "ticker": "ETWO",
+   "company": "Equity Two PLC",
+   "company_raw": "EQUITY TWO PLC",
+   "type": "Corporate Disclosures",
+   "category_raw": "CORPORATE DISCLOSURE",
+   "headline": "Equity Two PLC: Equity two plc - reclassification of mr. a. s. amaratunga as a non-executive director",
+   "summary": "Equity Two PLC filed an announcement with the Colombo Stock Exchange on 31 Dec 2026: Corporate Disclosure. Equity two plc - reclassification of mr. a. s. amaratunga as a non-executive director.",
+   "remarks": "EQUITY TWO PLC - RECLASSIFICATION OF MR. A. S. AMARATUNGA AS A NON-EXECUTIVE DIRECTOR",
+   "details": [
+    {
+     "label": "Announcement",
+     "value": "EQUITY TWO PLC - RECLASSIFICATION OF MR. A. S. AMARATUNGA AS A NON-EXECUTIVE DIRECTOR"
+    },
+    {
+     "label": "Title",
+     "value": "CORPORATE DISCLOSURE"
+    },
+    {
+     "label": "Date of announcement",
+     "value": "31 Dec 2026"
+    },
+    {
+     "label": "Ticker",
+     "value": "ETWO"
+    },
+    {
+     "label": "Company",
+     "value": "EQUITY TWO PLC"
+    }
+   ],
+   "documents": [
+    {
+     "name": "EQ2 - CSE Announcement - Reclassification of Mr. A. S. Amaratunga.pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/EQ2%20-%20CSE%20Announcement%20-%20Reclassification%20of%20Mr.%20A.%20S.%20Amaratunga_21587187768820671.pdf",
+     "size": 392966
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/EQ2%20-%20CSE%20Announcement%20-%20Reclassification%20of%20Mr.%20A.%20S.%20Amaratunga_21587187768820671.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/iSWpV4qdq3xakQoB_8Jul2026051730GMT_1783487850992.png",
+   "date": "31 Dec 2026",
+   "published_colombo": "31 Dec 2026, 05:01 PM Colombo time",
+   "published_iso": "2026-12-31T17:01:08+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40634",
+   "paid": false
+  },
+  {
+   "id": "cse-40637",
+   "ticker": "CINV",
+   "company": "Ceylon Investment PLC",
+   "company_raw": "CEYLON INVESTMENT PLC",
+   "type": "Corporate Disclosures",
+   "category_raw": "CORPORATE DISCLOSURE",
+   "headline": "Ceylon Investment PLC: Ceylon investment plc - reclassification of mr. a. s. amaratunga as a non-executive director",
+   "summary": "Ceylon Investment PLC filed an announcement with the Colombo Stock Exchange on 31 Dec 2026: Corporate Disclosure. Ceylon investment plc - reclassification of mr. a. s. amaratunga as a non-executive director.",
+   "remarks": "CEYLON INVESTMENT PLC - RECLASSIFICATION OF MR. A. S. AMARATUNGA AS A NON-EXECUTIVE DIRECTOR",
+   "details": [
+    {
+     "label": "Announcement",
+     "value": "CEYLON INVESTMENT PLC - RECLASSIFICATION OF MR. A. S. AMARATUNGA AS A NON-EXECUTIVE DIRECTOR"
+    },
+    {
+     "label": "Title",
+     "value": "CORPORATE DISCLOSURE"
+    },
+    {
+     "label": "Date of announcement",
+     "value": "31 Dec 2026"
+    },
+    {
+     "label": "Ticker",
+     "value": "CINV"
+    },
+    {
+     "label": "Company",
+     "value": "CEYLON INVESTMENT PLC"
+    }
+   ],
+   "documents": [
+    {
+     "name": "CINV - CSE Announcement - Reclassification of Mr. A. S. Amaratunga.pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/CINV%20-%20CSE%20Announcement%20-%20Reclassification%20of%20Mr.%20A.%20S.%20Amaratunga_21588026008271272.pdf",
+     "size": 845468
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/CINV%20-%20CSE%20Announcement%20-%20Reclassification%20of%20Mr.%20A.%20S.%20Amaratunga_21588026008271272.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/OBJMVCq0YaEpJ0bc_8Jul2026051556GMT_1783487756226.png",
+   "date": "31 Dec 2026",
+   "published_colombo": "31 Dec 2026, 04:58 PM Colombo time",
+   "published_iso": "2026-12-31T16:58:19+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40637",
+   "paid": false
+  },
+  {
+   "id": "cse-40641",
+   "ticker": "CARS",
+   "company": "Carson Cumberbatch PLC",
+   "company_raw": "CARSON CUMBERBATCH PLC",
+   "type": "Corporate Disclosures",
+   "category_raw": "CORPORATE DISCLOSURE",
+   "headline": "Carson Cumberbatch PLC: Carson cumberbatch plc - reclassification of mr. a. s. amaratunga as a non-executive director",
+   "summary": "Carson Cumberbatch PLC filed an announcement with the Colombo Stock Exchange on 31 Dec 2026: Corporate Disclosure. Carson cumberbatch plc - reclassification of mr. a. s. amaratunga as a non-executive director.",
+   "remarks": "CARSON CUMBERBATCH PLC - RECLASSIFICATION OF MR. A. S. AMARATUNGA AS A NON-EXECUTIVE DIRECTOR",
+   "details": [
+    {
+     "label": "Announcement",
+     "value": "CARSON CUMBERBATCH PLC - RECLASSIFICATION OF MR. A. S. AMARATUNGA AS A NON-EXECUTIVE DIRECTOR"
+    },
+    {
+     "label": "Title",
+     "value": "CORPORATE DISCLOSURE"
+    },
+    {
+     "label": "Date of announcement",
+     "value": "31 Dec 2026"
+    },
+    {
+     "label": "Ticker",
+     "value": "CARS"
+    },
+    {
+     "label": "Company",
+     "value": "CARSON CUMBERBATCH PLC"
+    }
+   ],
+   "documents": [
+    {
+     "name": "CCPLC - CSE Announcement - Reclassification of Mr. A. S. Amaratunga.pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/CCPLC%20-%20CSE%20Announcement%20-%20Reclassification%20of%20Mr.%20A.%20S.%20Amaratunga_21588930573162281.pdf",
+     "size": 557901
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/CCPLC%20-%20CSE%20Announcement%20-%20Reclassification%20of%20Mr.%20A.%20S.%20Amaratunga_21588930573162281.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/pVMpch8beahifA8b_13Mar2026055859GMT_1773381539637.png",
+   "date": "31 Dec 2026",
+   "published_colombo": "31 Dec 2026, 04:55 PM Colombo time",
+   "published_iso": "2026-12-31T16:55:51+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40641",
+   "paid": false
+  },
+  {
+   "id": "cse-40639",
+   "ticker": "BUKI",
+   "company": "Bukit Darah PLC",
+   "company_raw": "BUKIT DARAH PLC",
+   "type": "Board Changes",
+   "category_raw": "CORPORATE DISCLOSURE",
+   "headline": "Bukit Darah PLC: Reclassification of mr. amitha saktha amaratunga from independent non-executive director to non-executive director on the board of bukit darah plc",
+   "summary": "Bukit Darah PLC filed an announcement with the Colombo Stock Exchange on 31 Dec 2026: Corporate Disclosure. Reclassification of mr. amitha saktha amaratunga from independent non-executive director to non-executive director on the board of bukit darah plc.",
+   "remarks": "RECLASSIFICATION OF MR. AMITHA SAKTHA AMARATUNGA FROM INDEPENDENT NON-EXECUTIVE DIRECTOR TO NON-EXECUTIVE DIRECTOR ON THE BOARD OF BUKIT DARAH PLC",
+   "details": [
+    {
+     "label": "Announcement",
+     "value": "RECLASSIFICATION OF MR. AMITHA SAKTHA AMARATUNGA FROM INDEPENDENT NON-EXECUTIVE DIRECTOR TO NON-EXECUTIVE DIRECTOR ON THE BOARD OF BUKIT DARAH PLC"
+    },
+    {
+     "label": "Title",
+     "value": "CORPORATE DISCLOSURE"
+    },
+    {
+     "label": "Date of announcement",
+     "value": "31 Dec 2026"
+    },
+    {
+     "label": "Ticker",
+     "value": "BUKI"
+    },
+    {
+     "label": "Company",
+     "value": "BUKIT DARAH PLC"
+    }
+   ],
+   "documents": [
+    {
+     "name": "BUKIT -  CSE Announcement - Reclassification of Mr. A. S. Amaratunga.pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/BUKIT%20-%20%20CSE%20Announcement%20-%20Reclassification%20of%20Mr.%20A.%20S.%20Amaratunga_21588902393046119.pdf",
+     "size": 366173
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/BUKIT%20-%20%20CSE%20Announcement%20-%20Reclassification%20of%20Mr.%20A.%20S.%20Amaratunga_21588902393046119.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/3vwETqSVpTRUBdxR_8Jul2026051452GMT_1783487692051.png",
+   "date": "31 Dec 2026",
+   "published_colombo": "31 Dec 2026, 04:53 PM Colombo time",
+   "published_iso": "2026-12-31T16:53:54+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40639",
+   "paid": false
+  },
+  {
+   "id": "cse-40640",
+   "ticker": "MGT",
+   "company": "Hayleys Fabric PLC",
+   "company_raw": "HAYLEYS FABRIC PLC",
+   "type": "Dividends",
+   "category_raw": "CASH DIVIDEND",
+   "headline": "Hayleys Fabric PLC declares a cash dividend",
+   "summary": "Hayleys Fabric PLC filed an announcement with the Colombo Stock Exchange on 31 Dec 2026: Cash Dividend.",
+   "remarks": "THIRD INTERIM DIVIDEND FOR THE FINANCIAL YEAR ENDING 31ST MARCH 2027",
+   "details": [
+    {
+     "label": "Date of announcement",
+     "value": "31 Dec 2026"
+    },
+    {
+     "label": "Announcement",
+     "value": "THIRD INTERIM DIVIDEND FOR THE FINANCIAL YEAR ENDING 31ST MARCH 2027"
+    },
+    {
+     "label": "Ticker",
+     "value": "MGT"
+    },
+    {
+     "label": "Company",
+     "value": "HAYLEYS FABRIC PLC"
+    },
+    {
+     "label": "Date Of Initial Announcement",
+     "value": "31 Dec 2026"
+    },
+    {
+     "label": "Voting Share",
+     "value": "Yes"
+    },
+    {
+     "label": "None Voting Share",
+     "value": "No"
+    },
+    {
+     "label": "Voting Div Per Share",
+     "value": "0.25"
+    },
+    {
+     "label": "Non Voting Div Per Share",
+     "value": "0"
+    },
+    {
+     "label": "Type First Int",
+     "value": "No"
+    },
+    {
+     "label": "Type Second Int",
+     "value": "No"
+    },
+    {
+     "label": "Type Third Int",
+     "value": "Yes"
+    },
+    {
+     "label": "Type Fourth Int",
+     "value": "No"
+    },
+    {
+     "label": "Type Final Int",
+     "value": "No"
+    },
+    {
+     "label": "First And Final",
+     "value": "No"
+    },
+    {
+     "label": "Final Dividend",
+     "value": "No"
+    },
+    {
+     "label": "Type Other",
+     "value": "No"
+    },
+    {
+     "label": "Financial Year",
+     "value": "2026/2027"
+    },
+    {
+     "label": "Shr Holder Approval",
+     "value": "N"
+    },
+    {
+     "label": "XD date",
+     "value": "12 Jan 2027"
+    },
+    {
+     "label": "Payment",
+     "value": "26 Jan 2027"
+    },
+    {
+     "label": "Share Transfer Book",
+     "value": "O"
+    },
+    {
+     "label": "Record date",
+     "value": "1,799,778,600,000"
+    }
+   ],
+   "documents": [
+    {
+     "name": "HF CSE Letter - 3rd interim dividend 26-27- 31.12.2026.pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/HF%20CSE%20Letter%20-%203rd%20interim%20dividend%2026-27-%2031.12.2026_21588928503360287.pdf",
+     "size": 329207
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/HF%20CSE%20Letter%20-%203rd%20interim%20dividend%2026-27-%2031.12.2026_21588928503360287.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/403_1442910137.jpeg",
+   "date": "31 Dec 2026",
+   "published_colombo": "31 Dec 2026, 04:50 PM Colombo time",
+   "published_iso": "2026-12-31T16:50:11+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40640",
+   "paid": false
+  },
+  {
+   "id": "cse-40638",
+   "ticker": "SINS",
+   "company": "Singer (sri Lanka) PLC",
+   "company_raw": "SINGER (SRI LANKA) PLC",
+   "type": "Dividends",
+   "category_raw": "CASH DIVIDEND",
+   "headline": "Singer (sri Lanka) PLC declares a cash dividend",
+   "summary": "Singer (sri Lanka) PLC filed an announcement with the Colombo Stock Exchange on 31 Dec 2026: Cash Dividend.",
+   "remarks": "THIRD INTERIM DIVIDEND FOR THE FINANCIAL YEAR ENDING 31ST MARCH 2027",
+   "details": [
+    {
+     "label": "Date of announcement",
+     "value": "31 Dec 2026"
+    },
+    {
+     "label": "Announcement",
+     "value": "THIRD INTERIM DIVIDEND FOR THE FINANCIAL YEAR ENDING 31ST MARCH 2027"
+    },
+    {
+     "label": "Ticker",
+     "value": "SINS"
+    },
+    {
+     "label": "Company",
+     "value": "SINGER (SRI LANKA) PLC"
+    },
+    {
+     "label": "Date Of Initial Announcement",
+     "value": "31 Dec 2026"
+    },
+    {
+     "label": "Voting Share",
+     "value": "Yes"
+    },
+    {
+     "label": "None Voting Share",
+     "value": "No"
+    },
+    {
+     "label": "Voting Div Per Share",
+     "value": "0.3"
+    },
+    {
+     "label": "Non Voting Div Per Share",
+     "value": "0"
+    },
+    {
+     "label": "Type First Int",
+     "value": "No"
+    },
+    {
+     "label": "Type Second Int",
+     "value": "No"
+    },
+    {
+     "label": "Type Third Int",
+     "value": "Yes"
+    },
+    {
+     "label": "Type Fourth Int",
+     "value": "No"
+    },
+    {
+     "label": "Type Final Int",
+     "value": "No"
+    },
+    {
+     "label": "First And Final",
+     "value": "No"
+    },
+    {
+     "label": "Final Dividend",
+     "value": "No"
+    },
+    {
+     "label": "Type Other",
+     "value": "No"
+    },
+    {
+     "label": "Financial Year",
+     "value": "2026/2027"
+    },
+    {
+     "label": "Shr Holder Approval",
+     "value": "N"
+    },
+    {
+     "label": "XD date",
+     "value": "12 Jan 2027"
+    },
+    {
+     "label": "Payment",
+     "value": "27 Jan 2027"
+    },
+    {
+     "label": "Share Transfer Book",
+     "value": "O"
+    },
+    {
+     "label": "Record date",
+     "value": "1,799,778,600,000"
+    }
+   ],
+   "documents": [
+    {
+     "name": "SSL CSE Letter - 3rd interim dividend - 31.12.2026.pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/SSL%20CSE%20Letter%20-%203rd%20interim%20dividend%20-%2031.12.2026_21588595258439910.pdf",
+     "size": 281974
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/SSL%20CSE%20Letter%20-%203rd%20interim%20dividend%20-%2031.12.2026_21588595258439910.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/772_1601463343.jpeg",
+   "date": "31 Dec 2026",
+   "published_colombo": "31 Dec 2026, 04:45 PM Colombo time",
+   "published_iso": "2026-12-31T16:45:06+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40638",
+   "paid": false
+  },
+  {
+   "id": "cse-40636",
+   "ticker": "TPL",
+   "company": "Talawakelle Tea Estates  PLC",
+   "company_raw": "TALAWAKELLE TEA ESTATES  PLC",
+   "type": "Dividends",
+   "category_raw": "CASH DIVIDEND",
+   "headline": "Talawakelle Tea Estates  PLC declares a cash dividend",
+   "summary": "Talawakelle Tea Estates  PLC filed an announcement with the Colombo Stock Exchange on 31 Dec 2026: Cash Dividend.",
+   "remarks": "THIRD INTERIM DIVIDEND OF RUPEES ONE AND CENTS THIRTY SEVEN (RS. 1.37) PER SHARE FOR THE FINANCIAL YEAR 2026/27",
+   "details": [
+    {
+     "label": "Date of announcement",
+     "value": "31 Dec 2026"
+    },
+    {
+     "label": "Announcement",
+     "value": "THIRD INTERIM DIVIDEND OF RUPEES ONE AND CENTS THIRTY SEVEN (RS. 1.37) PER SHARE FOR THE FINANCIAL YEAR 2026/27"
+    },
+    {
+     "label": "Ticker",
+     "value": "TPL"
+    },
+    {
+     "label": "Company",
+     "value": "TALAWAKELLE TEA ESTATES PLC"
+    },
+    {
+     "label": "Date Of Initial Announcement",
+     "value": "31 Dec 2026"
+    },
+    {
+     "label": "Voting Share",
+     "value": "Yes"
+    },
+    {
+     "label": "None Voting Share",
+     "value": "No"
+    },
+    {
+     "label": "Voting Div Per Share",
+     "value": "1.37"
+    },
+    {
+     "label": "Non Voting Div Per Share",
+     "value": "0"
+    },
+    {
+     "label": "Type First Int",
+     "value": "No"
+    },
+    {
+     "label": "Type Second Int",
+     "value": "No"
+    },
+    {
+     "label": "Type Third Int",
+     "value": "Yes"
+    },
+    {
+     "label": "Type Fourth Int",
+     "value": "No"
+    },
+    {
+     "label": "Type Final Int",
+     "value": "No"
+    },
+    {
+     "label": "First And Final",
+     "value": "No"
+    },
+    {
+     "label": "Final Dividend",
+     "value": "No"
+    },
+    {
+     "label": "Type Other",
+     "value": "No"
+    },
+    {
+     "label": "Financial Year",
+     "value": "2026/2027"
+    },
+    {
+     "label": "Shr Holder Approval",
+     "value": "N"
+    },
+    {
+     "label": "XD date",
+     "value": "12 Jan 2027"
+    },
+    {
+     "label": "Payment",
+     "value": "26 Jan 2027"
+    },
+    {
+     "label": "Share Transfer Book",
+     "value": "O"
+    },
+    {
+     "label": "Record date",
+     "value": "1,799,778,600,000"
+    }
+   ],
+   "documents": [
+    {
+     "name": "TTEL_Q3dividend_CSE Announcement.pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/TTEL_Q3dividend_CSE%20Announcement_21587549858849328.pdf",
+     "size": 313399
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/TTEL_Q3dividend_CSE%20Announcement_21587549858849328.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/XWr77jtotXuVcPxG_20Jun2024104229GMT_1718880149194.jpeg",
+   "date": "31 Dec 2026",
+   "published_colombo": "31 Dec 2026, 04:41 PM Colombo time",
+   "published_iso": "2026-12-31T16:41:19+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40636",
+   "paid": false
+  },
+  {
+   "id": "cse-40633",
+   "ticker": "DIPD",
+   "company": "Dipped Products PLC",
+   "company_raw": "DIPPED PRODUCTS PLC",
+   "type": "Dividends",
+   "category_raw": "CASH DIVIDEND",
+   "headline": "Dipped Products PLC declares a cash dividend",
+   "summary": "Dipped Products PLC filed an announcement with the Colombo Stock Exchange on 31 Dec 2026: Cash Dividend.",
+   "remarks": "Third Interim Dividend of Rs. 0.99 for the Financial Year ending 31 March 2027\t",
+   "details": [
+    {
+     "label": "Date of announcement",
+     "value": "31 Dec 2026"
+    },
+    {
+     "label": "Announcement",
+     "value": "Third Interim Dividend of Rs. 0.99 for the Financial Year ending 31 March 2027"
+    },
+    {
+     "label": "Ticker",
+     "value": "DIPD"
+    },
+    {
+     "label": "Company",
+     "value": "DIPPED PRODUCTS PLC"
+    },
+    {
+     "label": "Date Of Initial Announcement",
+     "value": "31 Dec 2026"
+    },
+    {
+     "label": "Voting Share",
+     "value": "Yes"
+    },
+    {
+     "label": "None Voting Share",
+     "value": "No"
+    },
+    {
+     "label": "Voting Div Per Share",
+     "value": "0.99"
+    },
+    {
+     "label": "Non Voting Div Per Share",
+     "value": "0"
+    },
+    {
+     "label": "Type First Int",
+     "value": "No"
+    },
+    {
+     "label": "Type Second Int",
+     "value": "No"
+    },
+    {
+     "label": "Type Third Int",
+     "value": "Yes"
+    },
+    {
+     "label": "Type Fourth Int",
+     "value": "No"
+    },
+    {
+     "label": "Type Final Int",
+     "value": "No"
+    },
+    {
+     "label": "First And Final",
+     "value": "No"
+    },
+    {
+     "label": "Final Dividend",
+     "value": "No"
+    },
+    {
+     "label": "Type Other",
+     "value": "No"
+    },
+    {
+     "label": "Financial Year",
+     "value": "2026/27"
+    },
+    {
+     "label": "Shr Holder Approval",
+     "value": "N"
+    },
+    {
+     "label": "XD date",
+     "value": "12 Jan 2027"
+    },
+    {
+     "label": "Payment",
+     "value": "27 Jan 2027"
+    },
+    {
+     "label": "Share Transfer Book",
+     "value": "O"
+    },
+    {
+     "label": "Record date",
+     "value": "1,799,778,600,000"
+    }
+   ],
+   "documents": [
+    {
+     "name": "Dipped Products PLC - Interim 3rd interim dividend - 31.12.2026.pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Dipped%20Products%20PLC%20-%20Interim%203rd%20interim%20dividend%20-%2031.12.2026_21586757294431477.pdf",
+     "size": 329718
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Dipped%20Products%20PLC%20-%20Interim%203rd%20interim%20dividend%20-%2031.12.2026_21586757294431477.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/670_1603172470.jpeg",
+   "date": "31 Dec 2026",
+   "published_colombo": "31 Dec 2026, 04:36 PM Colombo time",
+   "published_iso": "2026-12-31T16:36:49+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40633",
+   "paid": false
+  },
+  {
+   "id": "cse-40631",
+   "ticker": "KVAL",
+   "company": "Kelani Valley Plantations PLC",
+   "company_raw": "KELANI VALLEY PLANTATIONS PLC",
+   "type": "Dividends",
+   "category_raw": "CASH DIVIDEND",
+   "headline": "Kelani Valley Plantations PLC declares a cash dividend",
+   "summary": "Kelani Valley Plantations PLC filed an announcement with the Colombo Stock Exchange on 31 Dec 2026: Cash Dividend.",
+   "remarks": "THIRD INTERIM DIVIDEND FOR THE FINANCIAL YEAR ENDING 31ST MARCH 2027",
+   "details": [
+    {
+     "label": "Date of announcement",
+     "value": "31 Dec 2026"
+    },
+    {
+     "label": "Announcement",
+     "value": "THIRD INTERIM DIVIDEND FOR THE FINANCIAL YEAR ENDING 31ST MARCH 2027"
+    },
+    {
+     "label": "Ticker",
+     "value": "KVAL"
+    },
+    {
+     "label": "Company",
+     "value": "KELANI VALLEY PLANTATIONS PLC"
+    },
+    {
+     "label": "Date Of Initial Announcement",
+     "value": "31 Dec 2026"
+    },
+    {
+     "label": "Voting Share",
+     "value": "Yes"
+    },
+    {
+     "label": "None Voting Share",
+     "value": "No"
+    },
+    {
+     "label": "Voting Div Per Share",
+     "value": "1"
+    },
+    {
+     "label": "Non Voting Div Per Share",
+     "value": "0"
+    },
+    {
+     "label": "Type First Int",
+     "value": "No"
+    },
+    {
+     "label": "Type Second Int",
+     "value": "No"
+    },
+    {
+     "label": "Type Third Int",
+     "value": "Yes"
+    },
+    {
+     "label": "Type Fourth Int",
+     "value": "No"
+    },
+    {
+     "label": "Type Final Int",
+     "value": "No"
+    },
+    {
+     "label": "First And Final",
+     "value": "No"
+    },
+    {
+     "label": "Final Dividend",
+     "value": "No"
+    },
+    {
+     "label": "Type Other",
+     "value": "No"
+    },
+    {
+     "label": "Financial Year",
+     "value": "2026/27"
+    },
+    {
+     "label": "Shr Holder Approval",
+     "value": "N"
+    },
+    {
+     "label": "XD date",
+     "value": "12 Jan 2027"
+    },
+    {
+     "label": "Payment",
+     "value": "26 Jan 2027"
+    },
+    {
+     "label": "Share Transfer Book",
+     "value": "O"
+    },
+    {
+     "label": "Record date",
+     "value": "1,799,778,600,000"
+    }
+   ],
+   "documents": [
+    {
+     "name": "KVPL_CSE Announcement.pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/KVPL_CSE%20Announcement_21584726373991538.pdf",
+     "size": 338359
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/KVPL_CSE%20Announcement_21584726373991538.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/712_1370325823.jpeg",
+   "date": "31 Dec 2026",
+   "published_colombo": "31 Dec 2026, 04:32 PM Colombo time",
+   "published_iso": "2026-12-31T16:32:11+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40631",
+   "paid": false
+  },
+  {
+   "id": "cse-40630",
+   "ticker": "HAYC",
+   "company": "Haycarb PLC",
+   "company_raw": "HAYCARB PLC",
+   "type": "Dividends",
+   "category_raw": "CASH DIVIDEND",
+   "headline": "Haycarb PLC declares a cash dividend",
+   "summary": "Haycarb PLC filed an announcement with the Colombo Stock Exchange on 31 Dec 2026: Cash Dividend.",
+   "remarks": "THIRD INTERIM DIVIDEND FOR THE FINANCIAL YEAR ENDING 31ST MARCH 2027",
+   "details": [
+    {
+     "label": "Date of announcement",
+     "value": "31 Dec 2026"
+    },
+    {
+     "label": "Announcement",
+     "value": "THIRD INTERIM DIVIDEND FOR THE FINANCIAL YEAR ENDING 31ST MARCH 2027"
+    },
+    {
+     "label": "Ticker",
+     "value": "HAYC"
+    },
+    {
+     "label": "Company",
+     "value": "HAYCARB PLC"
+    },
+    {
+     "label": "Date Of Initial Announcement",
+     "value": "31 Dec 2026"
+    },
+    {
+     "label": "Voting Share",
+     "value": "Yes"
+    },
+    {
+     "label": "None Voting Share",
+     "value": "No"
+    },
+    {
+     "label": "Voting Div Per Share",
+     "value": "3.4"
+    },
+    {
+     "label": "Non Voting Div Per Share",
+     "value": "0"
+    },
+    {
+     "label": "Type First Int",
+     "value": "No"
+    },
+    {
+     "label": "Type Second Int",
+     "value": "No"
+    },
+    {
+     "label": "Type Third Int",
+     "value": "Yes"
+    },
+    {
+     "label": "Type Fourth Int",
+     "value": "No"
+    },
+    {
+     "label": "Type Final Int",
+     "value": "No"
+    },
+    {
+     "label": "First And Final",
+     "value": "No"
+    },
+    {
+     "label": "Final Dividend",
+     "value": "No"
+    },
+    {
+     "label": "Type Other",
+     "value": "No"
+    },
+    {
+     "label": "Financial Year",
+     "value": "2026/27"
+    },
+    {
+     "label": "Shr Holder Approval",
+     "value": "N"
+    },
+    {
+     "label": "XD date",
+     "value": "12 Jan 2027"
+    },
+    {
+     "label": "Payment",
+     "value": "27 Jan 2027"
+    },
+    {
+     "label": "Share Transfer Book",
+     "value": "O"
+    },
+    {
+     "label": "Record date",
+     "value": "1,799,778,600,000"
+    }
+   ],
+   "documents": [
+    {
+     "name": "Hayc_CSE Announcement.pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Hayc_CSE%20Announcement_21584559573197443.pdf",
+     "size": 364348
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Hayc_CSE%20Announcement_21584559573197443.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/494_1600924411.jpeg",
+   "date": "31 Dec 2026",
+   "published_colombo": "31 Dec 2026, 04:26 PM Colombo time",
+   "published_iso": "2026-12-31T16:26:03+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40630",
+   "paid": false
+  },
+  {
+   "id": "cse-40632",
+   "ticker": "HNB",
+   "company": "Hatton National Bank PLC",
+   "company_raw": "HATTON NATIONAL BANK PLC",
+   "type": "Director Dealings",
+   "category_raw": "DEALINGS BY DIRECTORS",
+   "headline": "Hatton National Bank PLC discloses share dealings by a director",
+   "summary": "Hatton National Bank PLC filed an announcement with the Colombo Stock Exchange on 31 Dec 2026: Dealings By Directors.",
+   "remarks": "DEALINGS BY DIRECTOR",
+   "details": [
+    {
+     "label": "Date of announcement",
+     "value": "31 Dec 2026"
+    },
+    {
+     "label": "Announcement",
+     "value": "DEALINGS BY DIRECTOR"
+    },
+    {
+     "label": "Ticker",
+     "value": "HNB"
+    },
+    {
+     "label": "Company",
+     "value": "HATTON NATIONAL BANK PLC"
+    },
+    {
+     "label": "Acc Type Rel Interest",
+     "value": "No"
+    },
+    {
+     "label": "Acc Type Own Acc",
+     "value": "Yes"
+    },
+    {
+     "label": "Director",
+     "value": "Mr. Murtaza Ali Jafferjee"
+    },
+    {
+     "label": "Date of notification",
+     "value": "31 Dec 2026"
+    },
+    {
+     "label": "Nature of directorship",
+     "value": "Independent / Non-Executive Director"
+    },
+    {
+     "label": "Director transactions",
+     "value": "Trans Type: Purchase of Shares (Voting); Transaction Date: 31 Dec 2026; Quantity: 141,227; Price: 390"
+    }
+   ],
+   "documents": [
+    {
+     "name": "CORPORATE DISCLOSURE (3).pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/CORPORATE%20DISCLOSURE%20%283%29_21585062090301817.pdf",
+     "size": 179423
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/CORPORATE%20DISCLOSURE%20%283%29_21585062090301817.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/q5ADDCBJcSu1tpSc_16May2023081336GMT_1684224816035.jpeg",
+   "date": "31 Dec 2026",
+   "published_colombo": "31 Dec 2026, 04:15 PM Colombo time",
+   "published_iso": "2026-12-31T16:15:46+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40632",
+   "paid": false
+  },
+  {
+   "id": "cse-40629",
+   "ticker": "HHL",
+   "company": "Hemas Holdings PLC",
+   "company_raw": "HEMAS HOLDINGS PLC",
+   "type": "Director Dealings",
+   "category_raw": "DEALINGS BY DIRECTORS",
+   "headline": "Hemas Holdings PLC discloses share dealings by a director",
+   "summary": "Hemas Holdings PLC filed an announcement with the Colombo Stock Exchange on 31 Dec 2026: Dealings By Directors.",
+   "remarks": "Mr. Ajith Fernando, Chairman/ Independent Non-Executive Director of Hemas Holdings PLC (\"the Company\") has made a purchase of 2,300,000 shares of the Company on 31st December 2026.",
+   "details": [
+    {
+     "label": "Date of announcement",
+     "value": "31 Dec 2026"
+    },
+    {
+     "label": "Announcement",
+     "value": "Mr. Ajith Fernando, Chairman/ Independent Non-Executive Director of Hemas Holdings PLC (\"the Company\") has made a purchase of 2,300,000 shares of the Company on 31st December 2026."
+    },
+    {
+     "label": "Ticker",
+     "value": "HHL"
+    },
+    {
+     "label": "Company",
+     "value": "HEMAS HOLDINGS PLC"
+    },
+    {
+     "label": "Acc Type Rel Interest",
+     "value": "No"
+    },
+    {
+     "label": "Acc Type Own Acc",
+     "value": "Yes"
+    },
+    {
+     "label": "Director",
+     "value": "Mr. Ajith Fernando"
+    },
+    {
+     "label": "Date of notification",
+     "value": "31 Dec 2026"
+    },
+    {
+     "label": "Nature of directorship",
+     "value": "Chairman/ Independent Non-Executive Director"
+    },
+    {
+     "label": "Director transactions",
+     "value": "Trans Type: Purchase; Transaction Date: 31 Dec 2026; Quantity: 2,300,000; Price: 33"
+    }
+   ],
+   "documents": [
+    {
+     "name": "Disclosure of Dealings by a Director.pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Disclosure%20of%20Dealings%20by%20a%20Director_21584215705590059.pdf",
+     "size": 273706
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Disclosure%20of%20Dealings%20by%20a%20Director_21584215705590059.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/506_1601461453.jpeg",
+   "date": "31 Dec 2026",
+   "published_colombo": "31 Dec 2026, 04:02 PM Colombo time",
+   "published_iso": "2026-12-31T16:02:53+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40629",
+   "paid": false
+  },
+  {
+   "id": "cse-40627",
+   "ticker": "BIL",
+   "company": "Browns Investments PLC",
+   "company_raw": "BROWNS INVESTMENTS PLC",
+   "type": "Trading Halts",
+   "category_raw": "TRADING HALT LIFTED",
+   "headline": "Browns Investments PLC trading halt is lifted",
+   "summary": "Browns Investments PLC filed an announcement with the Colombo Stock Exchange on 31 Dec 2026: Trading Halt Lifted.",
+   "remarks": "The disclosure has been published on the CSE website. Accordingly, the trading halt will be lifted w.e.f. 04th January 2027.",
+   "details": [
+    {
+     "label": "Announcement",
+     "value": "The disclosure has been published on the CSE website. Accordingly, the trading halt will be lifted w.e.f. 04th January 2027."
+    },
+    {
+     "label": "Title",
+     "value": "TRADING HALT LIFTED"
+    },
+    {
+     "label": "Date of announcement",
+     "value": "31 Dec 2026"
+    },
+    {
+     "label": "Ticker",
+     "value": "BIL"
+    },
+    {
+     "label": "Company",
+     "value": "BROWNS INVESTMENTS PLC"
+    }
+   ],
+   "documents": [],
+   "document_url": null,
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/1077_1601449335.jpeg",
+   "date": "31 Dec 2026",
+   "published_colombo": "31 Dec 2026, 03:31 PM Colombo time",
+   "published_iso": "2026-12-31T15:31:09+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40627",
+   "paid": false
+  },
+  {
+   "id": "cse-40626",
+   "ticker": "SINS",
+   "company": "Singer (sri Lanka) PLC",
+   "company_raw": "SINGER (SRI LANKA) PLC",
+   "type": "Trading Halts",
+   "category_raw": "TRADING HALT LIFTED",
+   "headline": "Singer (sri Lanka) PLC trading halt is lifted",
+   "summary": "Singer (sri Lanka) PLC filed an announcement with the Colombo Stock Exchange on 31 Dec 2026: Trading Halt Lifted.",
+   "remarks": "The disclosure has been published on the CSE website. Accordingly, the trading halt will be lifted w.e.f. 04th January 2027.",
+   "details": [
+    {
+     "label": "Announcement",
+     "value": "The disclosure has been published on the CSE website. Accordingly, the trading halt will be lifted w.e.f. 04th January 2027."
+    },
+    {
+     "label": "Title",
+     "value": "TRADING HALT LIFTED"
+    },
+    {
+     "label": "Date of announcement",
+     "value": "31 Dec 2026"
+    },
+    {
+     "label": "Ticker",
+     "value": "SINS"
+    },
+    {
+     "label": "Company",
+     "value": "SINGER (SRI LANKA) PLC"
+    }
+   ],
+   "documents": [],
+   "document_url": null,
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/772_1601463343.jpeg",
+   "date": "31 Dec 2026",
+   "published_colombo": "31 Dec 2026, 03:26 PM Colombo time",
+   "published_iso": "2026-12-31T15:26:50+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40626",
+   "paid": false
+  },
+  {
+   "id": "cse-40624",
+   "ticker": "CBNK",
+   "company": "Cargills Bank PLC",
+   "company_raw": "CARGILLS BANK PLC",
+   "type": "Board Changes",
+   "category_raw": "RESIGNATION OF DIRECTORS",
+   "headline": "Cargills Bank PLC announces a director resignation",
+   "summary": "Cargills Bank PLC filed an announcement with the Colombo Stock Exchange on 31 Dec 2026: Resignation Of Directors.",
+   "remarks": "Further Announcement in terms of Section 7.7.1 (B) of the CSE Listing Rules",
+   "details": [
+    {
+     "label": "Date of announcement",
+     "value": "31 Dec 2026"
+    },
+    {
+     "label": "Announcement",
+     "value": "Further Announcement in terms of Section 7.7.1 (B) of the CSE Listing Rules"
+    },
+    {
+     "label": "Ticker",
+     "value": "CBNK"
+    },
+    {
+     "label": "Company",
+     "value": "CARGILLS BANK PLC"
+    },
+    {
+     "label": "Director resigned",
+     "value": "Dir Name: Mr. Ravindra Ajantha Jayawardena; Nature of directorship: Independent, Non-Executive Director; Effective Date: 31 Dec 2026; Number Of Shares: 0"
+    }
+   ],
+   "documents": [
+    {
+     "name": "Further announcement.pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Further%20announcement_21577368023258471.pdf",
+     "size": 150686
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Further%20announcement_21577368023258471.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/ktg0RldudT9ERjkC_8Jan2024105958GMT_1704711598288.jpeg",
+   "date": "31 Dec 2026",
+   "published_colombo": "31 Dec 2026, 03:19 PM Colombo time",
+   "published_iso": "2026-12-31T15:19:24+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40624",
+   "paid": false
+  },
+  {
+   "id": "cse-40623",
+   "ticker": "BALA",
+   "company": "Balangoda Plantations PLC",
+   "company_raw": "BALANGODA PLANTATIONS PLC",
+   "type": "Board Changes",
+   "category_raw": "RESIGNATION OF CHIEF EXECUTIVE OFFICER",
+   "headline": "Balangoda Plantations PLC files an announcement",
+   "summary": "Balangoda Plantations PLC filed an announcement with the Colombo Stock Exchange on 31 Dec 2026: Resignation Of Chief Executive Officer.",
+   "remarks": "RESIGNATION OF CHIEF EXECUTIVE OFFICER - MR. DIMUTHU D. WEKUNAGODA ",
+   "details": [
+    {
+     "label": "Date of announcement",
+     "value": "31 Dec 2026"
+    },
+    {
+     "label": "Announcement",
+     "value": "RESIGNATION OF CHIEF EXECUTIVE OFFICER - MR. DIMUTHU D. WEKUNAGODA"
+    },
+    {
+     "label": "Ticker",
+     "value": "BALA"
+    },
+    {
+     "label": "Company",
+     "value": "BALANGODA PLANTATIONS PLC"
+    },
+    {
+     "label": "Resg Ceo Name",
+     "value": "Mr. Dimuthu D. Wekunagoda"
+    },
+    {
+     "label": "Effective Date",
+     "value": "31 Dec 2026"
+    },
+    {
+     "label": "Num Of Shared",
+     "value": "0"
+    }
+   ],
+   "documents": [
+    {
+     "name": "Announcement (Resignation) - Mr. Dimuthu D Wekunagoda.pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Announcement%20%28Resignation%29%20-%20Mr.%20Dimuthu%20D%20Wekunagoda_21574107095315822.pdf",
+     "size": 507726
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Announcement%20%28Resignation%29%20-%20Mr.%20Dimuthu%20D%20Wekunagoda_21574107095315822.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/705_1601622430.jpeg",
+   "date": "31 Dec 2026",
+   "published_colombo": "31 Dec 2026, 02:59 PM Colombo time",
+   "published_iso": "2026-12-31T14:59:58+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40623",
+   "paid": false
+  },
+  {
+   "id": "cse-40618",
+   "ticker": "BIL",
+   "company": "Browns Investments PLC",
+   "company_raw": "BROWNS INVESTMENTS PLC",
+   "type": "Deals and Acquisitions",
+   "category_raw": "CORPORATE DISCLOSURE",
+   "headline": "Browns Investments PLC: Corporate disclosure – disposal of a subsidiary: browns developments limited",
+   "summary": "Browns Investments PLC filed an announcement with the Colombo Stock Exchange on 31 Dec 2026: Corporate Disclosure. Corporate disclosure – disposal of a subsidiary: browns developments limited.",
+   "remarks": "CORPORATE DISCLOSURE – DISPOSAL OF A SUBSIDIARY: BROWNS DEVELOPMENTS LIMITED",
+   "details": [
+    {
+     "label": "Announcement",
+     "value": "CORPORATE DISCLOSURE – DISPOSAL OF A SUBSIDIARY: BROWNS DEVELOPMENTS LIMITED"
+    },
+    {
+     "label": "Title",
+     "value": "CORPORATE DISCLOSURE"
+    },
+    {
+     "label": "Date of announcement",
+     "value": "31 Dec 2026"
+    },
+    {
+     "label": "Ticker",
+     "value": "BIL"
+    },
+    {
+     "label": "Company",
+     "value": "BROWNS INVESTMENTS PLC"
+    }
+   ],
+   "documents": [
+    {
+     "name": "Browns Investments - Disclosure (revised).pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Browns%20Investments%20-%20Disclosure%20%28revised%29_21567440594258283.pdf",
+     "size": 406842
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Browns%20Investments%20-%20Disclosure%20%28revised%29_21567440594258283.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/1077_1601449335.jpeg",
+   "date": "31 Dec 2026",
+   "published_colombo": "31 Dec 2026, 02:18 PM Colombo time",
+   "published_iso": "2026-12-31T14:18:22+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40618",
+   "paid": false
+  },
+  {
+   "id": "cse-40625",
+   "ticker": "SINS",
+   "company": "Singer (sri Lanka) PLC",
+   "company_raw": "SINGER (SRI LANKA) PLC",
+   "type": "Deals and Acquisitions",
+   "category_raw": "CORPORATE DISCLOSURE",
+   "headline": "Singer (sri Lanka) PLC: Acquisition of Shares in Browns Developments Limited",
+   "summary": "Singer (sri Lanka) PLC filed an announcement with the Colombo Stock Exchange on 31 Dec 2026: Corporate Disclosure. Acquisition of Shares in Browns Developments Limited.",
+   "remarks": "Acquisition of Shares in Browns Developments Limited",
+   "details": [
+    {
+     "label": "Announcement",
+     "value": "Acquisition of Shares in Browns Developments Limited"
+    },
+    {
+     "label": "Title",
+     "value": "CORPORATE DISCLOSURE"
+    },
+    {
+     "label": "Date of announcement",
+     "value": "31 Dec 2026"
+    },
+    {
+     "label": "Ticker",
+     "value": "SINS"
+    },
+    {
+     "label": "Company",
+     "value": "SINGER (SRI LANKA) PLC"
+    }
+   ],
+   "documents": [
+    {
+     "name": "SSL - Corporate Disclosure - Acquistion of shares 31.12.2026.pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/SSL%20-%20Corporate%20Disclosure%20-%20Acquistion%20of%20shares%2031.12.2026_21577785960016021.pdf",
+     "size": 567971
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/SSL%20-%20Corporate%20Disclosure%20-%20Acquistion%20of%20shares%2031.12.2026_21577785960016021.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/772_1601463343.jpeg",
+   "date": "31 Dec 2026",
+   "published_colombo": "31 Dec 2026, 02:17 PM Colombo time",
+   "published_iso": "2026-12-31T14:17:19+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40625",
+   "paid": false
+  },
+  {
+   "id": "cse-40621",
+   "ticker": "CTHR",
+   "company": "C T Holdings PLC",
+   "company_raw": "C T HOLDINGS PLC",
+   "type": "Director Dealings",
+   "category_raw": "DEALINGS BY DIRECTORS",
+   "headline": "C T Holdings PLC discloses share dealings by a director",
+   "summary": "C T Holdings PLC filed an announcement with the Colombo Stock Exchange on 31 Dec 2026: Dealings By Directors.",
+   "remarks": "Purchase of Shares by Director, Ms. M M Page",
+   "details": [
+    {
+     "label": "Date of announcement",
+     "value": "31 Dec 2026"
+    },
+    {
+     "label": "Announcement",
+     "value": "Purchase of Shares by Director, Ms. M M Page"
+    },
+    {
+     "label": "Ticker",
+     "value": "CTHR"
+    },
+    {
+     "label": "Company",
+     "value": "C T HOLDINGS PLC"
+    },
+    {
+     "label": "Acc Type Rel Interest",
+     "value": "No"
+    },
+    {
+     "label": "Acc Type Own Acc",
+     "value": "Yes"
+    },
+    {
+     "label": "Director",
+     "value": "Ms. M. M. Page"
+    },
+    {
+     "label": "Date of notification",
+     "value": "31 Dec 2026"
+    },
+    {
+     "label": "Nature of directorship",
+     "value": "Non-Executive, Non-Independent Director"
+    },
+    {
+     "label": "Director transactions",
+     "value": "Trans Type: Purchase of Shares; Transaction Date: 30 Dec 2026; Quantity: 6,047; Price: 550"
+    }
+   ],
+   "documents": [
+    {
+     "name": "20261231 CTH Letter to CSE re. purchase of shares by Ms. M. M. Page.pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/20261231%20CTH%20Letter%20to%20CSE%20re.%20purchase%20of%20shares%20by%20Ms.%20M.%20M.%20Page_21571652663492229.pdf",
+     "size": 254108
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/20261231%20CTH%20Letter%20to%20CSE%20re.%20purchase%20of%20shares%20by%20Ms.%20M.%20M.%20Page_21571652663492229.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/503_1601610958.jpeg",
+   "date": "31 Dec 2026",
+   "published_colombo": "31 Dec 2026, 12:52 PM Colombo time",
+   "published_iso": "2026-12-31T12:52:49+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40621",
+   "paid": false
+  },
+  {
+   "id": "cse-40619",
+   "ticker": "CWM",
+   "company": "C. W. Mackie PLC",
+   "company_raw": "C. W. MACKIE PLC",
+   "type": "Director Dealings",
+   "category_raw": "DEALINGS BY DIRECTORS",
+   "headline": "C. W. Mackie PLC discloses share dealings by a director",
+   "summary": "C. W. Mackie PLC filed an announcement with the Colombo Stock Exchange on 31 Dec 2026: Dealings By Directors.",
+   "remarks": "C. W. Mackie PLC – Disclosure of Dealings by Director",
+   "details": [
+    {
+     "label": "Date of announcement",
+     "value": "31 Dec 2026"
+    },
+    {
+     "label": "Announcement",
+     "value": "C. W. Mackie PLC – Disclosure of Dealings by Director"
+    },
+    {
+     "label": "Ticker",
+     "value": "CWM"
+    },
+    {
+     "label": "Company",
+     "value": "C. W. MACKIE PLC"
+    },
+    {
+     "label": "Acc Type Rel Interest",
+     "value": "Yes"
+    },
+    {
+     "label": "Acc Type Own Acc",
+     "value": "No"
+    },
+    {
+     "label": "Director",
+     "value": "Dr. Thirugnanasambandar Senthilverl"
+    },
+    {
+     "label": "Related interest account",
+     "value": "Sampath Bank PLC/Senthilverl Holdings (Pvt) Ltd"
+    },
+    {
+     "label": "Date of notification",
+     "value": "31 Dec 2026"
+    },
+    {
+     "label": "Nature of directorship",
+     "value": "Non-Executive Director of C. W. Mackie PLC"
+    },
+    {
+     "label": "Director transactions 1",
+     "value": "Trans Type: Disposal; Transaction Date: 30 Dec 2026; Quantity: 5,280; Price: 33"
+    },
+    {
+     "label": "Director transactions 2",
+     "value": "Trans Type: Disposal; Transaction Date: 30 Dec 2026; Quantity: 900; Price: 33.2"
+    }
+   ],
+   "documents": [
+    {
+     "name": "Letter to CSE.pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Letter%20to%20CSE_21569333210432257.pdf",
+     "size": 33579
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Letter%20to%20CSE_21569333210432257.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/765_1601449476.jpeg",
+   "date": "31 Dec 2026",
+   "published_colombo": "31 Dec 2026, 12:45 PM Colombo time",
+   "published_iso": "2026-12-31T12:45:30+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40619",
+   "paid": false
+  },
+  {
+   "id": "cse-40622",
+   "ticker": "ELPL",
+   "company": "Elpitiya Plantations PLC",
+   "company_raw": "ELPITIYA PLANTATIONS PLC",
+   "type": "Board Changes",
+   "category_raw": "APPOINTMENT OF DIRECTORS",
+   "headline": "Elpitiya Plantations PLC appoints a director",
+   "summary": "Elpitiya Plantations PLC filed an announcement with the Colombo Stock Exchange on 31 Dec 2026: Appointment Of Directors.",
+   "remarks": "FURTHER ANNOUNCEMENT TO THE ANNOUNCEMENT DATED 22ND DECEMBER 2026",
+   "details": [
+    {
+     "label": "Date of announcement",
+     "value": "31 Dec 2026"
+    },
+    {
+     "label": "Announcement",
+     "value": "FURTHER ANNOUNCEMENT TO THE ANNOUNCEMENT DATED 22ND DECEMBER 2026"
+    },
+    {
+     "label": "Ticker",
+     "value": "ELPL"
+    },
+    {
+     "label": "Company",
+     "value": "ELPITIYA PLANTATIONS PLC"
+    },
+    {
+     "label": "Director appointed",
+     "value": "Dir Name: Mrs. Kodithuwakkuge Harshani Lakmali Kodithuwakku; Nature of directorship: Non-Independent Non-Executive Director; Effective Date: 14 Dec 2026; Number Of Shares: 0"
+    }
+   ],
+   "documents": [
+    {
+     "name": "Announcement.pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Announcement_21572797977107146.pdf",
+     "size": 695462
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Announcement_21572797977107146.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/707_1601610752.jpeg",
+   "date": "31 Dec 2026",
+   "published_colombo": "31 Dec 2026, 12:41 PM Colombo time",
+   "published_iso": "2026-12-31T12:41:10+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40622",
+   "paid": false
+  },
+  {
+   "id": "cse-40620",
+   "ticker": "JXG",
+   "company": "Janashakthi PLC",
+   "company_raw": "JANASHAKTHI PLC",
+   "type": "AGMs and EGMs",
+   "category_raw": "ANNUAL GENERAL MEETING - APPROVED",
+   "headline": "Janashakthi PLC files an announcement",
+   "summary": "Janashakthi PLC filed an announcement with the Colombo Stock Exchange on 31 Dec 2026: Annual General Meeting - Approved.",
+   "remarks": "ANNUAL GENERAL MEETING - APPROVED",
+   "details": [
+    {
+     "label": "Date of announcement",
+     "value": "31 Dec 2026"
+    },
+    {
+     "label": "Announcement",
+     "value": "ANNUAL GENERAL MEETING - APPROVED"
+    },
+    {
+     "label": "Ticker",
+     "value": "JXG"
+    },
+    {
+     "label": "Company",
+     "value": "JANASHAKTHI PLC"
+    },
+    {
+     "label": "EGM date",
+     "value": "31 Dec 2026"
+    },
+    {
+     "label": "Resolutions approved",
+     "value": "Y"
+    }
+   ],
+   "documents": [
+    {
+     "name": "CSE Announcement - 31st December 2026.pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/CSE%20Announcement%20-%2031st%20December%202026_21571204603770326.pdf",
+     "size": 272461
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/CSE%20Announcement%20-%2031st%20December%202026_21571204603770326.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/Xs4j2sXBjwj18fqR_24Apr2026060012GMT_1777010412343.jpeg",
+   "date": "31 Dec 2026",
+   "published_colombo": "31 Dec 2026, 12:37 PM Colombo time",
+   "published_iso": "2026-12-31T12:37:14+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40620",
+   "paid": false
+  },
+  {
+   "id": "cse-40612",
+   "ticker": "MBSL",
+   "company": "Merchant Bank of Sri Lanka & Finance PLC",
+   "company_raw": "MERCHANT BANK OF SRI LANKA & FINANCE PLC",
+   "type": "Rights and Debentures",
+   "category_raw": "DEBENTURE ISSUE",
+   "headline": "Merchant Bank of Sri Lanka & Finance PLC announces a debenture issue",
+   "summary": "Merchant Bank of Sri Lanka & Finance PLC filed an announcement with the Colombo Stock Exchange on 31 Dec 2026: Debenture Issue.",
+   "remarks": "Merchant Bank of Sri Lanka & Finance PLC – Debenture Issue 2026",
+   "details": [
+    {
+     "label": "Announcement",
+     "value": "Merchant Bank of Sri Lanka & Finance PLC – Debenture Issue 2026"
+    },
+    {
+     "label": "Title",
+     "value": "DEBENTURE ISSUE"
+    },
+    {
+     "label": "Date of announcement",
+     "value": "31 Dec 2026"
+    },
+    {
+     "label": "Ticker",
+     "value": "MBSL"
+    },
+    {
+     "label": "Company",
+     "value": "MERCHANT BANK OF SRI LANKA & FINANCE PLC"
+    }
+   ],
+   "documents": [
+    {
+     "name": "CSE Announcement - 31.12.2026.pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/CSE%20Announcement%20-%2031.12.2026_21561242997661960.pdf",
+     "size": 258211
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/CSE%20Announcement%20-%2031.12.2026_21561242997661960.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/380_1601462338.jpeg",
+   "date": "31 Dec 2026",
+   "published_colombo": "31 Dec 2026, 10:37 AM Colombo time",
+   "published_iso": "2026-12-31T10:37:15+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40612",
+   "paid": false
+  },
+  {
+   "id": "cse-40617",
+   "ticker": "NTB",
+   "company": "Nations Trust Bank PLC",
+   "company_raw": "NATIONS TRUST BANK PLC",
+   "type": "Corporate Disclosures",
+   "category_raw": "NOTIFICATION ON THE LISTING OF SHARES",
+   "headline": "Nations Trust Bank PLC files an announcement",
+   "summary": "Nations Trust Bank PLC filed an announcement with the Colombo Stock Exchange on 31 Dec 2026: Notification On The Listing Of Shares.",
+   "remarks": "NATIONS TRUST BANK PLC (“BANK”) – RIGHTS ISSUE OF ORDINARY NON-VOTING CONVERTIBLE SHARES 2026",
+   "details": [
+    {
+     "label": "Announcement",
+     "value": "NATIONS TRUST BANK PLC (“BANK”) – RIGHTS ISSUE OF ORDINARY NON-VOTING CONVERTIBLE SHARES 2026"
+    },
+    {
+     "label": "Title",
+     "value": "NOTIFICATION ON THE LISTING OF SHARES"
+    },
+    {
+     "label": "Date of announcement",
+     "value": "31 Dec 2026"
+    },
+    {
+     "label": "Ticker",
+     "value": "NTB"
+    },
+    {
+     "label": "Company",
+     "value": "NATIONS TRUST BANK PLC"
+    }
+   ],
+   "documents": [
+    {
+     "name": "Listing Notification.pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Listing%20Notification_21565432581174285.pdf",
+     "size": 310103
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Listing%20Notification_21565432581174285.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/387_1216701989.gif",
+   "date": "31 Dec 2026",
+   "published_colombo": "31 Dec 2026, 10:18 AM Colombo time",
+   "published_iso": "2026-12-31T10:18:12+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40617",
+   "paid": false
+  },
+  {
+   "id": "cse-40614",
+   "ticker": "BIL",
+   "company": "Browns Investments PLC",
+   "company_raw": "BROWNS INVESTMENTS PLC",
+   "type": "Trading Halts",
+   "category_raw": "TRADING HALTED",
+   "headline": "Browns Investments PLC trading is halted",
+   "summary": "Browns Investments PLC filed an announcement with the Colombo Stock Exchange on 31 Dec 2026: Trading Halted.",
+   "remarks": "Please note that trading of BIL.N0000 has been halted pending disclosure.",
+   "details": [
+    {
+     "label": "Announcement",
+     "value": "Please note that trading of BIL.N0000 has been halted pending disclosure."
+    },
+    {
+     "label": "Title",
+     "value": "TRADING HALTED"
+    },
+    {
+     "label": "Date of announcement",
+     "value": "31 Dec 2026"
+    },
+    {
+     "label": "Ticker",
+     "value": "BIL"
+    },
+    {
+     "label": "Company",
+     "value": "BROWNS INVESTMENTS PLC"
+    }
+   ],
+   "documents": [],
+   "document_url": null,
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/1077_1601449335.jpeg",
+   "date": "31 Dec 2026",
+   "published_colombo": "31 Dec 2026, 09:09 AM Colombo time",
+   "published_iso": "2026-12-31T09:09:24+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40614",
+   "paid": false
+  },
+  {
+   "id": "cse-40613",
+   "ticker": "SINS",
+   "company": "Singer (sri Lanka) PLC",
+   "company_raw": "SINGER (SRI LANKA) PLC",
+   "type": "Trading Halts",
+   "category_raw": "TRADING HALTED",
+   "headline": "Singer (sri Lanka) PLC trading is halted",
+   "summary": "Singer (sri Lanka) PLC filed an announcement with the Colombo Stock Exchange on 31 Dec 2026: Trading Halted.",
+   "remarks": "Please note that the trading of SINS.N0000 has been halted pending disclosure.",
+   "details": [
+    {
+     "label": "Announcement",
+     "value": "Please note that the trading of SINS.N0000 has been halted pending disclosure."
+    },
+    {
+     "label": "Title",
+     "value": "TRADING HALTED"
+    },
+    {
+     "label": "Date of announcement",
+     "value": "31 Dec 2026"
+    },
+    {
+     "label": "Ticker",
+     "value": "SINS"
+    },
+    {
+     "label": "Company",
+     "value": "SINGER (SRI LANKA) PLC"
+    }
+   ],
+   "documents": [],
+   "document_url": null,
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/772_1601463343.jpeg",
+   "date": "31 Dec 2026",
+   "published_colombo": "31 Dec 2026, 09:09 AM Colombo time",
+   "published_iso": "2026-12-31T09:09:06+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40613",
+   "paid": false
+  },
   {
    "id": "cse-40607",
    "ticker": "CARE",
