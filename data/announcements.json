@@ -1,8 +1,273 @@
 {
- "generated_colombo": "31 Dec 2026, 05:14 PM Colombo time",
+ "generated_colombo": "01 Jan 2027, 05:27 PM Colombo time",
  "source": "Colombo Stock Exchange (cse.lk), unofficial public API, read-only",
- "count": 55,
+ "count": 57,
  "announcements": [
+  {
+   "id": "cse-40644",
+   "ticker": "SOY",
+   "company": "Convenience  Foods (lanka )PLC",
+   "company_raw": "CONVENIENCE  FOODS (LANKA )PLC",
+   "type": "Corporate Disclosures",
+   "category_raw": "CORPORATE DISCLOSURE",
+   "headline": "Convenience  Foods (lanka )PLC: Re-dealings by parent, subsidiary in shares over ten percent and corporate disclosure",
+   "summary": "Convenience  Foods (lanka )PLC filed an announcement with the Colombo Stock Exchange on 31 Dec 2026: Corporate Disclosure. Re-dealings by parent, subsidiary in shares over ten percent and corporate disclosure.",
+   "remarks": "Re-dealings by parent, subsidiary in shares over ten percent and corporate disclosure",
+   "details": [
+    {
+     "label": "Announcement",
+     "value": "Re-dealings by parent, subsidiary in shares over ten percent and corporate disclosure"
+    },
+    {
+     "label": "Title",
+     "value": "CORPORATE DISCLOSURE"
+    },
+    {
+     "label": "Date of announcement",
+     "value": "31 Dec 2026"
+    },
+    {
+     "label": "Ticker",
+     "value": "SOY"
+    },
+    {
+     "label": "Company",
+     "value": "CONVENIENCE FOODS (LANKA )PLC"
+    }
+   ],
+   "documents": [
+    {
+     "name": "CFL on Mandatory offer (1).pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/CFL%20on%20Mandatory%20offer%20%281%29_21590092995292300.pdf",
+     "size": 211949
+    },
+    {
+     "name": "LA-1451 to CSE - Re-dealings by parent, subsidiary in shares over ten percent and corporate  disclosure  (31.12.26).pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/LA-1451%20to%20CSE%20-%20Re-dealings%20by%20parent%2C%20subsidiary%20in%20shares%20over%20ten%20percent%20and%20corporate%20%20disclosure%20%20%2831.12.26%29_21590093127554512.pdf",
+     "size": 267809
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/CFL%20on%20Mandatory%20offer%20%281%29_21590092995292300.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/488_1601450088.jpeg",
+   "date": "31 Dec 2026",
+   "published_colombo": "31 Dec 2026, 05:46 PM Colombo time",
+   "published_iso": "2026-12-31T17:46:53+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40644",
+   "paid": false
+  },
+  {
+   "id": "cse-40643",
+   "ticker": "BREW",
+   "company": "Ceylon Beverage Holdings PLC",
+   "company_raw": "CEYLON BEVERAGE HOLDINGS PLC",
+   "type": "Board Changes",
+   "category_raw": "CORPORATE DISCLOSURE",
+   "headline": "Ceylon Beverage Holdings PLC: Ceylon beverage holdings plc - composition changes to board sub-committees",
+   "summary": "Ceylon Beverage Holdings PLC filed an announcement with the Colombo Stock Exchange on 31 Dec 2026: Corporate Disclosure. Ceylon beverage holdings plc - composition changes to board sub-committees.",
+   "remarks": "CEYLON BEVERAGE HOLDINGS PLC - COMPOSITION CHANGES TO BOARD SUB-COMMITTEES",
+   "details": [
+    {
+     "label": "Announcement",
+     "value": "CEYLON BEVERAGE HOLDINGS PLC - COMPOSITION CHANGES TO BOARD SUB-COMMITTEES"
+    },
+    {
+     "label": "Title",
+     "value": "CORPORATE DISCLOSURE"
+    },
+    {
+     "label": "Date of announcement",
+     "value": "31 Dec 2026"
+    },
+    {
+     "label": "Ticker",
+     "value": "BREW"
+    },
+    {
+     "label": "Company",
+     "value": "CEYLON BEVERAGE HOLDINGS PLC"
+    }
+   ],
+   "documents": [
+    {
+     "name": "CBH -  CSE Announcement - Sub Committee Changes (AC, RPTRC).pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/CBH%20-%20%20CSE%20Announcement%20-%20Sub%20Committee%20Changes%20%28AC%2C%20RPTRC%29_21589571629054435.pdf",
+     "size": 585826
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/CBH%20-%20%20CSE%20Announcement%20-%20Sub%20Committee%20Changes%20%28AC%2C%20RPTRC%29_21589571629054435.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/bM7G579aV6bWSW5j_8Jul2026050307GMT_1783486987761.png",
+   "date": "31 Dec 2026",
+   "published_colombo": "31 Dec 2026, 05:42 PM Colombo time",
+   "published_iso": "2026-12-31T17:42:27+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40643",
+   "paid": false
+  },
+  {
+   "id": "cse-40645",
+   "ticker": "LION",
+   "company": "Lion Brewery Ceylon PLC",
+   "company_raw": "LION BREWERY CEYLON PLC",
+   "type": "Board Changes",
+   "category_raw": "CORPORATE DISCLOSURE",
+   "headline": "Lion Brewery Ceylon PLC: Lion brewery ceylon plc - composition changes to board sub-committees",
+   "summary": "Lion Brewery Ceylon PLC filed an announcement with the Colombo Stock Exchange on 31 Dec 2026: Corporate Disclosure. Lion brewery ceylon plc - composition changes to board sub-committees.",
+   "remarks": "LION BREWERY CEYLON PLC - COMPOSITION CHANGES TO BOARD SUB-COMMITTEES",
+   "details": [
+    {
+     "label": "Announcement",
+     "value": "LION BREWERY CEYLON PLC - COMPOSITION CHANGES TO BOARD SUB-COMMITTEES"
+    },
+    {
+     "label": "Title",
+     "value": "CORPORATE DISCLOSURE"
+    },
+    {
+     "label": "Date of announcement",
+     "value": "31 Dec 2026"
+    },
+    {
+     "label": "Ticker",
+     "value": "LION"
+    },
+    {
+     "label": "Company",
+     "value": "LION BREWERY CEYLON PLC"
+    }
+   ],
+   "documents": [
+    {
+     "name": "LION -  CSE Announcement - Sub Committee Changes.pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/LION%20-%20%20CSE%20Announcement%20-%20Sub%20Committee%20Changes_21590223375011306.pdf",
+     "size": 525076
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/LION%20-%20%20CSE%20Announcement%20-%20Sub%20Committee%20Changes_21590223375011306.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/h86lOvFReO03p0OK_13Mar2026060110GMT_1773381670392.png",
+   "date": "31 Dec 2026",
+   "published_colombo": "31 Dec 2026, 05:38 PM Colombo time",
+   "published_iso": "2026-12-31T17:38:06+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40645",
+   "paid": false
+  },
+  {
+   "id": "cse-40646",
+   "ticker": "LION",
+   "company": "Lion Brewery Ceylon PLC",
+   "company_raw": "LION BREWERY CEYLON PLC",
+   "type": "Corporate Disclosures",
+   "category_raw": "CORPORATE DISCLOSURE",
+   "headline": "Lion Brewery Ceylon PLC: Lion brewery ceylon plc - reclassification of mr. a. s. amaratunga as a non-executive director",
+   "summary": "Lion Brewery Ceylon PLC filed an announcement with the Colombo Stock Exchange on 31 Dec 2026: Corporate Disclosure. Lion brewery ceylon plc - reclassification of mr. a. s. amaratunga as a non-executive director.",
+   "remarks": "LION BREWERY CEYLON PLC - RECLASSIFICATION OF MR. A. S. AMARATUNGA AS A NON-EXECUTIVE DIRECTOR",
+   "details": [
+    {
+     "label": "Announcement",
+     "value": "LION BREWERY CEYLON PLC - RECLASSIFICATION OF MR. A. S. AMARATUNGA AS A NON-EXECUTIVE DIRECTOR"
+    },
+    {
+     "label": "Title",
+     "value": "CORPORATE DISCLOSURE"
+    },
+    {
+     "label": "Date of announcement",
+     "value": "31 Dec 2026"
+    },
+    {
+     "label": "Ticker",
+     "value": "LION"
+    },
+    {
+     "label": "Company",
+     "value": "LION BREWERY CEYLON PLC"
+    }
+   ],
+   "documents": [
+    {
+     "name": "LION - CSE Announcement - Reclassification of Mr. A. S. Amaratunga.pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/LION%20-%20CSE%20Announcement%20-%20Reclassification%20of%20Mr.%20A.%20S.%20Amaratunga_21590281635681402.pdf",
+     "size": 481571
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/LION%20-%20CSE%20Announcement%20-%20Reclassification%20of%20Mr.%20A.%20S.%20Amaratunga_21590281635681402.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/h86lOvFReO03p0OK_13Mar2026060110GMT_1773381670392.png",
+   "date": "31 Dec 2026",
+   "published_colombo": "31 Dec 2026, 05:31 PM Colombo time",
+   "published_iso": "2026-12-31T17:31:38+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40646",
+   "paid": false
+  },
+  {
+   "id": "cse-40648",
+   "ticker": "LION",
+   "company": "Lion Brewery Ceylon PLC",
+   "company_raw": "LION BREWERY CEYLON PLC",
+   "type": "Director Dealings",
+   "category_raw": "DEALINGS BY DIRECTORS",
+   "headline": "Lion Brewery Ceylon PLC discloses share dealings by a director",
+   "summary": "Lion Brewery Ceylon PLC filed an announcement with the Colombo Stock Exchange on 31 Dec 2026: Dealings By Directors.",
+   "remarks": "LION BREWERY CEYLON PLC - DISCLOSURE OF RELEVANT INTEREST OF SHARES",
+   "details": [
+    {
+     "label": "Date of announcement",
+     "value": "31 Dec 2026"
+    },
+    {
+     "label": "Announcement",
+     "value": "LION BREWERY CEYLON PLC - DISCLOSURE OF RELEVANT INTEREST OF SHARES"
+    },
+    {
+     "label": "Ticker",
+     "value": "LION"
+    },
+    {
+     "label": "Company",
+     "value": "LION BREWERY CEYLON PLC"
+    },
+    {
+     "label": "Acc Type Rel Interest",
+     "value": "Yes"
+    },
+    {
+     "label": "Acc Type Own Acc",
+     "value": "No"
+    },
+    {
+     "label": "Director",
+     "value": "Mr. Amitha Saktha Amaratunga,"
+    },
+    {
+     "label": "Related interest account",
+     "value": "As per the Announcement"
+    },
+    {
+     "label": "Date of notification",
+     "value": "30 Dec 2026"
+    },
+    {
+     "label": "Nature of directorship",
+     "value": "As per the Announcement"
+    }
+   ],
+   "documents": [
+    {
+     "name": "LION - CSE Announcement - RI change of Mr. A. S. Amaratunga.pdf",
+     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/LION%20-%20CSE%20Announcement%20-%20RI%20change%20of%20Mr.%20A.%20S.%20Amaratunga_21590647992960245.pdf",
+     "size": 408123
+    }
+   ],
+   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/LION%20-%20CSE%20Announcement%20-%20RI%20change%20of%20Mr.%20A.%20S.%20Amaratunga_21590647992960245.pdf",
+   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/h86lOvFReO03p0OK_13Mar2026060110GMT_1773381670392.png",
+   "date": "31 Dec 2026",
+   "published_colombo": "31 Dec 2026, 05:26 PM Colombo time",
+   "published_iso": "2026-12-31T17:26:53+05:30",
+   "source_name": "Colombo Stock Exchange",
+   "source_url": "https://www.cse.lk/general-announcements?id=40648",
+   "paid": false
+  },
   {
    "id": "cse-40642",
    "ticker": "BREW",
@@ -3222,174 +3487,6 @@
    "published_iso": "2026-12-28T10:38:48+05:30",
    "source_name": "Colombo Stock Exchange",
    "source_url": "https://www.cse.lk/general-announcements?id=40577",
-   "paid": false
-  },
-  {
-   "id": "cse-40570",
-   "ticker": "SING",
-   "company": "Standard Capital PLC",
-   "company_raw": "STANDARD CAPITAL PLC",
-   "type": "Corporate Disclosures",
-   "category_raw": "CORPORATE DISCLOSURE",
-   "headline": "Standard Capital PLC: Share sale and purchase agreement with isle synergy ventures (private) limited",
-   "summary": "Standard Capital PLC filed an announcement with the Colombo Stock Exchange on 24 Dec 2026: Corporate Disclosure. Share sale and purchase agreement with isle synergy ventures (private) limited.",
-   "remarks": "SHARE SALE AND PURCHASE AGREEMENT WITH ISLE SYNERGY VENTURES (PRIVATE) LIMITED",
-   "details": [
-    {
-     "label": "Announcement",
-     "value": "SHARE SALE AND PURCHASE AGREEMENT WITH ISLE SYNERGY VENTURES (PRIVATE) LIMITED"
-    },
-    {
-     "label": "Title",
-     "value": "CORPORATE DISCLOSURE"
-    },
-    {
-     "label": "Date of announcement",
-     "value": "24 Dec 2026"
-    },
-    {
-     "label": "Ticker",
-     "value": "SING"
-    },
-    {
-     "label": "Company",
-     "value": "STANDARD CAPITAL PLC"
-    }
-   ],
-   "documents": [
-    {
-     "name": "Disclosure_Isle Synergy Ventures_amended.pdf",
-     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Disclosure_Isle%20Synergy%20Ventures_amended_20986869228958949.pdf",
-     "size": 170634
-    }
-   ],
-   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Disclosure_Isle%20Synergy%20Ventures_amended_20986869228958949.pdf",
-   "logo_url": null,
-   "date": "24 Dec 2026",
-   "published_colombo": "24 Dec 2026, 05:42 PM Colombo time",
-   "published_iso": "2026-12-24T17:42:19+05:30",
-   "source_name": "Colombo Stock Exchange",
-   "source_url": "https://www.cse.lk/general-announcements?id=40570",
-   "paid": false
-  },
-  {
-   "id": "cse-40569",
-   "ticker": "CWM",
-   "company": "C. W. Mackie PLC",
-   "company_raw": "C. W. MACKIE PLC",
-   "type": "Director Dealings",
-   "category_raw": "DEALINGS BY DIRECTORS",
-   "headline": "C. W. Mackie PLC discloses share dealings by a director",
-   "summary": "C. W. Mackie PLC filed an announcement with the Colombo Stock Exchange on 24 Dec 2026: Dealings By Directors.",
-   "remarks": "C. W. Mackie PLC – Disclosure of Dealings by Director",
-   "details": [
-    {
-     "label": "Date of announcement",
-     "value": "24 Dec 2026"
-    },
-    {
-     "label": "Announcement",
-     "value": "C. W. Mackie PLC – Disclosure of Dealings by Director"
-    },
-    {
-     "label": "Ticker",
-     "value": "CWM"
-    },
-    {
-     "label": "Company",
-     "value": "C. W. MACKIE PLC"
-    },
-    {
-     "label": "Acc Type Rel Interest",
-     "value": "Yes"
-    },
-    {
-     "label": "Acc Type Own Acc",
-     "value": "No"
-    },
-    {
-     "label": "Director",
-     "value": "Dr. Thirugnanasambandar Senthilverl"
-    },
-    {
-     "label": "Related interest account",
-     "value": "Sampath Bank PLC/Senthilverl Holdings (Pvt) Ltd"
-    },
-    {
-     "label": "Date of notification",
-     "value": "24 Dec 2026"
-    },
-    {
-     "label": "Nature of directorship",
-     "value": "Non-Executive Director of C. W. Mackie PLC"
-    },
-    {
-     "label": "Director transactions",
-     "value": "Trans Type: Disposal; Transaction Date: 24 Dec 2026; Quantity: 1,011; Price: 33"
-    }
-   ],
-   "documents": [
-    {
-     "name": "Letter to CSE.pdf",
-     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Letter%20to%20CSE_20982988197399902.pdf",
-     "size": 33579
-    }
-   ],
-   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Letter%20to%20CSE_20982988197399902.pdf",
-   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/765_1601449476.jpeg",
-   "date": "24 Dec 2026",
-   "published_colombo": "24 Dec 2026, 05:32 PM Colombo time",
-   "published_iso": "2026-12-24T17:32:03+05:30",
-   "source_name": "Colombo Stock Exchange",
-   "source_url": "https://www.cse.lk/general-announcements?id=40569",
-   "paid": false
-  },
-  {
-   "id": "cse-40566",
-   "ticker": "PABC",
-   "company": "Pan Asia Banking Corporation PLC",
-   "company_raw": "PAN ASIA BANKING CORPORATION PLC",
-   "type": "Rights and Debentures",
-   "category_raw": "DEBENTURE ISSUE(OVERSUBSCRIBED)",
-   "headline": "Pan Asia Banking Corporation PLC files an announcement",
-   "summary": "Pan Asia Banking Corporation PLC filed an announcement with the Colombo Stock Exchange on 24 Dec 2026: Debenture Issue(Oversubscribed).",
-   "remarks": "Pan Asia Banking Corporation PLC - Debenture Issue 2026",
-   "details": [
-    {
-     "label": "Announcement",
-     "value": "Pan Asia Banking Corporation PLC - Debenture Issue 2026"
-    },
-    {
-     "label": "Title",
-     "value": "DEBENTURE ISSUE(OVERSUBSCRIBED)"
-    },
-    {
-     "label": "Date of announcement",
-     "value": "24 Dec 2026"
-    },
-    {
-     "label": "Ticker",
-     "value": "PABC"
-    },
-    {
-     "label": "Company",
-     "value": "PAN ASIA BANKING CORPORATION PLC"
-    }
-   ],
-   "documents": [
-    {
-     "name": "Oversubscription Letter.pdf",
-     "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Oversubscription%20Letter_20970734947674721.pdf",
-     "size": 603365
-    }
-   ],
-   "document_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Oversubscription%20Letter_20970734947674721.pdf",
-   "logo_url": "https://cdn.cse.lk/cmt/upload_logo/388_1601462524.jpeg",
-   "date": "24 Dec 2026",
-   "published_colombo": "24 Dec 2026, 01:48 PM Colombo time",
-   "published_iso": "2026-12-24T13:48:54+05:30",
-   "source_name": "Colombo Stock Exchange",
-   "source_url": "https://www.cse.lk/general-announcements?id=40566",
    "paid": false
   }
  ]
